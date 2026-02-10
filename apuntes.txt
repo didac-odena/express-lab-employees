@@ -1,0 +1,7875 @@
+[Julio García] 18:34:29
+La aplicación que le devuelva el navegador.
+
+[Julio García] 18:34:32
+El runtime de tu aplicación es el navegador.
+
+[Julio García] 18:34:36
+Pero utilizamos un servidor de desarrollo programamos en el.
+
+[Julio García] 18:34:40
+Conoce en el sistema operativo.
+
+[Julio García] 18:34:42
+Para construir la aplicación.
+
+[Julio García] 18:34:44
+Sería un paso intermedio y ahora en el módulo. Tres.
+
+[Julio García] 18:34:48
+Tanto el runtime como el servidor de desarrollo va a ser ya el lado servidor y no de Js navegador. Podemos ni abrirlo.
+
+[Julio García] 18:34:54
+Para nuestras aplicaciones hasta que ya volvamos con React.
+
+[Julio García] 18:34:58
+Vamos con ello. Internet y servidor Hddp: Me voy a ir a mi pizarrita.
+
+[Julio García] 18:35:06
+Y aquí para abajo.
+
+[Julio García] 18:35:07
+Y vamos a hablar.
+
+[Julio García] 18:35:10
+De protocolos.
+
+[Julio García] 18:35:12
+O ha definió Carlos lo que es un protocolo de comunicación.
+
+[Julio García] 18:35:15
+Lo viste con ello sabréis decirme qué es un protocolo.
+
+[Sergio Otero] 18:35:19
+Es un conjunto de normas.
+
+[Sergio Otero] 18:35:21
+Básicamente usa de normas un Conjur, un conjunto de pasos que hay que seguir para hacer algo.
+
+[Sergio Otero] 18:35:28
+En general.
+
+[Julio García] 18:35:30
+Correcto, o sea, si nosotros nos comunicamos entre nosotros, nos entendemos.
+
+[Julio García] 18:35:34
+Porque compartimos un protocolo.
+
+[Julio García] 18:35:38
+Además de un idioma, una forma de expresarnos unos gestos.
+
+[Julio García] 18:35:43
+Algo que hace que, como hemos sido educados de la misma forma.
+
+[Julio García] 18:35:46
+Nos entendamos entre nosotros. Vale.
+
+[Julio García] 18:35:50
+Y ve como cuando cambias. Y tiene un choque cultural con alguien ha sido de otra forma, cosas que para ti significan una cosa para él. Significan otra y ya si no compartes idioma.
+
+[Julio García] 18:35:58
+Llegar al punto de tienes a otra persona delante. Y es imposible.
+
+[Julio García] 18:36:03
+Entenderte ni con gesto vale.
+
+[Julio García] 18:36:06
+Como esa misma idea ¿cómo te la llevas a un ordenador.
+
+[Julio García] 18:36:09
+O un programa como enseñas a un programa a tener la misma cultura e idioma y forma de expresar sus ideas.
+
+[Julio García] 18:36:17
+Que otro para que entre ellos puedan hablar.
+
+[Julio García] 18:36:21
+Como le enseñas protocolos a un programa.
+
+[Julio García] 18:36:26
+Se os ocurre.
+
+[Julio García] 18:36:28
+Estoy grabando.
+
+[Sergio Otero] 18:36:29
+Sí, estoy grabando.
+
+[Julio García] 18:36:30
+Okay. Llevo mucho tiempo sin grabar.
+
+[Julio García] 18:36:36
+Lo de la tragedia. Lo de la transcripción está chula.
+
+[Julio García] 18:36:39
+Tenemos que probar.
+
+[Julio García] 18:36:41
+Porque estaba trascribiendo. También igual. Se puede sacar la transcripción. Se la pasas al Chat Gpt.
+
+[Julio García] 18:36:46
+Y te genera como unas notas de la clase. Eso.
+
+[Dídac Odena] 18:36:48
+So esa, esa es la idea le he dado yo al botón de no escribir.
+
+[Julio García] 18:36:51
+Guay pues yo en las reuniones de trabajo. Estamos haciendo todo así y es que te genera la nota, los resúmenes, y tenemos ahí una carpeta, con.
+
+[Dídac Odena] 18:36:55
+Sí, sí.
+
+[Dídac Odena] 18:36:58
+I irías que te hacen muy bien las las los resúmenes de las reuniones.
+
+[Julio García] 18:37:04
+Y luego te la almacenas y quieres buscar cualquier cosa. Que se habló? No sé, ¿qué día. Es que ahí? Está.
+
+[Dídac Odena] 18:37:08
+Incluso sabes, los porcentajes de lo que habla, la gente de lo que interviene y si y si valía para algo lo que dijo no.
+
+[Julio García] 18:37:15
+¿correcto?
+
+[Julio García] 18:37:17
+Está un proyecto que hicimos ya me callo del coste que tiene una reunión donde a quién has invitado.
+
+[Julio García] 18:37:23
+Cuánto ha participado y cuánto tiempo ha perdido.
+
+[Julio García] 18:37:25
+Comparándolo con lo que cobra.
+
+[Julio García] 18:37:29
+Venga. Contadme como le enseñas a un programa a comunicarse con otros.
+
+[Julio García] 18:37:34
+Un protocolo a un programa.
+
+[Julio García] 18:37:36
+A un sistema operativo a una máquina.
+
+[Sergio Otero] 18:37:40
+Tendrás que definir una serie de reglas o de.
+
+[Sergio Otero] 18:37:45
+Estándares que el lenguaje tiene que cumplir.
+
+[Sergio Otero] 18:37:47
+Por ambas partes para que el intercambio de información.
+
+[Sergio Otero] 18:37:51
+Pueda ser codificado y descodificado básicamente.
+
+[Julio García] 18:37:54
+Tú lo defines. De hecho, hay que hecho.
+
+[Julio García] 18:37:57
+I institución. ¿Qué está pasando aquí.
+
+[Julio García] 18:38:01
+Me veis la pantalla.
+
+[Sergio Otero] 18:38:02
+Sí, o sea, B, básicamente yo, como lo veo, es si.
+
+[Julio García] 18:38:03
+Let me look at it.
+
+[Sergio Otero] 18:38:06
+Al final toda la información que se pasa es binaria cero y uno.
+
+[Sergio Otero] 18:38:11
+Es simplemente decir cómo interpretar ese cero. Y uno.
+
+[Julio García] 18:38:16
+¿correcto? Va por ahí de hecho.
+
+[Julio García] 18:38:18
+El Protocolo Ip: el Internet Protocolo del que vamos a hablar ahora aquí está especificado. Se juntaron un montón de Gente Muy Lista, Y Muy Sabia de instituciones internacionales Lo Especificaron Lo Pensaron Lo Diseñaron Lo Escribieron.
+
+[Julio García] 18:38:31
+Y lo publicaron en Internet.
+
+[Julio García] 18:38:33
+La Rfc: Treinta y siete, siete, nueve, uno.
+
+[Julio García] 18:38:37
+Y ahora este R. F. C esta definición de la que me estás hablando.
+
+[Julio García] 18:38:40
+Cómo se la enseñas a una máquina.
+
+[Julio García] 18:38:46
+Mediante.
+
+[rafacruiz] 18:38:46
+Mediante una librería.
+
+[Julio García] 18:38:49
+Un programa programando implementando esta definición.
+
+[Julio García] 18:38:54
+Escribes, produces generas un programa software.
+
+[Julio García] 18:38:58
+Que cumpla con esa definición. Y ese software se lo instalas a la máquina.
+
+[Julio García] 18:39:02
+Si esa máquina, ese programa, ese sistema operativo, tiene instalado ese software.
+
+[Julio García] 18:39:07
+En la forma que tienen las máquinas de aprender.
+
+[Julio García] 18:39:09
+Ejecutando software que.
+
+[Julio García] 18:39:11
+Ejecuta implementa esa regla de las que estábamos hablando.
+
+[Julio García] 18:39:15
+Por eso los ingenieros de informática de teleco que definimos protocolo tenemos que saber programar.
+
+[Julio García] 18:39:21
+Y programa y programamos esas normas de comunicación.
+
+[Julio García] 18:39:25
+Para hacérsela llegar a la máquina.
+
+[Julio García] 18:39:27
+Para cuando otro protocolo de telecomunicación, que es el cinco G, por ejemplo.
+
+[Julio García] 18:39:32
+Al final, tienes que tener el software de cinco G instalado en la central de cinco G para que esa central.
+
+[Julio García] 18:39:38
+Funcione con los móviles. Cinco G: Vale.
+
+[Julio García] 18:39:40
+Al final es firmware. Es software que instalas en las máquinas en las centrales.
+
+[Julio García] 18:39:44
+Los ordenadores, etcétera.
+
+[Julio García] 18:39:48
+De eso van los protocolos.
+
+[Julio García] 18:39:50
+De normas definidas de cómo funcionan las cosas a nivel teórico y programas que lo implementan.
+
+[Julio García] 18:39:57
+Protocolos, hay un montón.
+
+[Julio García] 18:39:59
+Hay protocolos de más bajo nivel y de más alto nivel.
+
+[Julio García] 18:40:02
+Se apoyan unos sobre otros como pasa en los lenguajes. ¿Qué significaba que un lenguaje fuera de alto nivel.
+
+[Sergio Otero] 18:40:10
+Que se parece bueno, se parece, es más similar al lenguaje humano.
+
+[Julio García] 18:40:16
+Y una línea de ese lenguaje de alto nivel por debajo ejecuta.
+
+[Julio García] 18:40:20
+Tres, cuatro, cinco, diez.
+
+[Julio García] 18:40:23
+Del bajo nivel hasta que tiene sigue bajando. Y realmente lo que sucede son impulsos eléctricos que se mueven por tu ordenador.
+
+[Julio García] 18:40:31
+Pero no vas encapsulando un problema. En otro y además, al final tiene.
+
+[Julio García] 18:40:35
+Un lenguaje de alto nivel.
+
+[Julio García] 18:40:38
+De más alto nivel que te abstrae de todos los problemas.
+
+[Julio García] 18:40:40
+Toda complejidad que tienen los de abajo los protocolos pasan. Lo mismo. Un protocolo.
+
+[Julio García] 18:40:46
+Se monta sobre otro hasta el punto que para hablar I P para hablar de cómo direccionar y enviar.
+
+[Julio García] 18:40:52
+Mensaje de red de uno a otro.
+
+[Julio García] 18:40:54
+A ti te da igual si te apoyas sobre el Protocolo de Ethernet.
+
+[Julio García] 18:40:58
+Y esos datos, esos paquetes de datos se mandan por cables.
+
+[Julio García] 18:41:01
+O te apoyas sobre el protocolo Wifi.
+
+[Julio García] 18:41:05
+Y esos paquetes de datos se mandan por.
+
+[Julio García] 18:41:07
+Impulsos eléctricos. Tú montas tu paquetito. Ip.
+
+[Julio García] 18:41:11
+Lo envías y el de abajo sabe cómo mandarlo. Pero el cual está pensando en Ip, lo de abajo.
+
+[Julio García] 18:41:17
+Lo olvida. Lo mismo pasa con Http que Http está por encima de I. P.
+
+[Julio García] 18:41:23
+Http es el protocolo. De hecho, significa hipertexto protocol.
+
+[Julio García] 18:41:30
+Te da servicio a la web tal y como lo conocemos.
+
+[Julio García] 18:41:33
+Y el que vamos a desgranar en detalle.
+
+[Julio García] 18:41:36
+Pero antes vamos a hablar del Protocolo i p.
+
+[Dídac Odena] 18:41:38
+Una duda rápida. Julio, el tema del H. T, T. P.
+
+[Julio García] 18:41:39
+Give me.
+
+[Dídac Odena] 18:41:42
+Lleva tiempo. No.
+
+[Julio García] 18:41:44
+Lleva tiempo. ¿Qué quiere decir.
+
+[Dídac Odena] 18:41:46
+Que lleva tiempo instaurado en.
+
+[Dídac Odena] 18:41:50
+La historia de Internet.
+
+[Julio García] 18:41:51
+Cuando cuando salió.
+
+[Julio García] 18:41:53
+Cuando se creó Http.
+
+[Julio García] 18:41:56
+And mil novecientos noventa y ocho.
+
+[Julio García] 18:41:59
+Noventa y uno.
+
+[Dídac Odena] 18:42:00
+Claro a lo que voy o sea no es algo que vaya a estar.
+
+[Sergio Otero] 18:42:03
+Treinta y cuatro, años.
+
+[Dídac Odena] 18:42:06
+Evolucionando a lo loco como otras cosas.
+
+[Julio García] 18:42:10
+El problema que tienes con esto.
+
+[Julio García] 18:42:13
+Es que es difícil.
+
+[Julio García] 18:42:15
+Lo usamos todo y nunca puedes romperlo.
+
+[Julio García] 18:42:20
+Puedes crear cosas nuevas, que se apoyen sobre él.
+
+[Julio García] 18:42:24
+Pero no puedes decir un día ya Http evoluciona y ya no funciona todo, porque tendrías que todo lo que Funciona Hoy Día con stp dejaría de funcionar.
+
+[Dídac Odena] 18:42:30
+Quiero decir tiene sentido profundizar bien en h, t, t, P. Porque al final no es algo que.
+
+[Julio García] 18:42:36
+Y sí, y lo nuevo que va saliendo, va saliendo sobre Http.
+
+[Dídac Odena] 18:42:37
+Okay.
+
+[Julio García] 18:42:40
+Y evoluciona. De hecho.
+
+[Julio García] 18:42:42
+Hará muchos, como que dijo si Http lo hubiéramos pensado de otra forma.
+
+[Julio García] 18:42:48
+Cómo se utiliza hoy Internet.
+
+[Julio García] 18:42:50
+Sería mucho más óptimo.
+
+[Julio García] 18:42:52
+Lo que pasa que en mil novecientos noventa y uno os aseguro que creó Http, ni se imaginaba.
+
+[Julio García] 18:42:58
+Para lo que se iba a utilizar.
+
+[Julio García] 18:43:00
+De hecho, una de las principales uno de los primeros casos.
+
+[Julio García] 18:43:04
+Que vienen más a cuenta.
+
+[Julio García] 18:43:07
+It gets it depends, no se creó para ser seguro.
+
+[Julio García] 18:43:10
+Se creó para funcionar y para intercambiar datos, entre cliente y servidor.
+
+[Julio García] 18:43:14
+Pero ni se pensó.
+
+[Julio García] 18:43:16
+Que se hizo después evolucionó y se adaptó a Http.
+
+[Julio García] 18:43:19
+Para que fuera posible este tttps.
+
+[Julio García] 18:43:22
+Que lleva una parte de cifrado de la que hablaremos también.
+
+[Julio García] 18:43:26
+De hecho, Http tampoco se.
+
+[Julio García] 18:43:29
+Pensó para establecer una sesión que quiere decir una sesión.
+
+[Julio García] 18:43:33
+Que si yo te envío un mensaje, Bruna, tú me respondes.
+
+[Julio García] 18:43:38
+Y te vuelvo a enviar un mensaje que tú sepas que el segundo mensaje que te he recibido.
+
+[Julio García] 18:43:44
+Pero sigue el mismo hilo que el primero, es decir, es de la misma conversación.
+
+[Julio García] 18:43:48
+I'd say that no tiene ese concepto de sesión.
+
+[Julio García] 18:43:50
+Se ha pervertido de alguna forma y se ha.
+
+[Julio García] 18:43:54
+Exprimido para poder crear una sesión sobre Http.
+
+[Julio García] 18:43:59
+Con la con lo que ofrecía vais a ver que son, cabecera cuerpo.
+
+[Julio García] 18:44:03
+Las cabeceras. Las podemos exprimir mucho para que nos sirvan para lo que nos dé la gana.
+
+[Julio García] 18:44:09
+Pero antes de entrar a fondo en Http, vamos a hablar de I. P.
+
+[Julio García] 18:44:14
+¿qué sabéis de Ip.
+
+[Julio García] 18:44:18
+Ip es el protocolo de direccionamiento en Internet. Significa Internet protocol.
+
+[Julio García] 18:44:24
+Lo que pasa que a las direcciones del Protocolo I P. Se le llama también.
+
+[Julio García] 18:44:29
+Y pez. Por eso decimos de Ip tanto del mismo protocolo.
+
+[Julio García] 18:44:32
+Como de las direcciones, como.
+
+[Julio García] 18:44:39
+Cuáles que otro símil había móvil. Por ejemplo, decimos igual.
+
+[Julio García] 18:44:46
+Bueno, con me habéis entendido. No se me tenía otro ejemplo ahí en la punta de la lengua, pero no me sale.
+
+[Julio García] 18:44:52
+El Protocolo Ip le dice a dos ordenadores.
+
+[Julio García] 18:44:55
+Cómo enviarse un mensaje para que.
+
+[Julio García] 18:44:57
+Paquete sea de lo que sea. El paquete sea de correo, sea de Http, sea de lo que sea, llegue a su destino.
+
+[Julio García] 18:45:04
+Entonces funciona dando una dirección.
+
+[Julio García] 18:45:08
+No cada ordenador, sino a cada interfaz de red.
+
+[Julio García] 18:45:12
+A cada patita que un ordenador. Tengo tenga conectado a una red.
+
+[Julio García] 18:45:16
+Lo cual, si tu ordenador tiene.
+
+[Julio García] 18:45:19
+De mi ordenador.
+
+[Julio García] 18:45:20
+Y tiene una.
+
+[Julio García] 18:45:23
+Interfaz wi fi.
+
+[Julio García] 18:45:26
+Una interfaz.
+
+[Julio García] 18:45:28
+Ebernet.
+
+[Julio García] 18:45:32
+Y tiene otra hacia adentro.
+
+[Julio García] 18:45:35
+Voy a poner aquí o tiene dos interfaces de Internet.
+
+[Julio García] 18:45:39
+You know, high.
+
+[Julio García] 18:45:44
+Pues este ordenador tiene la posibilidad de tener una, dos, tres, cuatro, direcciones Ip diferente.
+
+[Julio García] 18:45:50
+En la misma red o en diferente red.
+
+[Julio García] 18:45:53
+Ok.
+
+[Julio García] 18:45:56
+Vamos a irnos a la versión V, cuatro.
+
+[Julio García] 18:45:59
+Versión cuatro del Protocolo I, P y de las Direcciones Ip, que es con el que estamos acostumbrados a trabajar. Ahora Os cuento un poco de historia.
+
+[Julio García] 18:46:05
+De cómo? Por qué? Versión? Cuatro. ¿Por qué versión? Seis ¿qué pasó con la cinco.
+
+[Julio García] 18:46:12
+Una dirección Ip son.
+
+[Julio García] 18:46:15
+Cuatro números.
+
+[Julio García] 18:46:17
+X. X.
+
+[Julio García] 18:46:20
+Del noventa y cinco.
+
+[Julio García] 18:46:22
+¿por qué del cero al doscientos cincuenta y cinco.
+
+[Julio García] 18:46:29
+Se me ocurre algo. Lo sabéis?
+
+[Julio García] 18:46:34
+Os acordáis cuando estábamos al principio.
+
+[Sergio Otero] 18:46:35
+Era por los por el número de.
+
+[Sergio Otero] 18:46:38
+Bytes, no.
+
+[Sergio Otero] 18:46:41
+The bits que contiene.
+
+[Julio García] 18:46:43
+Las dos respuestas son correctas.
+
+[Julio García] 18:46:45
+Recordad, como se cuenta en binario, vale.
+
+[Julio García] 18:46:48
+Si tenemos.
+
+[Julio García] 18:46:51
+Un binario. Es un dígito que puede tomar.
+
+[Julio García] 18:46:54
+Dos valores. Por eso es binario.
+
+[Julio García] 18:46:56
+Los valores que son cero o uno true, false.
+
+[Julio García] 18:46:59
+Pero al final son impulsos eléctrico, negativos, impulso eléctrico positivo, encendido, apagado. Vale, lo representamos con cero, y uno.
+
+[Julio García] 18:47:06
+Pero puede tomar dos valores. Entonces si tengo una cajita para guardar un valor binario.
+
+[Julio García] 18:47:12
+Cuántos diferentes valores puedo.
+
+[Julio García] 18:47:14
+Almacenar.
+
+[Julio García] 18:47:18
+Dos, cero. O uno ¿verdad?
+
+[Julio García] 18:47:20
+Si tengo dos cajitas.
+
+[Julio García] 18:47:24
+Cero, cero, cero, uno uno cero, uno, uno, ya son cuatro.
+
+[Julio García] 18:47:29
+Si tengo ocho.
+
+[Julio García] 18:47:33
+Cuántas cajitas puedo? Cuántos diferentes valores puedo guardar?
+
+[Sergio Otero] 18:47:39
+Sesenta y cuatro, creo no.
+
+[Julio García] 18:47:39
+And.
+
+[Sergio Otero] 18:47:41
+No esperas. Este es el valor a ocho. Sí.
+
+[Julio García] 18:47:41
+Dos elevado.
+
+[rafacruiz] 18:47:43
+The elevator.
+
+[Julio García] 18:47:48
+Entonces si tengo ocho fijaos el número que sale.
+
+[Dídac Odena] 18:47:51
+Cuatro llegas al doscientos cincuenta y seis claro.
+
+[Julio García] 18:47:51
+Doscientos cincuenta y seis.
+
+[Sergio Otero] 18:47:52
+Los cincuenta y seis.
+
+[Julio García] 18:47:55
+Entonces lo que queremos decir.
+
+[Julio García] 18:47:58
+Cuando decimos que tienen que ser números del cero al doscientos cincuenta y cinco.
+
+[Julio García] 18:48:03
+Es porque nos estamos dando cuenta que son una dirección. Ip. Está compuesta de.
+
+[Julio García] 18:48:08
+Ocho bits, ocho bits.
+
+[Julio García] 18:48:10
+Two weeks. You're two weeks, ocho por cuatro.
+
+[Julio García] 18:48:15
+Treinta y dos bits ocho bits. Recordad que es un byte.
+
+[Julio García] 18:48:19
+Cuatro bytes, el Protocolo Ip reserva de espacio para guardar lo que es la dirección.
+
+[Julio García] 18:48:25
+Cuatro bytes y los cuatro bytes. Los separa.
+
+[Julio García] 18:48:29
+Es por eso que si los bytes los pensamos en decimal, en vez de teniendo dos números teniendo diez del cero, nueve.
+
+[Julio García] 18:48:38
+Podemos guardar números del cero a los ciento cincuenta y cinco.
+
+[Julio García] 18:48:41
+Entiende menos.
+
+[Julio García] 18:48:43
+Bien, cuántas direcciones Ip diferente?
+
+[Julio García] 18:48:48
+Podemos tener.
+
+[Julio García] 18:48:51
+Pues, vendrá dado de primera vendría dado por.
+
+[Julio García] 18:48:55
+Cuántos números? Si en ocho bits puedo escribir del cero al doscientos cincuenta y cinco en ciento cincuenta y seis.
+
+[Julio García] 18:49:02
+Si tengo ocho, ocho, ocho, ocho, es decir, ocho, por cuatro treinta y dos.
+
+[Julio García] 18:49:08
+Hecho no haber sentido. No se.
+
+[Julio García] 18:49:11
+Cuántos números diferentes puedo poner.
+
+[Julio García] 18:49:13
+With, diría, pues, dos en vez de elevado a ocho elevado a treinta y dos.
+
+[Julio García] 18:49:17
+Y me salen.
+
+[Julio García] 18:49:20
+And cuatro mil millones, doscientos noventa y cuatro bla, bla, bla.
+
+[Sergio Otero] 18:49:21
+Otro mail.
+
+[Julio García] 18:49:25
+Parece, mucho pero realmente en el Protocolo I P. No todos los.
+
+[Julio García] 18:49:29
+And Ip. Versión cuatro.
+
+[Julio García] 18:49:31
+No todos los bytes los puede utilizar para direccionar.
+
+[Julio García] 18:49:36
+Tengo que reservar algunos para la red.
+
+[Julio García] 18:49:40
+Por eso una Ip normalmente tiene.
+
+[Julio García] 18:49:43
+Los cuatro números. Y luego barra.
+
+[Julio García] 18:49:45
+Y un numerito. Por ejemplo, baras veinticuatro.
+
+[Julio García] 18:49:48
+Qué te quiere decir barra veinticuatro.
+
+[Julio García] 18:49:51
+Que veinticuatro bits.
+
+[Julio García] 18:49:53
+De los treinta y dos disponibles.
+
+[Julio García] 18:49:56
+Son para la red.
+
+[Julio García] 18:49:58
+Y el resto para el direccionamiento.
+
+[Julio García] 18:50:02
+Si es veinticuatro. Quiere decir que ocho dieciséis veinticuatro que los tres primeros bloques.
+
+[Julio García] 18:50:09
+Están reservados para direccionar en la red.
+
+[Julio García] 18:50:11
+Y el último solo para direccionamiento.
+
+[Julio García] 18:50:15
+Vale, entonces.
+
+[Julio García] 18:50:18
+Si fuéramos con una dirección Ip de este tipo.
+
+[Julio García] 18:50:21
+Solo podríamos direccionar doscientos cincuenta y cinco dispositivos.
+
+[Julio García] 18:50:25
+Si en vez de ser un barra, veinticuatro es un barra dieciocho.
+
+[Julio García] 18:50:31
+Yeah. So yeah, the por ocho. Perdón barrabing.
+
+[Julio García] 18:50:34
+Tres por ocho.
+
+[Julio García] 18:50:36
+Hey? I'll choose estoy diciendo unos números para veinticuatro.
+
+[Julio García] 18:50:40
+En vez de veinticuatro dieciséis.
+
+[Julio García] 18:50:43
+Alright, ya teníamos.
+
+[Julio García] 18:50:46
+Estos dos para la red.
+
+[Julio García] 18:50:49
+Ocho dieciséis bits para la red y dieciséis para el dispositivo.
+
+[Julio García] 18:50:52
+Lo cual ya podríamos direccionar.
+
+[Julio García] 18:50:54
+Dos por dieciséis.
+
+[Julio García] 18:50:56
+A ciento treinta y uno cero. Perdón.
+
+[Julio García] 18:51:01
+Sesenta y cinco mil dispositivos diferentes.
+
+[Julio García] 18:51:04
+Aunque sólo tuviéramos un byte para la red.
+
+[Julio García] 18:51:08
+Me salen muchos dispositivos. Vale, si nos vamos a.
+
+[Julio García] 18:51:13
+Tener solo un byte para la red sería en barra ocho entonces tendría.
+
+[Julio García] 18:51:17
+Treinta y dos perdón veinticuatro.
+
+[Julio García] 18:51:22
+Dieciséis millones de dispositivos diferentes.
+
+[Julio García] 18:51:25
+Cuando se creó el Protocolo Ip.
+
+[Julio García] 18:51:28
+Los que lo crearon? Igual no sé? De qué año ¿será vamos, ¿a ver? Cuándo se creó.
+
+[Julio García] 18:51:32
+Y Pen.
+
+[Julio García] 18:51:35
+Los años, ochenta.
+
+[Julio García] 18:51:38
+A principios de los años ochenta.
+
+[Julio García] 18:51:39
+Que lo creo. Dijo: Wow.
+
+[Julio García] 18:51:41
+A conectar mis tres universidades. Mis cuatro cuarteles del ejército pone a hablar con la gente aquí, que está en Inglaterra y.
+
+[Julio García] 18:51:52
+No sé en los rusos, ni pensarían.
+
+[Julio García] 18:51:55
+Me vale.
+
+[Julio García] 18:51:57
+Problema es que ahora cada uno de nosotros tenemos un móvil, un ordenador, la tele, la rumba el frigorífico.
+
+[Julio García] 18:52:04
+Y todo conectado a la red.
+
+[Julio García] 18:52:07
+Cual ya no rápidamente nos quedamos sin direcciones i P disponibles.
+
+[Julio García] 18:52:13
+Nadie tiene una. Bueno, yo tenía un profesor que alardeaba de que tenía una dirección Ip.
+
+[Julio García] 18:52:18
+De las originales, que consiguió en su día la universidad y que no las sueltas pero.
+
+[Julio García] 18:52:23
+No hay direcciones Ip para todo.
+
+[Julio García] 18:52:27
+Que se hizo, pues llegó otro grupo de gente y dice: Ah, vamos, acá Ip versión seis.
+
+[Julio García] 18:52:33
+Pero la hiperversión seis.
+
+[Julio García] 18:52:35
+Sacaron como un cambio mayor.
+
+[Julio García] 18:52:37
+Decir que rompe retrocompatibilidad no es compatible algo que use versión cuatro.
+
+[Julio García] 18:52:42
+Conversión seis, que cuando ya todo está utilizando versión cuatro cuando ya tienes.
+
+[Julio García] 18:52:49
+Dieciséis mil setecientos setenta y seis.
+
+[Julio García] 18:52:51
+No dieciséis millones de dispositivos.
+
+[Julio García] 18:52:54
+Posibles dispositivos utilizando Ip versión cuatro.
+
+[Julio García] 18:52:59
+Aunque tú saques una versión seis.
+
+[Julio García] 18:53:01
+Que ahora os voy a contar. ¿Qué pinta. Tiene.
+
+[Julio García] 18:53:05
+¿qué vas a hacer que esos dieciséis millones de dispositivos se tengan que cambiar todos.
+
+[Julio García] 18:53:09
+Actualizar todos a la vez para que todo siga funcionando.
+
+[Julio García] 18:53:13
+No puedes conseguir eso entonces que se hizo lo mismo que os trataba de.
+
+[Julio García] 18:53:18
+De contar antes con el Ehttp.
+
+[Julio García] 18:53:21
+Exprimir a ver si se nos ocurre algo para exprimir.
+
+[Julio García] 18:53:24
+Esto de los cuatro números, todo lo que podamos.
+
+[Julio García] 18:53:27
+Para resolver el problema.
+
+[Julio García] 18:53:30
+Y surgió.
+
+[Julio García] 18:53:32
+Una estrategia que se llama el N a T, que os voy a contar ahora mismo porque con Ip, versión seis.
+
+[Julio García] 18:53:39
+Number of E. P. V. Seis available addresses.
+
+[Julio García] 18:53:44
+Con Ip, versión seis. Lo que hicieron fue ponerle mucho más.
+
+[Julio García] 18:53:48
+Bytes, y ya podemos direccionar.
+
+[Julio García] 18:53:51
+Este número, que no sé ni leerlo.
+
+[Julio García] 18:53:54
+Principio suficiente para todos los que hay.
+
+[Julio García] 18:53:57
+No lo sabemos. Vale. Dentro de treinta años veremos.
+
+[Julio García] 18:54:02
+Pero en paralelo pues dijeron: Vamos a intentar.
+
+[Julio García] 18:54:06
+Migrando poco a poco y perversión seis. Pero tenemos que conseguir que hiper versión, cuatro escale.
+
+[Julio García] 18:54:11
+Y eso funciona. Entonces, ¿qué se hizo.
+
+[Julio García] 18:54:13
+El Nat. Os voy a enseñar cómo funciona el Nat.
+
+[Julio García] 18:54:18
+El Nat divide las redes.
+
+[Julio García] 18:54:22
+En redes privadas y redes públicas.
+
+[Julio García] 18:54:27
+O las ips.
+
+[Julio García] 18:54:30
+Y aplica este principio.
+
+[Julio García] 18:54:36
+Yo tengo aquí. Vamos a simular.
+
+[Julio García] 18:54:41
+Esto lo contó Carlos Yago, más, o viene bien repasarlo.
+
+[Julio García] 18:54:46
+Sabéis todo esto lo repasamos.
+
+[Sergio Otero] 18:54:47
+Yo lo de Nat? No, no sé si lo Re, o sea, recuerdo que lo de las I. P. C vimos. Lo de Nat, ahora ya estoy con las dudas.
+
+[Julio García] 18:54:49
+Vale.
+
+[rafacruiz] 18:54:53
+Algo contó, pero hace ya.
+
+[Julio García] 18:54:54
+Vamos a ver esto del nada vale imaginaos que esta es vuestra casa.
+
+[Julio García] 18:55:00
+Y tenéis en vuestra casa cuatro dispositivos.
+
+[Julio García] 18:55:02
+Conectados a la red. Vamos a darle Ip.
+
+[Julio García] 18:55:06
+La red vale.
+
+[Julio García] 18:55:09
+Normalmente la red, la crea un cacharrito que tienes que es un switch o un router.
+
+[Julio García] 18:55:16
+Un switch, te crea una red un router te permite.
+
+[Julio García] 18:55:19
+Enlazar una red con otra.
+
+[Julio García] 18:55:22
+Los router que tenemos en casa. Son root, router y a la vez son switches, es decir.
+
+[Julio García] 18:55:26
+Si tú lo desenchufas de la calle de internet le quitas el cable de fibra.
+
+[Julio García] 18:55:30
+La red sigue funcionando.
+
+[Julio García] 18:55:33
+Podría seguir jugando al Counter Strike: bueno, Ya hoy día no se puede porque ya va todo en la nube. Vale pero podría seguir hablando ip entre los que están dentro.
+
+[Julio García] 18:55:41
+El problema es que no podría acceder a nada que esté fuera.
+
+[Julio García] 18:55:44
+Pero bueno, si el Switch, lo que hace.
+
+[Julio García] 18:55:48
+Permitir que haya cables o conexiones entre todos los dispositivos que están en esa red.
+
+[Julio García] 18:55:54
+Si nos imaginamos que no hay Wifi va todo por cable, aunque esta línea podría ser Wifi también.
+
+[Julio García] 18:55:59
+Está creando.
+
+[Julio García] 18:56:01
+Cables así.
+
+[Julio García] 18:56:05
+Entonces aquí mismo, te pone un bus que se llama.
+
+[Julio García] 18:56:08
+Para conectar todos. Y tienes a todos los ordenadores.
+
+[Julio García] 18:56:12
+Tienes un camino para ir de cualquier ordenador a cualquier ordenador.
+
+[Dídac Odena] 18:56:15
+Esto es, la conexión L a N.
+
+[Julio García] 18:56:17
+Esto es la colección Land, que significa local.
+
+[Julio García] 18:56:21
+Lamb, meaning.
+
+[rafacruiz] 18:56:24
+Aria neckwal.
+
+[Julio García] 18:56:25
+Local area network. No me acordaba una red.
+
+[Julio García] 18:56:28
+Local, una red local de cuatro ordenadores.
+
+[Julio García] 18:56:33
+Para poco yo bueno, yo me he montado buenas partidas de.
+
+[Julio García] 18:56:38
+Age of empire. Con esto.
+
+[Julio García] 18:56:40
+Pero una land, una red de un millón de ordenadores.
+
+[Julio García] 18:56:44
+A lo mejor ya ni te hace falta ir a Internet.
+
+[Julio García] 18:56:49
+Porque si tienes dentro un ordenador con un servidor web, que es otro que es el servidor de correo.
+
+[Julio García] 18:56:54
+Provocó una empresa en su propia red. Tiene todo y no le hace falta ir a Internet para nada.
+
+[Julio García] 18:57:00
+Y no deja a los ordenadores que están dentro salir a Internet.
+
+[Julio García] 18:57:04
+Hay empresas que funcionan así vale, yo tengo un amigo trabajando en Airbus que no le es tan fácil desde la Land salir.
+
+[Julio García] 18:57:10
+A Internet, pero tampoco lo necesita porque tiene dentro de la red interna de la empresa.
+
+[Julio García] 18:57:16
+I think amante todo lo que necesita.
+
+[Julio García] 18:57:18
+Okay, probamos de momento a una casa.
+
+[Julio García] 18:57:22
+Una casa. Vale el Router o El Switch, en este caso, crea la red.
+
+[Julio García] 18:57:27
+Y la crea.
+
+[Julio García] 18:57:29
+Ciento noventa y dos ciento, sesenta y ocho, uno.
+
+[Julio García] 18:57:33
+Punto cero veinticuatro.
+
+[Julio García] 18:57:36
+Esto? Quiere decir.
+
+[Julio García] 18:57:38
+Que veinticuatro de los treinta y dos bytes.
+
+[Julio García] 18:57:41
+But sirven para.
+
+[Julio García] 18:57:43
+Nombrar a la red y el resto ya son direcciones Ip de dispositivos disponibles.
+
+[Julio García] 18:57:48
+Por lo cual estos tres numeritos.
+
+[Julio García] 18:57:51
+Son veinticuatro bits representan a la red.
+
+[Julio García] 18:57:54
+Y el resto tira del cero al doscientos cincuenta y cinco.
+
+[Julio García] 18:57:58
+Numeritos para los dispositivos.
+
+[Julio García] 18:58:00
+El cero se lo queda. La red. Siempre.
+
+[Julio García] 18:58:03
+Lo cual el cero ya está ocupado.
+
+[Julio García] 18:58:05
+Y el uno se lo va a crear, el se lo va a quedar el router.
+
+[Julio García] 18:58:10
+La primera, la primera.
+
+[Julio García] 18:58:16
+Y predisponible. El direccionamiento se la suele quedar siempre el router.
+
+[Julio García] 18:58:20
+No tiene por qué, pero es un poco el estándar.
+
+[Julio García] 18:58:23
+Y los servidores que autodireccionan que hablo de ello. Lo hacen, pero podría el router tenerla a punto cincuenta y cinco vale.
+
+[Julio García] 18:58:30
+Por lo cual, cuántas nos quedan libres? Si empezamos con doscientos cincuenta y seis y a una se la queda la, red y otra el router.
+
+[Julio García] 18:58:36
+There me quedan doscientos cincuenta y cuatro.
+
+[Julio García] 18:58:38
+Pero bueno, para mi casa no sería que con doscientos cincuenta y cuatro no tenga.
+
+[Julio García] 18:58:44
+Venga. Pues ahora vamos a dar direcciones Ip de esta red.
+
+[Julio García] 18:58:47
+Al resto de ordenadores.
+
+[Julio García] 18:58:50
+The noventa y dos ciento, sesenta y ocho, uno.
+
+[Julio García] 18:58:53
+Pues dos.
+
+[Julio García] 18:58:56
+Tres.
+
+[Julio García] 18:59:00
+Cuatro.
+
+[Julio García] 18:59:03
+Y cinco.
+
+[Julio García] 18:59:07
+Perfecto. Ya tenemos todos los dispositivos que están en la red tienen dirección.
+
+[Julio García] 18:59:11
+Lo cual ya tienen una forma.
+
+[Julio García] 18:59:13
+De hablar entre ellos.
+
+[Julio García] 18:59:18
+Pero vosotros os conectáis. Entendéis vuestro ordenador, vuestro móvil. Os conectáis a la red de vuestra casa.
+
+[Julio García] 18:59:25
+Y se establece o te enchufas vale o por wifi.
+
+[Julio García] 18:59:28
+Pero nunca tienes que dar una dirección. Ip.
+
+[Julio García] 18:59:31
+Alguna vez os habéis puesto la dirección Ip a mano.
+
+[Julio García] 18:59:36
+A mí sí me ha tocado, pero porque he estudiado eso.
+
+[Julio García] 18:59:38
+Pero normalmente.
+
+[Sergio Otero] 18:59:38
+Yo creo que hace años, a lo mejor cuando cuando.
+
+[Dídac Odena] 18:59:40
+Pero para ir al router.
+
+[Sergio Otero] 18:59:42
+Configurabas, los routers y los módems. Y todo esto.
+
+[Julio García] 18:59:45
+Ahora es totalmente transparente y sucede solo. Pero yo siempre me puedo poner la dirección. Vale si yo en El Mac me voy aquí a wifi settings.
+
+[Julio García] 18:59:56
+Estoy en esta red.
+
+[Julio García] 18:59:59
+Como es esto.
+
+[Julio García] 19:00:01
+Detalles.
+
+[Julio García] 19:00:04
+Y aquí me voy a.
+
+[Julio García] 19:00:07
+Me dice: Configura tu dirección. Ip a versión. Cuatro. Y aquí está la que tengo.
+
+[Julio García] 19:00:11
+Se ha configurado. Veis me dice que la máscara de red.
+
+[Julio García] 19:00:16
+Es.
+
+[Julio García] 19:00:17
+Estos tres están activos y el último número, no por lo cual.
+
+[Julio García] 19:00:22
+Tres de los cuatro bytes.
+
+[Julio García] 19:00:24
+Pertenecen a la red. Es un barra. Veinticuatro.
+
+[Julio García] 19:00:28
+Y el router ve tiene la punto uno.
+
+[Julio García] 19:00:30
+La primera. Esta dirección Ip ha sido asignada.
+
+[Julio García] 19:00:36
+Usando el Protocolo.
+
+[Julio García] 19:00:38
+D h c p.
+
+[Julio García] 19:00:40
+Que ahora voy a contar lo que es, pero.
+
+[Julio García] 19:00:42
+Yo podría poner la mano.
+
+[Julio García] 19:00:44
+Exactly me pongo la que me dé la gana.
+
+[Julio García] 19:00:47
+Problema. Si me pongo una que no es de la red. Y si me pongo una que ya tiene otro dispositivo.
+
+[Julio García] 19:00:53
+Ahí aparecen los conflictos.
+
+[Julio García] 19:00:55
+Entonces para usuarios normales.
+
+[Julio García] 19:00:58
+Se suele utilizar el Protocolo Dhcp.
+
+[Julio García] 19:01:00
+Que es el Protocolo de Hcp sencillo.
+
+[Julio García] 19:01:04
+El router tiene instalado un servidor de Hcp.
+
+[Julio García] 19:01:09
+Y el router. Cuando alguien se quiere unir a la red y no tiene Ip.
+
+[Julio García] 19:01:13
+Ese cacharro le pregunta: oye dame una Ip libre? El router tiene una tabla guardada en la memoria. Y dice: Vale Tengo Estas disponibles y estas ya están ocupadas.
+
+[Julio García] 19:01:22
+Te doy otra más disponible.
+
+[Julio García] 19:01:24
+Listo, ya tienes ipe para siempre.
+
+[Julio García] 19:01:27
+Ese es un es igual que un cliente servidor.
+
+[Julio García] 19:01:30
+El cliente es tu ordenador. El servidor es.
+
+[Julio García] 19:01:32
+El programita que Tenga El servidor de Hcp.
+
+[Julio García] 19:01:35
+El router, tiene uno pero cualquiera de estos ordenadores podrían también implementar un servidor de csp.
+
+[Julio García] 19:01:41
+Es construir en principio peticiones funciona así. Es un programita muy sencillo.
+
+[Julio García] 19:01:45
+De servidor para resolver un problema tan fácil como ese.
+
+[Julio García] 19:01:48
+Dar una dirección de todas las que tienen libre.
+
+[Julio García] 19:01:52
+Por eso, y además, se encarga de que no se repitan. Y todo ese tipo de cosas.
+
+[Julio García] 19:01:56
+Por eso tú te olvidas de la dirección Ip. Y cuando te conectas el router te da una de las que tengas libre.
+
+[Julio García] 19:02:01
+Tú siempre te lo puedes poner a mano.
+
+[Julio García] 19:02:04
+Okay, <unk>.
+
+[Julio García] 19:02:07
+Bien, eh? Pues, ya están los ordenadores en la misma. Red ya pueden hablar entre ellos.
+
+[Julio García] 19:02:13
+Normalmente se utiliza.
+
+[Julio García] 19:02:17
+Un comando que viene instalado en casi todo el sistema operativo, que es el ping.
+
+[Julio García] 19:02:22
+Que te sirve para enviar un pequeño.
+
+[Julio García] 19:02:26
+Mensaje.
+
+[Julio García] 19:02:27
+De datos del Protocolo i C. M. P. Que es como se llama todos acaban en P de Protocol.
+
+[Julio García] 19:02:33
+A la Ip que yo quiera.
+
+[Julio García] 19:02:35
+Y el servidor. En cuanto recibe el mensaje.
+
+[Julio García] 19:02:39
+Me responde.
+
+[Julio García] 19:02:41
+El mismo mensaje. Así: puedo medir el tiempo que tarda un mensaje en llegar de mi máquina.
+
+[Julio García] 19:02:47
+A otra dirección Ip y volver.
+
+[Julio García] 19:02:50
+Ver si hago sesenta y ocho.
+
+[Julio García] 19:02:53
+Punto uno, uno que es el router.
+
+[Julio García] 19:02:56
+Pues mira, está mandándole cincuenta y seis bytes.
+
+[Julio García] 19:02:58
+Y está tardando ciento cuarenta y cuatro milisegundos de media.
+
+[Julio García] 19:03:02
+En ir y volver.
+
+[Julio García] 19:03:05
+Me sirve para confirmar que los dos dispositivos están conectados bien.
+
+[Julio García] 19:03:09
+Cada uno tiene un Ip que estaba encendido y que al menos esa conexión está bien. Cuando estamos montando redes.
+
+[Julio García] 19:03:15
+Ping nos ayuda mucho a verificar. De vale. Este se ve con este. Este. Se ve con este.
+
+[Julio García] 19:03:20
+Etcétera. Si de repente.
+
+[Julio García] 19:03:23
+Pierdo la conexión, lanzo el Pin.
+
+[Julio García] 19:03:25
+Y no me responde. Digo: Vale algo. Le ha pasado a mi router. A lo mejor se ha apagado el router.
+
+[Julio García] 19:03:30
+Un comando que viene muy bien para este tipo de cosas.
+
+[Julio García] 19:03:33
+Se utiliza también en videojuegos.
+
+[Julio García] 19:03:36
+¿por qué? Porque, como te mide el tiempo en ir y volver.
+
+[Dídac Odena] 19:03:42
+No. Pero eso en en en qué lo mide, o sea, porque siempre sale normalmente noventa. Ping ya está, o sea.
+
+[Julio García] 19:03:42
+Mucho juego dime.
+
+[Sergio Otero] 19:03:43
+Para la lug.
+
+[Dídac Odena] 19:03:49
+Pero ¿cómo se.
+
+[Julio García] 19:03:49
+Eso? ¿Quiere decir.
+
+[Julio García] 19:03:51
+Que tu ordenador.
+
+[Julio García] 19:03:54
+Está tardando noventa.
+
+[Julio García] 19:04:00
+Me parece mucho entonces.
+
+[Sergio Otero] 19:04:01
+Milisegundos. No es lo que te pone. Ya ahí.
+
+[Julio García] 19:04:03
+Sí, sí, sí.
+
+[Dídac Odena] 19:04:04
+Es que por eso me ha extrañado.
+
+[Julio García] 19:04:09
+Make me son muchos milisegundos.
+
+[Julio García] 19:04:14
+Bueno, cuando te pone noventa es que no sé si eso te lo mediría.
+
+[Dídac Odena] 19:04:16
+El noventa. Por ejemplo, sería en esto en Milisegundos yo entiendo que sí.
+
+[Julio García] 19:04:19
+Sí, yo entiendo que es mil segundos pero si me voy, por ejemplo, a.
+
+[Sergio Otero] 19:04:23
+Espera.
+
+[Julio García] 19:04:25
+Sí es que no sé qué le pasa a mi router.
+
+[Julio García] 19:04:28
+A lo mejor es que mi Router tarda mucho en responder al ping pero tardo, menos en llegar a Google que a mi route.
+
+[Sergio Otero] 19:04:35
+Sí, el pi, el pin mide milisegundos.
+
+[Julio García] 19:04:35
+No, sé, vale.
+
+[Julio García] 19:04:37
+Tengo un pin muy lento con mi router.
+
+[Dídac Odena] 19:04:40
+Millisegundos.
+
+[Julio García] 19:04:40
+No sé ¿por qué.
+
+[Sergio Otero] 19:04:42
+Sí.
+
+[Julio García] 19:04:42
+Tengo un pie muy lento. Con Mi router si me voy a otra Ip, la ochocientos ochenta y ocho. Que Ahora os, contaré dónde está.
+
+[Julio García] 19:04:48
+Menos. Entonces cuando.
+
+[Julio García] 19:04:50
+Tu videojuego lo que hace, es un pin continuo al servidor del videojuego.
+
+[Julio García] 19:04:54
+Normalmente los videojuegos es.
+
+[Julio García] 19:04:57
+Sincronizan cuando son juegos en red, se sincronizan con un servidor servidor central.
+
+[Julio García] 19:05:02
+Que es el que tiene toda la información se la manda a todo.
+
+[Julio García] 19:05:04
+Y para que todo vaya fluido.
+
+[Julio García] 19:05:07
+Tienen que hablar con un delay de tiempo.
+
+[Julio García] 19:05:12
+Idealmente entre cero y cien milisegundos vale, si ya crece.
+
+[Julio García] 19:05:16
+Servidor no va a poder sincronizar bien todos los clientes.
+
+[Julio García] 19:05:19
+Y vas a notar las delay.
+
+[Julio García] 19:05:23
+Entonces cuando te salen noventa de pin quiero decir ahí que tu.
+
+[Julio García] 19:05:27
+Ordenador está haciendo un ping a la Ip de dirección de la dirección Ip del servidor del videojuego.
+
+[Julio García] 19:05:33
+Y está midiendo que tarda en responder noventa. Milisegundos.
+
+[Julio García] 19:05:35
+Lo cual bien sesenta mejor que noventa.
+
+[Julio García] 19:05:41
+La idea eso no te mide los fps es otra. Cosa los fps como de fluido, van tu máquina.
+
+[Julio García] 19:05:46
+Pero el pinte mide la latencia de red.
+
+[Julio García] 19:05:51
+Dudas hasta aquí.
+
+[Julio García] 19:05:54
+Vale. Y todo esto era para contar lo del Nats.
+
+[Julio García] 19:05:57
+Volvemos atrás. Estábamos hablando de que las direcciones ip se acaban.
+
+[Julio García] 19:06:01
+Cómo lo resolvemos? Si sacan la U S A y vale, hay un montón, pero no voy a no quiero romper todo lo que tengo ya con v cuatro.
+
+[Julio García] 19:06:07
+Se crea este concepto de las redes.
+
+[Julio García] 19:06:10
+Privadas, donde yo tengo una casa con todas estas direcciones.
+
+[Julio García] 19:06:14
+Pero ahora creo.
+
+[Julio García] 19:06:18
+Otra casa.
+
+[Julio García] 19:06:20
+Y cojo en la otra casa.
+
+[Julio García] 19:06:23
+Y hago la misma el mismo diseño de red.
+
+[Julio García] 19:06:25
+A este le doy la uno, dos.
+
+[Julio García] 19:06:27
+Uno, tres a uno, cuatro, a uno, cinco.
+
+[Julio García] 19:06:30
+Y el router la uno a uno.
+
+[Julio García] 19:06:32
+Si le das.
+
+[Julio García] 19:06:34
+So sabéis que al final, Internet.
+
+[Julio García] 19:06:36
+No es más que una red de redes. Es un ordenador hablando con otro pero cada uno está en una red diferente.
+
+[Julio García] 19:06:42
+Google, tendrá su red por ahí.
+
+[Julio García] 19:06:44
+En su oficina o en su donde esté. Tú. Tienes tu red en tu casa, y tú quieres que tu ordenador.
+
+[Julio García] 19:06:51
+Mande un paquete.
+
+[Julio García] 19:06:53
+De datos.
+
+[Julio García] 19:06:55
+Al servidor de Google.
+
+[Julio García] 19:06:59
+Y llega, aquí. Vale. Y esto es Internet para ti. Mientras te responda.
+
+[Julio García] 19:07:03
+Hay cosas que van a este servidor, cosas que van a ir de otra casa. El otro servidor, bla, bla, Bla y así funciona internet.
+
+[Julio García] 19:07:09
+Entonces lo primero que piensas es.
+
+[Julio García] 19:07:13
+No puede haber direcciones Ip repetidas.
+
+[Julio García] 19:07:15
+Sino cómo se ven, cómo le puede mandar.
+
+[Julio García] 19:07:18
+Si este tiene las cinco y le quiere mandar algo la cuatro. ¿Cómo sabe que se lo tiene que mandar a este.
+
+[Julio García] 19:07:23
+You know.
+
+[Julio García] 19:07:26
+Pues ahí es donde entra el Nato.
+
+[Julio García] 19:07:28
+Cada red.
+
+[Julio García] 19:07:31
+Está detrás de un router.
+
+[Julio García] 19:07:33
+Que es el que crea la red.
+
+[Julio García] 19:07:36
+Y tiene por responsabilidad.
+
+[Julio García] 19:07:38
+Ser capaz de enrutar, es decir, de reenviar el tráfico fuera de esa red.
+
+[Julio García] 19:07:43
+Pero también tiene la responsabilidad de hacer n a T.
+
+[Julio García] 19:07:46
+Y de proteger y representar esa red.
+
+[Julio García] 19:07:49
+Te fijas como funciona.
+
+[Julio García] 19:07:52
+El router tiene.
+
+[Julio García] 19:07:55
+Una patita para la red de dentro.
+
+[Julio García] 19:07:57
+Y otra patita para la red de fuera.
+
+[Julio García] 19:08:00
+Son dos interfaces de red, lo cual tiene que tener dos I. Ps.
+
+[Julio García] 19:08:04
+Una para la red de dentro.
+
+[Julio García] 19:08:06
+Y otra Ip para la red de fuera que le vamos a poner.
+
+[Julio García] 19:08:10
+Uno, dos, tres, punto, cuatro, por ejemplo.
+
+[Julio García] 19:08:13
+Pues la idea es que la red de dentro va a ser una red privada. Es decir una red que está detrás.
+
+[Julio García] 19:08:19
+De un.
+
+[Julio García] 19:08:21
+Y protegida por ese router y representada por ese router.
+
+[Julio García] 19:08:25
+Y la Ip hacia fuera va a ser una red pool, una ip pública.
+
+[Julio García] 19:08:30
+Like fuera va a ser publicado.
+
+[Julio García] 19:08:32
+Y ahora, aquí.
+
+[Julio García] 19:08:34
+Creamos la uno, dos, tres, cinco. ¿Vale?
+
+[Julio García] 19:08:37
+Sucede lo mismo.
+
+[Julio García] 19:08:40
+Y esa dirección Ip va a representar y a proteger a todo lo que está dentro.
+
+[Julio García] 19:08:45
+Entonces, ahora, cuando este ordenador le quiere mandar un mensaje a este.
+
+[Julio García] 19:08:52
+Imaginaos que esto es el servidor de Google.
+
+[Julio García] 19:08:57
+No se lo manda a la Ip de este ordenador a las ciento noventa y dos ciento noventa y ocho, uno cuatro.
+
+[Julio García] 19:09:03
+Se lo manda, al router.
+
+[Julio García] 19:09:07
+Por lo cual ahora sí.
+
+[Julio García] 19:09:09
+Router no puede tener la misma dirección Ip que otro router.
+
+[Julio García] 19:09:12
+Cada router tiene que tener una dirección Ip única y pública.
+
+[Julio García] 19:09:16
+Pero lo bueno, es que el router te enmascara.
+
+[Julio García] 19:09:19
+Todo lo que hay dentro detrás de un router puedes tener.
+
+[Julio García] 19:09:22
+Doscientos cincuenta y cinco dieciséis millones de dispositivos depende de lo que le deje a la red.
+
+[Julio García] 19:09:27
+Lo que les deja los dispositivos.
+
+[Julio García] 19:09:30
+Pero el router te lo representa.
+
+[Julio García] 19:09:34
+Entonces si tienes.
+
+[Julio García] 19:09:39
+A ver cómo me lo explico.
+
+[Julio García] 19:09:41
+Hemos dicho que versión cuatro había dieciséis millones de posibles direcciones, por ejemplo.
+
+[Julio García] 19:09:46
+Vale.
+
+[Julio García] 19:09:48
+Si haces esto.
+
+[Julio García] 19:09:50
+Y los separa en grupo de cuatro millones.
+
+[Julio García] 19:09:54
+Ahora, ya para hacer esto solo te hacen falta.
+
+[Julio García] 19:09:58
+Cuatro direcciones. Ip.
+
+[Julio García] 19:10:00
+Los cuatro Routers.
+
+[Julio García] 19:10:02
+Y dentro puede repetir sin problema.
+
+[Julio García] 19:10:06
+Los dieciséis millones en cuatro grupos.
+
+[Julio García] 19:10:09
+No, I mean.
+
+[Julio García] 19:10:12
+Entonces el café este ordenador dice: Venga, pues, quiero hablar con el servidor de Google.
+
+[Julio García] 19:10:17
+Pues, no, sé. No voy a hablar con el servidor de Google directamente. Voy a hablar con su router.
+
+[Julio García] 19:10:22
+Y le voy a mandar una petición a uno, dos, tres, cinco.
+
+[Julio García] 19:10:27
+Pero no solo se lo voy a mandar a uno, dos, tres, cinco.
+
+[Julio García] 19:10:30
+Se lo voy a mandar a uno, doscientos treinta, y cinco, dos puntos.
+
+[Julio García] 19:10:33
+Tres mil.
+
+[Julio García] 19:10:37
+Y aquí aparece el concepto de.
+
+[Julio García] 19:10:40
+Puerto.
+
+[Julio García] 19:10:41
+Con la dirección Ip. Llego al.
+
+[Julio García] 19:10:43
+Router, o al ordenador.
+
+[Julio García] 19:10:46
+Y el puerto le permite.
+
+[Julio García] 19:10:48
+Al router saber a cuál de los ordenadores que tiene dentro y que representa se lo tiene que enviar.
+
+[Julio García] 19:10:56
+Eso es Azernat.
+
+[Julio García] 19:10:58
+En el router tiene registrado dentro.
+
+[Julio García] 19:11:01
+Que cuando le llegue cualquier petición a su I. P.
+
+[Julio García] 19:11:05
+Que vaya al puerto tres mil. Se lo tiene que mandar a esta dirección Ip de dentro.
+
+[Julio García] 19:11:11
+Si le envías algo a un puerto que no tiene registrado a quien enviárselo, lo rechaza.
+
+[Julio García] 19:11:18
+Que ha tenido que hacer el servidor de Google para que el Router.
+
+[Julio García] 19:11:21
+Se guarde que el puerto tres mil.
+
+[Julio García] 19:11:23
+Tiene que mandarlo esto a esta dirección.
+
+[Julio García] 19:11:27
+Ha tenido que abrir los puertos.
+
+[Julio García] 19:11:31
+No suena eso.
+
+[Julio García] 19:11:33
+De las descargas de los videojuegos.
+
+[Julio García] 19:11:35
+Pues, abrir los puertos. No es más que decirle a tu router.
+
+[Julio García] 19:11:38
+Que cuando le llegue una petición a su Ip asociado a un puerto.
+
+[Julio García] 19:11:42
+Se lo mande a una de las I, P. S. De la red Interna.
+
+[Dídac Odena] 19:11:47
+Y cuál es el beneficio de esto, o sea, de de que se utilice otro puerto.
+
+[Dídac Odena] 19:11:52
+Para algo por ejem. Yo que sé a veces la impresora o algo. Te pide que abras puertos.
+
+[Dídac Odena] 19:11:57
+Explícitamente para poder.
+
+[Dídac Odena] 19:12:00
+O sea, que ¿qué beneficio tiene.
+
+[Julio García] 19:12:01
+Si la impresora quiere que abra puerto, es porque quiere que alguien desde fuera de esa red.
+
+[Julio García] 19:12:06
+Pueda acceder a la impresora.
+
+[Dídac Odena] 19:12:08
+Lo he puesto como ejemplo. Eh: ¿No?
+
+[Julio García] 19:12:10
+La idea que hay detrás. Esta es.
+
+[Julio García] 19:12:14
+Poder llegar desde fuera a algo que está dentro.
+
+[Julio García] 19:12:20
+Si no abres el puerto no puedes llegar.
+
+[Julio García] 19:12:23
+Entonces si tú quieres.
+
+[Dídac Odena] 19:12:23
+Pero tenemos un, o sea, tú tienes un puerto, abierto, al menos.
+
+[Dídac Odena] 19:12:29
+Para para todo lo que vayas a recibir de de Internet. No.
+
+[Julio García] 19:12:30
+No.
+
+[Julio García] 19:12:33
+No porque ahí tú eres cliente.
+
+[Dídac Odena] 19:12:35
+Vale, vale.
+
+[Julio García] 19:12:36
+No servidor, que cuando tú eres cliente, tú inicias la conversación.
+
+[Dídac Odena] 19:12:40
+Vale.
+
+[Julio García] 19:12:40
+Como tú. Llegas al servidor.
+
+[Julio García] 19:12:43
+El Router, sin que tú abras ningún puerto. Se guarda esa sesión para que todo lo que responda.
+
+[Julio García] 19:12:48
+Vaya a ti de nuevo.
+
+[Julio García] 19:12:50
+El problema está en cuando tú quieres recibir algo.
+
+[Julio García] 19:12:53
+Sin haber tú establecido la conexión. Primero, cuando tú eres servidor.
+
+[Dídac Odena] 19:12:58
+Vale, vale.
+
+[Julio García] 19:12:59
+Vale, puede ser un servidor web.
+
+[Julio García] 19:13:00
+Un servidor de impresión de impresora, un servidor de correo electrónico, un servidor de contra Strike.
+
+[Julio García] 19:13:06
+Un servidor de un servidor de mule. Vale.
+
+[Julio García] 19:13:10
+Pero si quieres recibir peticiones, tienes que tener el puerto abierto.
+
+[Julio García] 19:13:13
+Si no lo abre, está protegido. Nadie va a llegar a ti.
+
+[Julio García] 19:13:18
+Si lo abre, pues ya desde fuera. El router, te va a enviar todo. Lo que vaya a ese puerto.
+
+[Julio García] 19:13:24
+Por eso abrir los puertos es algo que hay que tocar con cuidado.
+
+[Julio García] 19:13:28
+Que estás exponiendo tu red interna afuera.
+
+[Julio García] 19:13:31
+Pero el router por defecto te protege y nadie que esté fuera si no has iniciado. Tú primero la conversación.
+
+[Julio García] 19:13:37
+Nadie te puede.
+
+[Julio García] 19:13:39
+Atacar, bueno, atacar. Nadie te puede enviar datos.
+
+[Julio García] 19:13:43
+Que un posible vector de ataque.
+
+[Julio García] 19:13:46
+A no ser que ese alguien sea capaz.
+
+[Julio García] 19:13:50
+De colarse dentro de tu red.
+
+[Julio García] 19:13:54
+¿cómo se puede? Te puede colar dentro de su red.
+
+[Julio García] 19:13:58
+Porque si se cuela dentro de la red, ya forma parte de la misma de.
+
+[Julio García] 19:14:04
+Red interna. Y ya sí puede enviar datos aquí sin pasar por el router.
+
+[Julio García] 19:14:10
+Por wifi por cable. Lo que sea vale.
+
+[Julio García] 19:14:14
+El reto está en cómo se cuela aquí.
+
+[Julio García] 19:14:16
+Formas de colarse.
+
+[Julio García] 19:14:18
+Tomar el control de algo que esté dentro.
+
+[Julio García] 19:14:21
+Que, por ejemplo, vale, tú no has abierto el puerto de este ordenador.
+
+[Julio García] 19:14:26
+Pero tienes aquí una impresora sin actualizar desde hace cincuenta años.
+
+[Julio García] 19:14:31
+Tienes el puerto abierto para esta impresora.
+
+[Julio García] 19:14:33
+Esta impresora tiene un malware, un virus, un vector de ataque, una vulnerabilidad.
+
+[Julio García] 19:14:37
+Alguien se aprovecha, toma el control de esta impresora.
+
+[Julio García] 19:14:41
+Y lo peor es que no es que vaya a romperte la impresora es que desde la impresora puede mandar datos.
+
+[Julio García] 19:14:47
+A un Windows que tienes por aquí.
+
+[Julio García] 19:14:51
+O alguien te adivina. La clave de la Wifi.
+
+[Julio García] 19:14:55
+Porque tiene una muy sencilla.
+
+[Julio García] 19:14:57
+O tú te conectas a la wifi a una Wi fi gratuita que tienes por ahí. En el momento que Te Conectas wifi Gratuitas Estás Dentro de la red.
+
+[Julio García] 19:15:04
+Tú aparece aquí.
+
+[Julio García] 19:15:06
+Yeah, no es que tú puedas atacar.
+
+[Julio García] 19:15:08
+Que a lo mejor también te pueden atacar a ti.
+
+[Julio García] 19:15:10
+Porque ya estás en la misma red y te pueden enviar.
+
+[Julio García] 19:15:14
+Paquetes de tráfico directamente a ti, sin que el router te esté protegiendo.
+
+[Julio García] 19:15:22
+Pero hacer. Nat no es más que esto es representar un montón de I Ps. Detrás de otra.
+
+[Julio García] 19:15:27
+Así consigues que en diferentes redes las Ips se puedan repetir.
+
+[Julio García] 19:15:33
+Porque esta Ip nunca va a hablar directamente con esta, sino que van a pasar.
+
+[Julio García] 19:15:36
+A través del router. Este mismo. Concepto lo creas en diferentes capas y ya con las Ips que tienes.
+
+[Julio García] 19:15:43
+Hace grupitos y ya te da para todas las I, Ps. Por eso todos tenemos en nuestra casa. Las mismas direcciones.
+
+[Julio García] 19:15:48
+Porque el router por defecto te crea esa red. La ciento noventa y dos, ciento sesenta y ocho, uno x.
+
+[Julio García] 19:15:53
+Y podemos todos tener la misma dirección. Ip. Pero como cada uno estamos en nuestra casa y protegidos por nuestro Router.
+
+[Julio García] 19:15:59
+Y representada por nuestro Router el router, hacenat.
+
+[Julio García] 19:16:02
+Y así se les ocurrió a lo de versión: cuatro: seguir con hiper versión, cuatro, hasta el punto de que.
+
+[Julio García] 19:16:09
+A mí no me ha hecho falta todavía saber cómo funcionaba. Iper. Versión Seis.
+
+[Julio García] 19:16:14
+Dudas, más o menos ha entendido la idea.
+
+[Julio García] 19:16:17
+¿cómo funciona esto? Hacemos un experimento.
+
+[Julio García] 19:16:20
+Fijaos. Voy a dejar de pintar. Ya. No estoy pintando con él aquí.
+
+[Julio García] 19:16:26
+Vamos a hacer un ping entre nosotros.
+
+[Julio García] 19:16:28
+Vale. Si yo quiero que me hagáis un ping a mí a ver abrirme.
+
+[Julio García] 19:16:36
+Abrir la terminal. Y hacer un ping a mi dirección. Ip, que es la ciento noventa y dos, ciento sesenta, y ocho mil, ciento cincuenta y dos.
+
+[Julio García] 19:16:49
+No me imagina que esto es.
+
+[Julio García] 19:16:53
+Casa, julio.
+
+[Julio García] 19:16:59
+Vale. Y esto es.
+
+[Julio García] 19:17:00
+No pinta aquí. Casa iron, hacker.
+
+[Julio García] 19:17:08
+Casa! Venga casa! Vivac.
+
+[Julio García] 19:17:13
+Esta es tu casa, vida.
+
+[Julio García] 19:17:15
+Este es tu ordenador.
+
+[Julio García] 19:17:17
+¿cuál es tu dirección? I. P.
+
+[Dídac Odena] 19:17:20
+Mi I. P es ciento noventa y dos.
+
+[Dídac Odena] 19:17:22
+Ciento sesenta, y ocho, uno.
+
+[Julio García] 19:17:22
+Ajá.
+
+[Julio García] 19:17:24
+Ajá.
+
+[Dídac Odena] 19:17:25
+Ciento veintinueve.
+
+[Julio García] 19:17:26
+Vale, tú tienes esta dirección. Ip.
+
+[Julio García] 19:17:29
+Tu router seguro que tiene la punto. Uno no.
+
+[Dídac Odena] 19:17:34
+Sí.
+
+[Julio García] 19:17:37
+Ciento noventa y dos, ciento, sesenta y ocho, uno uno.
+
+[Julio García] 19:17:39
+Tienes una concesión con tu rúter que será por wifi o por cable. Está aquí. Pipín.
+
+[Julio García] 19:17:44
+Y tú quieres. Esta es mi casa. Yo te he dicho que mi dirección Ip es la.
+
+[Julio García] 19:17:50
+Ciento cincuenta a cincuenta y dos.
+
+[Julio García] 19:17:54
+Y tú quieres.
+
+[Julio García] 19:17:57
+Enviarme un pin.
+
+[Julio García] 19:18:00
+Que llegue aquí.
+
+[Julio García] 19:18:04
+Qué difícil. Pinta con esto.
+
+[Julio García] 19:18:07
+Tú quieres que el ping salga salga de router vaya por todo Internet y llegue a.
+
+[Julio García] 19:18:11
+A mi ordenador.
+
+[Julio García] 19:18:14
+Yo te he dicho, vale pues hazme. El pin está en mi Ip.
+
+[Julio García] 19:18:18
+Ha podido.
+
+[Julio García] 19:18:20
+No? ¿Por qué.
+
+[Dídac Odena] 19:18:21
+Con el host de destino, inaccesible.
+
+[Julio García] 19:18:25
+Vale.
+
+[Julio García] 19:18:27
+¿por qué cómo va a funcionar esto.
+
+[Julio García] 19:18:31
+Cuando los routers además de hacer n a T, vale. Y además de crearte la red.
+
+[Julio García] 19:18:35
+Tienen lo que se llaman las tablas de rutas.
+
+[Julio García] 19:18:38
+De cuando tú.
+
+[Julio García] 19:18:40
+Pones, que quiere hacer un pin a la ciento veintidós uno cincuenta y dos.
+
+[Julio García] 19:18:47
+Tu ordenador es el primero que dice: Vale.
+
+[Julio García] 19:18:50
+¿dónde tengo que mandar la petición a las ciento noventa y dos ciento sesenta y ocho mil quinientos.
+
+[Julio García] 19:18:55
+Cincuenta y dos. Tu ordenador puede tener también una tabla de rutas.
+
+[Julio García] 19:18:59
+Y siempre tiene una ruta que es como la desconocida.
+
+[Julio García] 19:19:04
+Las tico, es decir.
+
+[Julio García] 19:19:06
+Si no sé a dónde mandarla, se la mando a.
+
+[Julio García] 19:19:09
+El Router.
+
+[Julio García] 19:19:11
+El Router la recibe y hace lo mismo.
+
+[Julio García] 19:19:15
+Si hubiera otro ordenador en tu casa con la Ip, cincuenta y dos.
+
+[Julio García] 19:19:19
+Tu router la tendría registrada. Y diría, se la tengo que mandar a este.
+
+[Julio García] 19:19:23
+De la petición, ni saldría de tu casa. Iría por dentro. Todo.
+
+[Julio García] 19:19:27
+Pero como no la hay, tu rito, dice.
+
+[Julio García] 19:19:30
+Que no hay lo que pasa, que ya ve que está en la misma red. Y te dice Network.
+
+[Julio García] 19:19:34
+Me accesible, pero que quieres ir a otra P de que no hay pues se la mando.
+
+[Julio García] 19:19:38
+A otro router. Que tengo aquí de la operadora.
+
+[Julio García] 19:19:41
+Al router de tú estabas en Barcelona. No Didac.
+
+[Julio García] 19:19:44
+Se la mando al Router, De Barcelona.
+
+[Julio García] 19:19:47
+El Lute de Barcelona, diría, Está dentro de Barcelona. No se lo mando al Router de Cataluña.
+
+[Julio García] 19:19:52
+El Lute de Cataluña, diría: tengo Aquí en Cataluña una.
+
+[Julio García] 19:19:56
+Provincia. Esta e I. P. No observando a españa que está en Madrid.
+
+[Julio García] 19:20:01
+De Madrid la recibe dice: No, sí, lo tengo en Andalucía. Si lo manda en Andalucía. Andalucía dice: Ah, mira, Sí Esa dirección ip.
+
+[Julio García] 19:20:09
+La tengo en mi tabla que está en el de Huelva, se la mando al de Huelva y el de Huelva, Ya se lo mando al de mi Casa, y mi Casa.
+
+[Julio García] 19:20:16
+Yes, lo debería mandar a mi ordenador.
+
+[Julio García] 19:20:18
+El problema es que tú no le has puesto la dirección Ip de mi casa.
+
+[Julio García] 19:20:22
+Ha puesto la dirección Ip de mi ordenador porque has intentado engañar.
+
+[Julio García] 19:20:26
+La dirección Ip de mi ordenador es privada. No es pública.
+
+[Julio García] 19:20:30
+Está protegida por Mi Router.
+
+[Julio García] 19:20:32
+El que tiene la ip pública es mi router.
+
+[Julio García] 19:20:36
+Que yo te tengo que dar la dirección Ip.
+
+[Julio García] 19:20:39
+De mi router, no la de mi ordenador, porque la de mi ordenador es privada. Es de la red. Ciento ocho mil.
+
+[Julio García] 19:20:46
+Que tu router se va a creer que está en tu casa.
+
+[Julio García] 19:20:48
+Porque de las mismas reglas que tienes en tu casa.
+
+[Julio García] 19:20:51
+Cómo averiguo la dirección Ip, que tiene mi router.
+
+[Dídac Odena] 19:20:58
+Viendo el router.
+
+[rafacruiz] 19:20:59
+En Internet.
+
+[Julio García] 19:21:02
+Podría tener una pegatina por fuera o algo así. Pero.
+
+[Julio García] 19:21:05
+No. Cómo funciona.
+
+[Julio García] 19:21:08
+Pues la gente se ha dado cuenta.
+
+[Julio García] 19:21:10
+Claro, cuando tú cuando tú.
+
+[Julio García] 19:21:13
+Paquete llega tu paquete de datos llega a mi ordenador.
+
+[Julio García] 19:21:18
+La dirección Ip origen que yo veo.
+
+[Julio García] 19:21:20
+¿cuál crees que es.
+
+[rafacruiz] 19:21:24
+La del último no.
+
+[Julio García] 19:21:26
+Vamos a este escenario. ¿Vale?
+
+[rafacruiz] 19:21:26
+Salto.
+
+[Julio García] 19:21:28
+Cuando este.
+
+[Julio García] 19:21:31
+Ordenador le manda un mensaje aquí al servidor de Google.
+
+[Julio García] 19:21:34
+El servidor de Google, la dirección Ip origen que ve.
+
+[Julio García] 19:21:39
+En la dirección Ip origen, pero la del último salto, Rafa, pero lo simplificamos.
+
+[Julio García] 19:21:44
+Del router del que ha salido.
+
+[Julio García] 19:21:48
+Uno, dos, tres, cuatro.
+
+[Julio García] 19:21:51
+Ha habido gente muy lista que dice que tú quieres saber cuál es tu dirección ip pública?
+
+[Julio García] 19:21:56
+Yo te lo digo? Me pongo un anuncio aquí de un casino.
+
+[Julio García] 19:22:00
+Y cada vez que quieres consultármela con saberla, pregúntamelo que, como a mí me llega la petición.
+
+[Julio García] 19:22:05
+Yo veo cuál es la de origen. Te digo: ¿Cuál es.
+
+[Julio García] 19:22:07
+Que yo pongo aquí. What.
+
+[Julio García] 19:22:10
+Is my Ip.
+
+[Julio García] 19:22:12
+Y esta gente.
+
+[Julio García] 19:22:15
+Ese es un negocio básicamente.
+
+[Julio García] 19:22:17
+Reciben en su servidor web.
+
+[Julio García] 19:22:19
+Tu petición. Ven la E. P de origen y te la devuelven. Te la pintan.
+
+[Julio García] 19:22:24
+Y aquí te voy a poner el anuncio de juegos de H. B. O el de Microsoft azure y se ganan unos.
+
+[Julio García] 19:22:30
+Con esa cosa tan sencilla que os voy a enseñar cómo se hace con Javascript.
+
+[Julio García] 19:22:35
+Tienen un negocio. Me sale aquí Banner, todo eso.
+
+[Julio García] 19:22:38
+Esta es la dirección.
+
+[Julio García] 19:22:41
+De mi router.
+
+[Dídac Odena] 19:22:46
+Entonces si yo probase a hacer el ping con ese número, sí que saldría.
+
+[Julio García] 19:22:51
+Pruébalo.
+
+[Dídac Odena] 19:22:52
+Cuál era?
+
+[Julio García] 19:22:53
+Aquí. Lo tienes.
+
+[Julio García] 19:22:56
+I don casualidad? No en casa. Julio. Perdón.
+
+[Dídac Odena] 19:23:06
+A Cincuen, no a veintitrés de media.
+
+[Dídac Odena] 19:23:09
+Podemos jugar al Counter: Julio.
+
+[Julio García] 19:23:10
+Podemos? Jugar? Estamos.
+
+[Julio García] 19:23:12
+Un tráfico de cuántos bytes está mandando sesenta y cuatro.
+
+[Dídac Odena] 19:23:16
+Treinta y dos.
+
+[Julio García] 19:23:18
+Treinta y dos bytes de datos, porque luego están los bytes del Protocolo i P, los Bytes del Protocolo Tcp, Los Todo Lo que Hay por abajo, vale cada capa Reserva sus bytes.
+
+[Julio García] 19:23:28
+Pero un paquetito de datos está llegando desde Barcelona.
+
+[Julio García] 19:23:32
+Casa Divac a mi casa.
+
+[Julio García] 19:23:35
+A la pared de mi casa de fuera y está volviendo en cuánto tiempo.
+
+[Dídac Odena] 19:23:40
+Veintitrés milisegundos.
+
+[Julio García] 19:23:42
+En veintitrés milisegundos, ¿vale?
+
+[Sergio Otero] 19:23:43
+Y el Concorde.
+
+[Julio García] 19:23:46
+Pero no ha llegado a mi ordenador todavía.
+
+[Julio García] 19:23:50
+Ha llegado a mi router.
+
+[Julio García] 19:23:54
+Vamos a intentar que llegues hasta mi ordenador.
+
+[Julio García] 19:23:57
+Aún así lo conseguimos para ello, en vez de tener un servidor Icmp, un servidor de Ping.
+
+[Julio García] 19:24:02
+Vamos a levantar.
+
+[Julio García] 19:24:04
+Un pequeño servidor web.
+
+[Julio García] 19:24:06
+Como por ejemplo.
+
+[Julio García] 19:24:09
+Bueno.
+
+[Julio García] 19:24:10
+Vamos a hacer aquí.
+
+[Julio García] 19:24:14
+Simple web.
+
+[Julio García] 19:24:18
+Simply web.
+
+[Julio García] 19:24:20
+Coach index, stml.
+
+[Julio García] 19:24:25
+Go the index, html.
+
+[rafacruiz] 19:24:25
+El el ochenta sigue en abierto no.
+
+[Julio García] 19:24:28
+Hey? No.
+
+[rafacruiz] 19:24:29
+El ochenta no viene abierto el ochenta no.
+
+[Julio García] 19:24:31
+¿no? Porque, además, ¿cuál lo abres?
+
+[rafacruiz] 19:24:33
+Oh, claro.
+
+[Julio García] 19:24:35
+Vale.
+
+[Julio García] 19:24:37
+Html. Cinco.
+
+[Julio García] 19:24:39
+Por aquí.
+
+[Julio García] 19:24:41
+Voy a poner aquí.
+
+[Julio García] 19:24:44
+Hola!
+
+[Julio García] 19:24:46
+Vivac!
+
+[Julio García] 19:24:48
+Bienvenido!
+
+[Julio García] 19:24:51
+A mi. Pc: Vale.
+
+[Julio García] 19:24:54
+Y voy a ejecutar.
+
+[Julio García] 19:24:56
+Un, programa.
+
+[Julio García] 19:25:00
+Que levante un servidor que esté esperando recibir peticiones. En mi dirección, Ip.
+
+[Julio García] 19:25:06
+Voy a hacer Npx: serve.
+
+[Julio García] 19:25:10
+Punto.
+
+[Julio García] 19:25:13
+And pick this.
+
+[Julio García] 19:25:17
+And.
+
+[Julio García] 19:25:22
+Creo que va, a funcionar. Vale.
+
+[Julio García] 19:25:24
+I meant el local tres mil vale.
+
+[Julio García] 19:25:27
+Y si, en vez de poner esta Ip, pongo la mía, que era la cincuenta y dos.
+
+[Julio García] 19:25:32
+También llegó perfecto.
+
+[Julio García] 19:25:34
+Vale. He levantado.
+
+[Julio García] 19:25:36
+En este.
+
+[Julio García] 19:25:40
+Un servidor web que espera recibir peticiones.
+
+[Julio García] 19:25:40
+Equipo.
+
+[Julio García] 19:25:44
+Entonces, si tú ahora pones que vas al puerto ochenta, al puerto, tres mil perdón.
+
+[Julio García] 19:25:49
+Te responde si en tu navegador ahora, en vez de hacer Ping.
+
+[Julio García] 19:25:52
+Pongan en el navegador la Ip de mi casa dos, tres mil.
+
+[Julio García] 19:26:00
+Lo cualquiera. Eso digo Adidas, pero es para todos.
+
+[Julio García] 19:26:09
+Spoiler no va a funcionar. Pero bueno.
+
+[Julio García] 19:26:13
+No funciona.
+
+[Sergio Otero] 19:26:14
+Holyolix.
+
+[Julio García] 19:26:15
+Vale.
+
+[Julio García] 19:26:17
+Por qué no funciona?
+
+[Julio García] 19:26:19
+Porque estás llegando a mi router. Mi router dice: Vale recibo una petición en el puerto tres mil.
+
+[Julio García] 19:26:24
+A cuál de los ordenadores que tengo dentro. Se lo mando.
+
+[Julio García] 19:26:28
+Para eso tengo que abrir el puerto.
+
+[Julio García] 19:26:32
+Me voy a ir a la configuración de mi router.
+
+[Julio García] 19:26:37
+Que debe estar aquí.
+
+[Julio García] 19:26:42
+Alright.
+
+[Julio García] 19:26:44
+Con suerte, tengo contraseña guardada.
+
+[Dídac Odena] 19:26:50
+Dos, tres, cuatro.
+
+[Julio García] 19:26:50
+Me dais un momento que voy a hacerle una foto.
+
+[Julio García] 19:26:52
+You're gonna have an but.
+
+[Dídac Odena] 19:26:53
+Admin, cero, cero, cero, cero.
+
+[Julio García] 19:26:56
+Si tengo una pegatina ahí.
+
+[Julio García] 19:27:01
+Oh, thanks.
+
+[Julio García] 19:27:04
+Dame un segundo que le haga una foto.
+
+[Dídac Odena] 19:27:13
+Lo del Npx. Lo vimos.
+
+[Dídac Odena] 19:27:16
+En algún momento.
+
+[Sergio Otero] 19:27:18
+Es para ejecutar.
+
+[Sergio Otero] 19:27:20
+Scripts, que tiene el.
+
+[Sergio Otero] 19:27:24
+El Npm. Este.
+
+[Dídac Odena] 19:27:25
+Es que es como que me quiere sonar. Sabes.
+
+[rafacruiz] 19:27:28
+Sí. Pero para ejecutar qué fue.
+
+[rafacruiz] 19:27:32
+Algo para instalaciones de algo de paquetes. Creo.
+
+[Dídac Odena] 19:27:35
+Me suena que lo usamos para algo.
+
+[rafacruiz] 19:27:37
+Ninety, five. Creo que fue con Cal.
+
+[Sergio Otero] 19:27:39
+Sí.
+
+[Sergio Otero] 19:27:40
+Para la instalación? Me parece que sí.
+
+[Sergio Otero] 19:27:42
+Que tenía. Venía con ese.
+
+[rafacruiz] 19:27:43
+Let me get.
+
+[Dídac Odena] 19:27:57
+Yo soy pobre, y lo tengo al lado.
+
+[Sergio Otero] 19:27:58
+De aquí de aquí montamos una party.
+
+[Dídac Odena] 19:28:07
+Not right.
+
+[Sergio Otero] 19:28:13
+Por la.
+
+[Julio García] 19:28:28
+Hola, ¿qué pasa esto?
+
+[Sergio Otero] 19:28:29
+Hola!
+
+[Julio García] 19:28:32
+Vuelve.
+
+[Sergio Otero] 19:28:33
+Te pilló andando. Y ahí.
+
+[Julio García] 19:28:34
+Yeah.
+
+[Dídac Odena] 19:28:34
+Le persiguió y se ha perdido.
+
+[Julio García] 19:28:37
+Vale según la foto que le he hecho es.
+
+[Julio García] 19:28:40
+If Zjjm.
+
+[Julio García] 19:28:44
+B, nueve en mayúscula k.
+
+[Julio García] 19:28:49
+Bien estoy en mi router.
+
+[Julio García] 19:28:51
+Mi ruta tiene por aquí una historia que será.
+
+[Julio García] 19:28:55
+Puertos, bien.
+
+[Julio García] 19:28:58
+Vale. Pues le voy a decir.
+
+[Julio García] 19:29:01
+O sea, de hecho, lo tengo. De alguna alguna prueba que he hecho.
+
+[Julio García] 19:29:04
+Me he dejado el puerto abierto, mal por mi parte, pero.
+
+[Julio García] 19:29:08
+Lo tengo hecho: que el puerto ochenta externo.
+
+[Julio García] 19:29:12
+Vaya al puerto tres mil de esta dirección i P.
+
+[Julio García] 19:29:16
+Pero estará en mi dirección. Ip. Sucediera que tendría en algún momento.
+
+[Julio García] 19:29:20
+Lo voy a cambiar y decir que la dirección i p.
+
+[Julio García] 19:29:25
+Okay para cambiarlo.
+
+[Julio García] 19:29:27
+En la cincuenta y dos.
+
+[Julio García] 19:29:31
+Perfecto. Entonces, ahora, si le haces una petición al puerto ochenta de mi Router.
+
+[Julio García] 19:29:37
+Mi router lo va a redirigir al puerto tres mil de este ordenador.
+
+[Julio García] 19:29:42
+Probad a hacerle una petición.
+
+[Dídac Odena] 19:29:45
+Sí que lo hace.
+
+[Julio García] 19:29:47
+Ok, pues, mira.
+
+[Julio García] 19:29:48
+He recibido.
+
+[Julio García] 19:29:50
+Una petición de la Esteip a ver Poned, what is my Ip en Google a ver quién es este.
+
+[Julio García] 19:30:03
+¿quién es ciento, treinta y nueve, cuarenta y siete ciento veintisiete, noventa y tres.
+
+[Dídac Odena] 19:30:08
+Ello.
+
+[Julio García] 19:30:10
+Sí te lo pone ese número. Y si el resto lo aprobáis.
+
+[Dídac Odena] 19:30:12
+Sí, sí, sí.
+
+[Julio García] 19:30:15
+I don't say me pain.
+
+[Julio García] 19:30:16
+Ahí está.
+
+[Dídac Odena] 19:30:21
+Y dice que Estoy en Madrid.
+
+[Julio García] 19:30:27
+Let me actually the voice right?
+
+[Julio García] 19:30:33
+Then hay que probar a poner la Ip de mi router dos ochenta.
+
+[Julio García] 19:30:37
+Que es lo mismo que no poner dos puntos, nada, porque el puerto ochenta.
+
+[Sergio Otero] 19:30:39
+Treinta ciento, veinticinco ciento cincuenta.
+
+[Julio García] 19:30:41
+Vale. Acabo de recibir una de ochenta y tres, sesenta, trece ochenta y siete.
+
+[Julio García] 19:30:45
+Quién es.
+
+[rafacruiz] 19:30:45
+I see that tengo que hacer yo.
+
+[Sergio Otero] 19:30:49
+A mí me ponía que no puede encontrar al host.
+
+[Julio García] 19:30:53
+¿qué estás poniendo que.
+
+[Sergio Otero] 19:30:55
+Ping, ochenta.
+
+[Julio García] 19:30:56
+No Ping, no vamos a están ya estamos hablando de tttp vete al navegador.
+
+[Sergio Otero] 19:30:57
+Uh, but.
+
+[Sergio Otero] 19:31:01
+Ahí está.
+
+[Julio García] 19:31:04
+Bruna, tienes que ir al navegador y poner ochenta treinta ciento. Veinticinco punto ciento cincuenta. El número que pone aquí.
+
+[Sergio Otero] 19:31:12
+Ahora este fui yo.
+
+[Julio García] 19:31:12
+Dos, ochenta.
+
+[rafacruiz] 19:31:16
+Ochenta y tres era yo.
+
+[Julio García] 19:31:19
+Why nada. Ya todo está llegando.
+
+[Julio García] 19:31:22
+A mi ordenador.
+
+[Bruna Martins] 19:31:23
+Treinta, entre veinticinco.
+
+[Julio García] 19:31:24
+Aquí lo tienes en la detrás.
+
+[Bruna Martins] 19:31:25
+Setecientos cincuenta.
+
+[Julio García] 19:31:30
+Bien. Aquí. Estás.
+
+[Julio García] 19:31:32
+Salió la vida.
+
+[Miquel Piña] 19:31:33
+También.
+
+[Bruna Martins] 19:31:34
+Okay.
+
+[Julio García] 19:31:35
+Perfecto.
+
+[Julio García] 19:31:38
+Todos habéis llegado. Mi ordenador ha hecho nada.
+
+[Julio García] 19:31:40
+Haber llegado a mi ordenador. Si yo ahora corto mi servidor web y refresca en la página.
+
+[Julio García] 19:31:47
+¿qué pasa?
+
+[Sergio Otero] 19:31:49
+No se puede acceder.
+
+[Bruna Martins] 19:31:51
+Hmm.
+
+[Julio García] 19:31:53
+Si corto el puerto desactivo.
+
+[Julio García] 19:31:57
+Ya tampoco podéis acceder, pero a seco.
+
+[Dídac Odena] 19:31:59
+Y por qué? Hace primero el el código.
+
+[Julio García] 19:31:59
+Cómo funcionamos.
+
+[Dídac Odena] 19:32:02
+Y justo después, el cuatrocientos cuatro después de devolver la.
+
+[Julio García] 19:32:05
+Donde vení esto.
+
+[Julio García] 19:32:08
+Porque primero.
+
+[Sergio Otero] 19:32:08
+Porque.
+
+[Dídac Odena] 19:32:08
+Sí.
+
+[Julio García] 19:32:10
+Tu navegador, lo que hace a continuación de pedir.
+
+[Julio García] 19:32:13
+La página principal pide el fabicon.
+
+[Julio García] 19:32:16
+You're fabrico. No lo tengo. Entonces.
+
+[Julio García] 19:32:19
+Si me creara un ficherito que fuera fabico, punto Ico.
+
+[Julio García] 19:32:22
+Lo devolvería y lo guarda.
+
+[Julio García] 19:32:26
+Bien, pues estas son las Ip. Es así. Es como los ordenadores hablan entre sí. Así es como reutilizamos la Hiper versión, Cuatro así es como funciona el nat.
+
+[Julio García] 19:32:34
+Y sobre el concepto de puerto.
+
+[Julio García] 19:32:37
+Se ven dos niveles: uno para el Nat.
+
+[Julio García] 19:32:40
+Para que el orden, el router sepa.
+
+[Julio García] 19:32:42
+A qué ordenador de los que tiene dentro.
+
+[Julio García] 19:32:45
+Enviarle la petición. Así abrimos el puerto.
+
+[Julio García] 19:32:49
+Le decimos al Router todo lo que llegue al puerto, ochenta mándalo a este ordenador. Puerto tres mil.
+
+[Julio García] 19:32:55
+Pero ese mismo concepto del puerto.
+
+[Julio García] 19:32:57
+Sucede también en los sistemas operativos, los ordenadores.
+
+[Julio García] 19:33:01
+Porque un ordenador puede estar ejecutando varios servicios a la vez. Varios servidores.
+
+[Julio García] 19:33:05
+Un mismo ordenador puede tener un servidor web, un servidor de base de datos, un servidor de correo, un servidor de videojuego.
+
+[Julio García] 19:33:11
+El sistema operativo cuando recibe una petición, tiene que saber a qué programa mandárselo.
+
+[Julio García] 19:33:17
+Ese es el. Ese es el dos, tres, mil.
+
+[Julio García] 19:33:20
+Cuando yo levanto el servidor.
+
+[Julio García] 19:33:23
+El sistema operativo me asigna el puerto Tres mil del sistema operativo.
+
+[Julio García] 19:33:28
+Para que, cuando este ordenador recibe.
+
+[Julio García] 19:33:30
+Una petición de red.
+
+[Julio García] 19:33:32
+Sepa que se lo tiene que mandar a este programa que se está ejecutando.
+
+[Julio García] 19:33:35
+No podría haber dos programas ejecutándose en el mismo puerto. Me fallaría el segundo al arrancar.
+
+[Julio García] 19:33:40
+Ok.
+
+[Julio García] 19:33:44
+¿qué más os cuento.
+
+[Julio García] 19:33:46
+Hay una Ip que todos los ordenadores tienen hacia adentro.
+
+[Julio García] 19:33:50
+Para su, para todo lo que quiera.
+
+[Julio García] 19:33:52
+Comunicarse dentro de su propio ordenador ya no.
+
+[Julio García] 19:33:55
+Si ni siquiera salir del ordenador.
+
+[Julio García] 19:33:58
+I said, Ip. ¿Cuál es.
+
+[Sergio Otero] 19:34:00
+Ciento. Veintisiete punto cero. Punto, cero. Punto. Uno: no.
+
+[Julio García] 19:34:03
+Exacto.
+
+[Julio García] 19:34:04
+La Ip, que tienen todos los sistemas operativo.
+
+[Julio García] 19:34:07
+Para sí mismo.
+
+[Julio García] 19:34:09
+No place like ciento. Veintisiete cero cero cero.
+
+[Julio García] 19:34:13
+Donde mejor se está. Vale. Hay un montón de memes de este tipo.
+
+[Julio García] 19:34:18
+Bien. Y si yo pongo, si me hago un ping a ciento veintisiete cero, uno.
+
+[Julio García] 19:34:25
+Ahora muy, muy, poquito cero milisegundos porque estoy dentro vale.
+
+[Julio García] 19:34:33
+Que es una V, p, n.
+
+[Julio García] 19:34:36
+Una v, p, n.
+
+[Julio García] 19:34:37
+Es crear como un túnel a través de Internet un túnel quiere decir una conexión a través de Internet.
+
+[Julio García] 19:34:44
+Con algún servidor que está dentro de la red.
+
+[Julio García] 19:34:48
+Para que cuando te comuniques.
+
+[Julio García] 19:34:51
+Con cualquier elemento, de esa red.
+
+[Julio García] 19:34:53
+El elemento de la red con el que te comunicas crea.
+
+[Julio García] 19:34:57
+Que viene de dentro de la red.
+
+[Julio García] 19:35:00
+El Router.
+
+[Julio García] 19:35:02
+Que te protege. Ya no te protege por lo cual puedes acceder a todo lo que haya dentro de la red.
+
+[Julio García] 19:35:09
+Y lo utilizamos en mundo.
+
+[Julio García] 19:35:11
+Corporativos para colocar no.
+
+[Julio García] 19:35:14
+Virtualmente como si estuviéramos dentro de la Oficina.
+
+[Julio García] 19:35:18
+Para acceder a la red de la oficina.
+
+[Julio García] 19:35:22
+Para acceder a servicios y a puertos y ordenadores que no están.
+
+[Julio García] 19:35:25
+Abiertos en el router, que no es tan accesible a través de Internet.
+
+[Julio García] 19:35:30
+Entendéis esa idea y la engancháis con lo que estamos hablando.
+
+[Julio García] 19:35:33
+También se utiliza para que cuando estás en una V, P. N: y hagas una petición en Internet.
+
+[Julio García] 19:35:38
+En vez de salir por el router de tu casa.
+
+[Julio García] 19:35:40
+Salgas por el router de esa red donde esté la V, P, n.
+
+[Julio García] 19:35:45
+Si me conozco, si me conecto.
+
+[Sergio Otero] 19:35:46
+Tipo quiero verme el Catálogo de Netflix de Estados. Unidos. Pero desde españa no puedo me conecto a un servidor de Estados Unidos, por v p n.
+
+[Julio García] 19:35:52
+Y accedo a Internet.
+
+[Sergio Otero] 19:35:53
+Y accedo a netflix.
+
+[Julio García] 19:35:54
+Exacto, vale.
+
+[Julio García] 19:35:57
+O quiero comprarme vuelos más baratos en la moneda de Brasil.
+
+[Julio García] 19:36:04
+Me conecto a un servidor de Vpn que tengo en Brasil.
+
+[Julio García] 19:36:07
+Y cuando me meto en Ryanair Ryanair se cree que estoy comprando vuelo desde Brasil, por ejemplo.
+
+[Bruna Martins] 19:36:11
+The spoiler es más caro desde Brasil.
+
+[Julio García] 19:36:14
+Acá ya lo intente.
+
+[Bruna Martins] 19:36:14
+The Rapper way.
+
+[Julio García] 19:36:16
+Lo intenté yo una vez también porque tenía un servidor en Brasil.
+
+[Bruna Martins] 19:36:18
+Yeah.
+
+[Julio García] 19:36:20
+Del trabajo, pero en algún.
+
+[Sergio Otero] 19:36:22
+He tenido una amiga que creo que estuvo a punto. No sé, si lo llegó a hacer pero iba a hacer lo mismo con.
+
+[Bruna Martins] 19:36:22
+Me salió.
+
+[Sergio Otero] 19:36:26
+La suscripción a los programas De adobe que tú tienes la suscripción mensual.
+
+[Sergio Otero] 19:36:31
+Que aquí son carísimas porque son como cien euros. Una cosa así al mes.
+
+[Sergio Otero] 19:36:35
+Y lo que iba a hacer era conectarse a través de un servidor de la India.
+
+[Sergio Otero] 19:36:40
+Porque estaban como a cinco euros.
+
+[Julio García] 19:36:41
+Y en la cuenta de Youtube Premium, por ejemplo, desde Bulgaria son muy Baratas y Yo tengo amigos desde la Contratan de Bulga.
+
+[Sergio Otero] 19:36:42
+O sea, estaban rupias.
+
+[Bruna Martins] 19:36:44
+Sí, sí.
+
+[Bruna Martins] 19:36:48
+Netflix Domain.
+
+[Dídac Odena] 19:36:48
+Well, a partir de ahora, cuando el julio diga que tiene amigos, vale T.
+
+[Julio García] 19:36:53
+No, no, no, soy yo, no, sé.
+
+[Dídac Odena] 19:36:54
+Tiene otro significa tiene amigos.
+
+[Sergio Otero] 19:36:54
+Amigos.
+
+[Julio García] 19:36:56
+No, no de verdad. Si tengo muchos amigos friquis y yo no me da a la cabeza para tanto.
+
+[Sergio Otero] 19:36:59
+Yeah, le dice El amigo, soy yo.
+
+[Dídac Odena] 19:37:03
+Por eso.
+
+[Julio García] 19:37:05
+Vamos a dar el siguiente pasito y ya os lanzo al descanso. El siguiente pasito es.
+
+[Julio García] 19:37:11
+Que vale. Cada ordenador tiene una dirección Ip.
+
+[Julio García] 19:37:15
+Pero es muy difícil aprenderse cuatro números separados por puntos.
+
+[Julio García] 19:37:20
+Igual que cada uno. Tenemos un número de teléfono móvil.
+
+[Julio García] 19:37:23
+Donde no sé si de momento hemos gastado el cupo ya de teléfono, pero creo que lo que están haciendo Es ponerle un número más y ya está.
+
+[Julio García] 19:37:29
+Pero no nos aprendemos algún teléfono, que es lo que tenemos.
+
+[Julio García] 19:37:33
+Una agenda.
+
+[Julio García] 19:37:36
+Hay muchos que tenemos nuestra agenda en nuestro móvil.
+
+[Julio García] 19:37:38
+Pero otros tenemos agenda en la Cloud para que el mismo número lo tenemos guardado en mi móvil, en el ipad, en mi ordenador y en todo.
+
+[Julio García] 19:37:46
+O ese mismo Concepto se lleva al Del Protocolo Ip.
+
+[Julio García] 19:37:50
+Y se crea un protocolo que se llama.
+
+[Julio García] 19:37:53
+El Dns, que es el Domain Name System.
+
+[Julio García] 19:37:58
+Y no es más que una agenda.
+
+[Julio García] 19:38:01
+En la que le asocia dirección Ip.
+
+[Julio García] 19:38:04
+Nombre de dominio, dirección Ip nombre de dominio.
+
+[Julio García] 19:38:08
+Tú puedes tener tu agenda en tu ordenador.
+
+[Julio García] 19:38:10
+O puedes tener una agenda en Internet. Y si en tu ordenador no lo tienes guardado. Le preguntas a la Internet.
+
+[Julio García] 19:38:16
+¿dónde está la agenda de tu ordenador.
+
+[Julio García] 19:38:19
+En un ficherito.
+
+[Julio García] 19:38:22
+Lo voy a abrir con el code.
+
+[Julio García] 19:38:24
+Que está en máquina. Linux en Windows está en otro lado.
+
+[Julio García] 19:38:28
+En barraedc barrajós.
+
+[Julio García] 19:38:32
+En Windows. Creo que estaba en existen treinta, y dos drivers etc.
+
+[Sergio Otero] 19:38:33
+The System, treinta y dos.
+
+[Julio García] 19:38:37
+Por ahí vale.
+
+[Sergio Otero] 19:38:37
+It. It is the hosts, si no me equivoco.
+
+[Julio García] 19:38:39
+Percejos. Sí, y este fichero, si lo abrimos con el code.
+
+[Julio García] 19:38:43
+Hay que abrirlo con permiso con administrador. ¿Vale? Porque es un fichero delicado y protegido.
+
+[Julio García] 19:38:49
+Lo que me dice es en mi agenda, pero una agenda escrita en I p. Nombre. Que le doy.
+
+[Julio García] 19:38:55
+Pipe el nombre que le doy. Pero si yo pongo aquí que mi Ps Bbva punto com.
+
+[Julio García] 19:39:02
+Guardo.
+
+[Julio García] 19:39:04
+Ahora abro de nuevo el.
+
+[Julio García] 19:39:07
+Serve este.
+
+[Julio García] 19:39:09
+Me meto aquí.
+
+[Dídac Odena] 19:39:11
+Creo que no te ha dejado guardarlo. Eh?
+
+[Dídac Odena] 19:39:14
+Nope.
+
+[Julio García] 19:39:14
+No.
+
+[Julio García] 19:39:25
+Para abrirlo con el códice.
+
+[Julio García] 19:39:29
+Abrirlo con el B. I, M.
+
+[Sergio Otero] 19:39:30
+Decir eso es por usar el linux.
+
+[Julio García] 19:39:32
+Sí que se ha guardado.
+
+[Julio García] 19:39:35
+Vale. Y si ahora me meto en.
+
+[Julio García] 19:39:39
+Bbw a punto com dos tres, mil.
+
+[Julio García] 19:39:45
+Me dice que no estoy por accidente de peces, pero ya estoy en bbva puntuando junto a tres mil.
+
+[Julio García] 19:39:49
+Y si levanto el servidor.
+
+[Julio García] 19:39:51
+El puerto, ochenta.
+
+[Julio García] 19:40:00
+And.
+
+[Julio García] 19:40:02
+Menos Port, ochenta.
+
+[Julio García] 19:40:07
+Alright.
+
+[Julio García] 19:40:08
+Menos Help.
+
+[Julio García] 19:40:10
+Que a ver aquí un.
+
+[Julio García] 19:40:12
+A menos l.
+
+[Julio García] 19:40:19
+Menos L. Ochenta.
+
+[Julio García] 19:40:22
+Momento aquí En Bbva com a secas.
+
+[Julio García] 19:40:27
+Aquí estoy.
+
+[Julio García] 19:40:29
+Aprobada ahora a poner en vuestros ojos.
+
+[Julio García] 19:40:33
+Me Ip bueno, ahora tendría que abrir el puerto. Otra vez. Da igual no lo pongáis, pero.
+
+[Julio García] 19:40:36
+Si yo fuera capaz de acceder a vuestra edcjos y modificarlo.
+
+[Julio García] 19:40:42
+Podríais estar conectando a páginas que creéis que son una página.
+
+[Julio García] 19:40:46
+Y está diciendo: Hay pez que no son como me está pasando a mí.
+
+[Julio García] 19:40:50
+Yo me acuerdo cuando quería jugar al yo, jugaba mucho a un juego. Se llamaba el Lineage.
+
+[Sergio Otero] 19:40:55
+Hmm.
+
+[Julio García] 19:40:56
+Muchísimo. Y yo me quería conectar al servidor y me decía toma bájate este Ted House, y lo pones en c.
+
+[Julio García] 19:41:02
+Mirage dos y seis, treinta y dos driver, etc. Y yo vamos. Me lo bajaba. Lo arrastraba.
+
+[Julio García] 19:41:07
+Si ahí me estamos mandando a.
+
+[Julio García] 19:41:09
+Cuando me metí, tampoco tenía dinero que me pudieran robar. Así que.
+
+[Sergio Otero] 19:41:13
+Es lo que había que hacer en adobe para conseguir las cosas gratis.
+
+[Julio García] 19:41:16
+Correcto, pero fija el peligro que tiene. Están creando una agenda local. Y te puedes estar metido en una página.
+
+[Julio García] 19:41:22
+Que crees que es una página y no es esa página vale.
+
+[Julio García] 19:41:25
+Pasa que el candadito.
+
+[Julio García] 19:41:27
+Tiende a. Y los antivirus te ayudan con eso.
+
+[Julio García] 19:41:31
+Aquí ya me sale el not secure que eso podemos hablar también.
+
+[Julio García] 19:41:35
+Bien, pues, esta es mi agenda local. Pero si me meto en una dirección como bbva.
+
+[Julio García] 19:41:41
+Bueno, sé o Google, Com, que no tengo en mi agenda local.
+
+[Julio García] 19:41:46
+Con mi ordenador se va.
+
+[Julio García] 19:41:48
+A preguntar cuál es la I P a la que se tiene que conectar.
+
+[Julio García] 19:41:52
+Al servidor Dns que Tenga configurado.
+
+[Julio García] 19:41:56
+En cada sistema operativo.
+
+[Julio García] 19:41:58
+Cada red, el servidor de H. C P. Además de darte lo Ip y el Ip de router te da Un servidor de n s.
+
+[Julio García] 19:42:05
+Lo puedes pisar. Y yo aquí en detalle pues tengo el Dns y yo mi servidor Dns: Tengo Ocho ocho ocho ocho.
+
+[Julio García] 19:42:12
+Este es mi servidor de N. I S. O sea, este servidor. Esta Ip es de Google, y es el Servidor, de nes de google.
+
+[Julio García] 19:42:18
+Y yo es el que tengo configurado mi sistema operativo.
+
+[Julio García] 19:42:21
+Para que me diga, para que sea mi agenda básicamente de nombres de dominio.
+
+[Julio García] 19:42:27
+De cuando mi ordenador quiere conectarse a un dominio que no tiene guardado? Pues se lo pregunta.
+
+[Julio García] 19:42:33
+Eso se ve muy rápido. Si yo hago un ping.
+
+[Julio García] 19:42:37
+Being. Hemos visto que manda paquetes a una I. P.
+
+[Julio García] 19:42:39
+Pero se haga un ping a Google com.
+
+[Julio García] 19:42:42
+Lo primero que hace el Ping es irse al servidor D Ns: y preguntar: ¿Cuál es la Ip de Google Com.
+
+[Julio García] 19:42:48
+Esta. Y ya se lo mandas a Ip.
+
+[Julio García] 19:42:51
+Obviamente se la cachea, se la guarda.
+
+[Julio García] 19:42:53
+Para que si accedo a Google Dot, Com luego ya no tiene que preguntarle porque esto no cambia.
+
+[Julio García] 19:42:58
+Todo el rato.
+
+[Julio García] 19:43:00
+Cuando expire, la vuelva a generar de nuevo.
+
+[Julio García] 19:43:03
+I thought i la puerta perdóname.
+
+[Julio García] 19:43:07
+Intendéis esta idea.
+
+[Julio García] 19:43:09
+Cuando tú te compras un dominio.
+
+[Julio García] 19:43:11
+Julio puntocom.
+
+[Julio García] 19:43:13
+Igual. Aquí hay un negocio detrás.
+
+[Julio García] 19:43:15
+Lo que hacen estas empresas es registrarte en la agenda globales que hay en la nube.
+
+[Julio García] 19:43:21
+En todas vale, no hay tantas.
+
+[Julio García] 19:43:23
+Para que tu dominio que te has comprado.
+
+[Julio García] 19:43:26
+Aparezca ahí y lo asocien a la Ip que tú le has dicho.
+
+[Julio García] 19:43:29
+Que la quiere asociar.
+
+[Julio García] 19:43:33
+Y te cobran por ello. Obviamente.
+
+[Julio García] 19:43:37
+Si no quieres comprar.
+
+[Julio García] 19:43:39
+En las empresas. Por ejemplo, cuando te dan un nombre que solo existe en la Intranet.
+
+[Julio García] 19:43:43
+Porque es el único servidor danés que tiene ese contacto guardado. Es el servidor. Dense de la empresa.
+
+[Julio García] 19:43:50
+Esa Ip. Ese nombre. Dominio no existe fuera de la empresa. Cuando está en la empresa, te devuelve el servidor. Tener ese de la empresa.
+
+[Julio García] 19:43:56
+La Ip de la empresa, el nombre de dominio de la empresa.
+
+[Julio García] 19:44:00
+Así. No tienes que pagarlo.
+
+[Julio García] 19:44:03
+I, ¿cuál es el nombre? ¿Lo habías visto antes en el fichero? Si abro el.
+
+[Julio García] 19:44:08
+¿cuál es el nombre de dominio que viene por defecto asociado a mi Ip de mi ordenador.
+
+[Julio García] 19:44:15
+Local host, no por eso cuando me meto en.
+
+[Julio García] 19:44:19
+Localhost.
+
+[Julio García] 19:44:21
+Pues como meterme en ciento veintisiete cero cero, uno.
+
+[Julio García] 19:44:25
+Si queréis ir más guay quitad de los gajo, y os ponéis vuestro yo que sé vida. Punto com Rafa, punto Com Y Rafa com es tu ordenador.
+
+[Julio García] 19:44:32
+Te pones a ello. Para muchas demos lo hago para que quede más pro.
+
+[Julio García] 19:44:35
+Y parezca que está desplegado.
+
+[Julio García] 19:44:38
+Podéis haberlo hecho y le poníais vercel, app no sé qué. Y era local hose en realidad.
+
+[Julio García] 19:44:45
+Iré. Desplegar un momentito.
+
+[Julio García] 19:44:49
+Okay, pues, hemos hablado de Ip. Hemos hablado del nada. Te hemos hablado del Dns. Hemos dado un buen repasito de cómo funciona.
+
+[Julio García] 19:44:57
+El direccionamiento en Internet.
+
+[Julio García] 19:44:59
+Y ya sobre él os doy un descansito de diez minutos. Vale hasta menos cinco.
+
+[Julio García] 19:45:04
+Y nos ponemos a hablar ya de Http a tope que es el Protocolo.
+
+[Julio García] 19:45:07
+Ya de datos que va a ir sobre I p.
+
+[Sergio Otero] 19:45:10
+Okay, that will.
+
+[Julio García] 19:45:10
+Venga ahora.
+
+[Julio García] 19:45:12
+I mean a cinco vale.
+
+[Dídac Odena] 19:54:39
+Si os hubiera pensado antes en lo de la V, P, n.
+
+[Dídac Odena] 19:54:45
+No, no, no, no, no, no.
+
+[Sergio Otero] 19:54:46
+Lo que pasa es que hay que pagarlas.
+
+[Dídac Odena] 19:54:48
+Sí.
+
+[Julio García] 19:54:50
+Okay.
+
+[Sergio Otero] 19:54:50
+Las hay hasta donde yo se las hay gratuitas.
+
+[Sergio Otero] 19:54:52
+Pero te expones, te expones.
+
+[Julio García] 19:54:52
+It allowed that tienen peligro.
+
+[Dídac Odena] 19:54:53
+Claro, pero tiene mucho peligro. No.
+
+[Sergio Otero] 19:54:56
+Igual que tú entras en una red igual a la tuya que te entren.
+
+[Sergio Otero] 19:55:01
+Thor. De hecho, T, o R es un buscador.
+
+[Dídac Odena] 19:55:03
+El motor es.
+
+[Sergio Otero] 19:55:05
+Que que utiliza una.
+
+[Dídac Odena] 19:55:06
+El doctor no es de la deep web.
+
+[Sergio Otero] 19:55:09
+Pero utiliza eso precisamente.
+
+[Julio García] 19:55:12
+Es un navegador que no sale por nunca por la Ip de tu casa, sino que te enmascara.
+
+[Sergio Otero] 19:55:17
+Claro, yo, por ejemplo.
+
+[Sergio Otero] 19:55:19
+No lo utilizo para todo, pero solo para unas cosas. Muy contadas. Hay una serie de pe de pelis, no de páginas donde yo por ejemplo, me descargo pelis.
+
+[Sergio Otero] 19:55:27
+Que en España están capadas. Yo, desde mi ordenador, no soy capaz, pero si utilizo Thor, sí que entro.
+
+[Sergio Otero] 19:55:33
+Es lo que hago, pero luego.
+
+[Sergio Otero] 19:55:35
+Hasta donde yo sé, te conviene. Pagarte una V. P. N: normal.
+
+[Sergio Otero] 19:55:39
+O decente que tampoco son muy caras. A lo mejor son veinte euros al mes o una cosa así.
+
+[Dídac Odena] 19:55:44
+Coño. Me tengo que colgarme. Ya está bien.
+
+[Dídac Odena] 19:55:47
+Depende del lous, depende del rendimiento que la verdad.
+
+[Sergio Otero] 19:55:48
+Claro, depende claro.
+
+[Julio García] 19:55:48
+Depende para lo que quiera. Claro.
+
+[Dídac Odena] 19:55:50
+Pero sí, sí.
+
+[Bruna Martins] 19:55:52
+Yo creo que pagué cincuenta y pico dólares al año.
+
+[Bruna Martins] 19:55:56
+We were not them.
+
+[Sergio Otero] 19:55:57
+Claro es que también por eso te digo depende de cual sea de la oferta que cojas y y todo el rollo.
+
+[Julio García] 19:55:58
+Para ver.
+
+[Bruna Martins] 19:56:01
+Hmm.
+
+[Bruna Martins] 19:56:04
+Si sale más la cuenta.
+
+[Dídac Odena] 19:56:04
+Es que mis padres viven en Alemania y Llevan un montón de años puteados con el Netflix.
+
+[Dídac Odena] 19:56:10
+Porque no.
+
+[Dídac Odena] 19:56:12
+No pueden ver el catálogo de aquí ni.
+
+[Dídac Odena] 19:56:17
+Llevan un montón de tiempo. Jodidos.
+
+[Julio García] 19:56:22
+Luego, cada país tiene sus derechos y tal igual el fútbol no, pues a lo mejor hay países que te dan la liga más barata.
+
+[Julio García] 19:56:28
+Okay en españa sube el precio, porque hay margen de interés. Se han ver de España.
+
+[Julio García] 19:56:33
+Pues con eso también hay bastante movida.
+
+[Julio García] 19:56:39
+Hablando de esto antes, de darle a grabar.
+
+[Julio García] 19:56:43
+Movistar no te deja.
+
+[Julio García] 19:56:47
+O sea.
+
+[Julio García] 19:56:48
+A ver cómo te lo cuento.
+
+[Julio García] 19:56:51
+Movistar, no te deja, poner otro Yonbi.
+
+[Julio García] 19:56:54
+Es otro otra tele de la tele de movistar.
+
+[Julio García] 19:56:58
+Fuera de tu hogar, pero en tu hogar te deja poner todas las que quieras.
+
+[Julio García] 19:57:02
+Pero si tienen un servidor de V P. En tu casa y todo tu amigo y tu familia se conectan a tu casa.
+
+[Julio García] 19:57:08
+Otro poder ver el partido. Nada más que lo pagaba. Uno.
+
+[Julio García] 19:57:10
+Cosas como esa. Hay un montón.
+
+[Julio García] 19:57:15
+Bueno, vamos allá.
+
+[Julio García] 19:57:18
+Comparto.
+
+[Julio García] 19:57:24
+Hemos hablado de Ip, hemos hablado de como dos ordenadores: se comunican y establecen una comunicación bidireccional uno para.
+
+[Julio García] 19:57:31
+Bien. Y luego otra responde.
+
+[Julio García] 19:57:33
+Ahora, ¿qué mensaje nos podemos mandar sobre esa comunicación? Entre dos ordenadores. Nos vamos a ir al protocolo estrella.
+
+[Julio García] 19:57:39
+De las conversaciones que vamos a mantener.
+
+[Julio García] 19:57:43
+Entre ordenadores o entre programas mejor dicho.
+
+[Julio García] 19:57:45
+Pasa que ese programa van a estar en ordenadores diferentes.
+
+[Julio García] 19:57:50
+El protocolo estrella es el Protocolo.
+
+[Julio García] 19:57:53
+Http.
+
+[Julio García] 19:57:55
+El que el cliente le manda. El servidor.
+
+[Julio García] 19:57:57
+Por encima del Protocolo i. P. Un mensaje.
+
+[Julio García] 19:58:01
+Que está formateado con el Protocolo Http.
+
+[Julio García] 19:58:05
+¿cómo es un mensaje? Http.
+
+[Julio García] 19:58:07
+Mensajes. Ttp: Se parece mucho al correo postal. Vale.
+
+[Julio García] 19:58:12
+Es una cartita con un mensaje dentro.
+
+[Julio García] 19:58:18
+El mensaje puede ser de tipo petición.
+
+[Julio García] 19:58:21
+O de tipo respuesta es decir, pues en la carta que va del cliente al servidor.
+
+[Julio García] 19:58:26
+O la carta, la carta que te devuelve.
+
+[Julio García] 19:58:29
+En todas las conversaciones que son cliente, servidor, que es una arquitectura de diseño de programas que se comunican.
+
+[Julio García] 19:58:36
+Siempre funciona de la misma forma. El cliente hace una petición al servidor.
+
+[Julio García] 19:58:41
+Servidor responde. El servidor no puede mandar nada a clientes, y el cliente no le ha hecho una petición antes.
+
+[Julio García] 19:58:47
+Lo mismo pasa en base de datos. Por ejemplo, en correo siempre.
+
+[Julio García] 19:58:53
+El cliente inicia, la conversación y el servidor responde.
+
+[Julio García] 19:58:56
+Un servidor puede dar servicio.
+
+[Julio García] 19:58:59
+A varios clientes a la vez.
+
+[Julio García] 19:59:02
+Recibe peticiones de diferentes clientes. El mismo servidor.
+
+[Julio García] 19:59:05
+Te sirve para varios clientes. ¿De acuerdo?
+
+[Julio García] 19:59:08
+Un cliente con otro no puede hablar. Tiene que tener un servidor.
+
+[Julio García] 19:59:11
+Por lo menos en Http Central.
+
+[Julio García] 19:59:14
+Que reciba el mensaje de un cliente. Se lo mande a otro cliente? ¿Qué es lo que pasa en un chat por ejemplo.
+
+[Julio García] 19:59:21
+Venga, pues vamos al mensaje. El mensaje de petición.
+
+[Julio García] 19:59:24
+Es una carta.
+
+[Julio García] 19:59:26
+Que puede ser de dos tipos.
+
+[Julio García] 19:59:30
+Principales, vale.
+
+[Julio García] 19:59:31
+Un mensaje de tipo Gett.
+
+[Julio García] 19:59:34
+O de tipo post.
+
+[Julio García] 19:59:36
+¿en qué se diferencian los mensajes de tipo Gett y de tipo post.
+
+[Sergio Otero] 19:59:43
+Post lleva.
+
+[Sergio Otero] 19:59:45
+Adjuntado, un cuerpo.
+
+[Sergio Otero] 19:59:47
+O sea, es decir, un contenido a mayores.
+
+[Julio García] 19:59:48
+¿correcto?
+
+[Julio García] 19:59:50
+El mensaje. Http está compuesto de.
+
+[Julio García] 19:59:55
+Unos headers o cabecera, que el símil con el correo postal sería el sobre.
+
+[Julio García] 20:00:01
+Y un body.
+
+[Julio García] 20:00:03
+Que es el contenido del mensaje.
+
+[Julio García] 20:00:05
+El mensaje de tipo Get es un header. Solo. Es un sobre vacío.
+
+[Julio García] 20:00:10
+No tiene body. El body está en blanco.
+
+[Julio García] 20:00:12
+Mientras que mensaje de tipo post.
+
+[Julio García] 20:00:14
+Ya. Si tiene body, entonces para que utilizamos el mensaje de tipo Get.
+
+[Julio García] 20:00:18
+Para enviar simplemente una petición en la que no quiero decir nada.
+
+[Julio García] 20:00:23
+Porque estoy esperando que el servidor me dé información.
+
+[Julio García] 20:00:26
+But get se utiliza para solicitar información al servidor.
+
+[Julio García] 20:00:30
+El post se utiliza, sin embargo, para.
+
+[Julio García] 20:00:32
+Enviar información al servidor que tienes un body donde guardar esa información.
+
+[Julio García] 20:00:37
+Bien que escribes en el.
+
+[Julio García] 20:00:41
+Heather y que escribes en el Body.
+
+[Julio García] 20:00:43
+Llevároslo al correo postal.
+
+[Julio García] 20:00:45
+Qué escribes en el sobre y qué escribes dentro de la carta.
+
+[Sergio Otero] 20:00:50
+En el sobre de quien.
+
+[Sergio Otero] 20:00:52
+Viene hacia dónde va.
+
+[Julio García] 20:00:54
+Qué más.
+
+[Sergio Otero] 20:00:59
+Es una carta poco más. Supongo que pondrías más datos.
+
+[Julio García] 20:01:01
+Le pones el sello que es interesante, verdad.
+
+[Sergio Otero] 20:01:05
+El peso del paquete, los tamaños.
+
+[Julio García] 20:01:05
+El sucio. Vamos ya hace mucho que no mando carta.
+
+[Julio García] 20:01:10
+Lo que en el mundo técnico se conoce como metadatos, es decir, es datos.
+
+[Julio García] 20:01:15
+Sobre el mensaje que no el mensaje en sí.
+
+[Julio García] 20:01:19
+Todo eso. El sitio para ponerlo son los headers.
+
+[Julio García] 20:01:23
+Y el body, sin embargo, es el contenido del mensaje.
+
+[Julio García] 20:01:26
+Entonces en el ajedrez. Vamos a poner todo lo que.
+
+[Julio García] 20:01:29
+Da contexto al mensaje, pero que no es el mensaje en sí.
+
+[Julio García] 20:01:32
+Y en el body. El propio mensaje vale.
+
+[Julio García] 20:01:35
+Y el de mensaje de vuelta siempre es uno completo que tiene Heather y Body.
+
+[Julio García] 20:01:40
+Entonces, cuando hay una conversación, http el cliente manda el servidor. Una de estas cartas.
+
+[Julio García] 20:01:45
+Y el servidor. Lo primero, que hace es ver las headers.
+
+[Julio García] 20:01:48
+Hacerse una idea de lo que viene dentro.
+
+[Julio García] 20:01:52
+Antes de abrirla ¿vale? Y el ajedrez ve quién lo ha mandado.
+
+[Julio García] 20:01:57
+Cuánto, ocupa.
+
+[Julio García] 20:01:58
+De que en qué idioma está lo que hay dentro?
+
+[Julio García] 20:02:04
+Si tiene el sello o no es decir, si está autorizado.
+
+[Julio García] 20:02:08
+Si es un get o un post.
+
+[Julio García] 20:02:11
+Ve un montón de información y ya cuando está ok abre la carta y lee el body.
+
+[Julio García] 20:02:17
+Si lo hay, si no lo hay.
+
+[Julio García] 20:02:19
+Porque es un gueto. All right?
+
+[Julio García] 20:02:21
+Y el mensaje de vuelta el cliente hace lo mismo.
+
+[Julio García] 20:02:26
+Mira las Headers, donde, por ejemplo, hay un header que Se llama Status Code.
+
+[Julio García] 20:02:31
+Que le dice al cliente, sin ni siquiera abrir el mensaje.
+
+[Julio García] 20:02:34
+Si la petición ha ido bien o mal.
+
+[Julio García] 20:02:37
+De qué tipo de bien como de bien como de mal o incluso si es una redirección.
+
+[Julio García] 20:02:42
+Pero también hay gente que te dicen eso, cuánto ocupan.
+
+[Julio García] 20:02:46
+¿en qué idioma está la respuesta escrita.
+
+[Julio García] 20:02:50
+El si las cookies.
+
+[Julio García] 20:02:53
+Toda la información. Vamos a ver las Gederas Tdp: vamos a oírlas aquí.
+
+[Julio García] 20:02:58
+H d d p.
+
+[Julio García] 20:03:00
+Populares o cabeceras.
+
+[Julio García] 20:03:03
+At the P. Más populares.
+
+[Julio García] 20:03:11
+Corazón.
+
+[Julio García] 20:03:14
+Ambas de la.
+
+[Julio García] 20:03:16
+Mira, vamos a verlas un poco. Vale para que os suene las headers. Las cabeceras son.
+
+[Julio García] 20:03:20
+Libres son de parejas de clave. Valor que podría ser cualquier cosa en la clave. Cualquier cosa en la valor.
+
+[Julio García] 20:03:27
+Lo que pasa es que hay algunas que son estándar, porque ya los navegadores y los servidores le dan un significado especial.
+
+[Julio García] 20:03:32
+De la cabecera. Josh.
+
+[Julio García] 20:03:34
+Indica el dominio al que va dirigida la petición.
+
+[Julio García] 20:03:38
+Va a Google com tu cabecera host indica Google com.
+
+[Julio García] 20:03:42
+Si el servidor que lo recibe.
+
+[Julio García] 20:03:44
+No es el dueño de Google com ya sospecha. Vale.
+
+[Julio García] 20:03:48
+User agent identifica.
+
+[Dídac Odena] 20:03:49
+Pero julio. Y si es la respuesta del servidor, el host.
+
+[Dídac Odena] 20:03:55
+Es el.
+
+[Dídac Odena] 20:03:56
+Sería el ordenador del usuario.
+
+[Julio García] 20:03:58
+Javier lo que te mande la respuesta.
+
+[Julio García] 20:04:02
+No, no, no es el diciembre del servidor, vale.
+
+[Julio García] 20:04:07
+Host, de hecho, significa servidor.
+
+[Julio García] 20:04:08
+No bueno. Es José el Anfitrión, no el.
+
+[Julio García] 20:04:13
+You seleyen una cabecera.
+
+[Julio García] 20:04:15
+Que identifica al cliente que hace la petición. El host es para el servidor, el Ibjin, para el cliente.
+
+[Julio García] 20:04:21
+Y ahí suele indicar datos del navegador. Si es un navegador. Pues si es un Google Chrome, versión, no sé Qué Un Safari Un Navegador De móvil el postman.
+
+[Julio García] 20:04:31
+De esa forma el servidor, cuando recibe el mensaje de user again. Y ya sabe.
+
+[Julio García] 20:04:37
+Quién les hace una petición y a lo mejor, si está viéndola en Chrome.
+
+[Julio García] 20:04:41
+Te procesa esa petición de una forma diferente. Así lo estás viendo en un postman.
+
+[Julio García] 20:04:44
+Por ejemplo, y Sedellín ya le da datos.
+
+[Julio García] 20:04:48
+Accept accept es la forma que tienes en un mensaje de decir.
+
+[Julio García] 20:04:53
+Como ¿En qué idioma quiere que me responda.
+
+[Julio García] 20:04:56
+Que es el idioma, el.
+
+[Julio García] 20:04:58
+La tipo de codificación que utilizas para el mensaje http.
+
+[Julio García] 20:05:01
+Porque lo que hay dentro del sobre.
+
+[Julio García] 20:05:03
+Puede ser cualquier cosa texto plano.
+
+[Julio García] 20:05:07
+O lo que tiene sentido en web.
+
+[Julio García] 20:05:10
+Html.
+
+[Julio García] 20:05:12
+O cada vez más. Si en vez de hacer una web estamos haciendo una a P, I.
+
+[Julio García] 20:05:15
+Jason.
+
+[Julio García] 20:05:17
+Pero si tú haces una petición al servidor y quieres que te devuelva en Json.
+
+[Julio García] 20:05:22
+Mandarle esta cabecera. Si quieres que te vuelva html, mándale esta o esta otra.
+
+[Julio García] 20:05:27
+No tiene por qué hacerte? Caso. Eh.
+
+[Julio García] 20:05:29
+Nosotros vamos a hacer servidores web que vamos a ignorar totalmente la Cabecera Zeppe, y le vamos a devolver siempre Json.
+
+[Julio García] 20:05:35
+Pero hay a lo mejor servidores que trabajan con los dos tipos.
+
+[Julio García] 20:05:40
+Y pueden utilizar la cadera a cualquiera hacer para ello. La cabecera estándares están ahí.
+
+[Julio García] 20:05:45
+Si quiere, me gusta, y si no, no me use.
+
+[Julio García] 20:05:47
+Pero ahí están a hacer en coding por si quieres que lo comprima hacer language.
+
+[Julio García] 20:05:54
+Content Type super útil. Content. Type le está diciendo tanto la petición como la respuesta.
+
+[Julio García] 20:05:59
+Cómo está codificado.
+
+[Julio García] 20:06:01
+El contenido.
+
+[Julio García] 20:06:03
+Entonces, si le pones que es aplicación? Json?
+
+[Julio García] 20:06:06
+El navegador te lo renderiza como un Json.
+
+[Julio García] 20:06:10
+Si le pones html te lo redeemiza como html si le pones que es, texto plano, te lo renderiza en texto plano.
+
+[Julio García] 20:06:15
+Si le pones que es multipart from data, se descarga porque es el navegador, se cree que es un fichero.
+
+[Julio García] 20:06:20
+Te genera una descarga.
+
+[Julio García] 20:06:23
+Con tenlenz el tamaño para que antes de abrirlo, pues pueda guardarse un espacio de memoria, etcétera.
+
+[Julio García] 20:06:29
+También hay cabeceras más orientadas a la autenticación y la seguridad una cabecera de Autorization, donde van a ir de Eso Ya hablaremos un montón.
+
+[Julio García] 20:06:36
+La cabecera cuqui. Las cookies ya las veremos a fondo, pero veréis que no son más que cabeceras. Http.
+
+[Julio García] 20:06:42
+I would cookie el corte. Ya lo veremos.
+
+[Julio García] 20:06:45
+Para ver si ve alguna que.
+
+[Julio García] 20:06:48
+Se especialmente interesante con estas me vale.
+
+[Julio García] 20:06:51
+Definitiva pareja de clave valor que tienen un significado especial para el cliente y para el servidor.
+
+[Julio García] 20:06:56
+Cosas de este tipo, pero tú también puedes crear tus propias cabeceras.
+
+[Julio García] 20:07:00
+Lo utilizo. Mucho si tú controlas el servidor en ma controlas el cliente.
+
+[Julio García] 20:07:04
+Quiero enviar un dato lo voy a enviar en esta cabecera.
+
+[Julio García] 20:07:07
+Que le voy a dar el nombre.
+
+[Julio García] 20:07:09
+Que me dé la gana normalmente las que son las que no son estándar.
+
+[Julio García] 20:07:12
+Solemos darle un nombre. Que empiece por X.
+
+[Julio García] 20:07:16
+Pero equis guión.
+
+[Julio García] 20:07:18
+Mejor, dicho.
+
+[Julio García] 20:07:22
+Y esto es básicamente el.
+
+[Julio García] 20:07:24
+Protocolo http un mensaje de ida, un mensaje de vuelta.
+
+[Julio García] 20:07:29
+Dentro. Pero si estamos haciendo una Api.
+
+[Julio García] 20:07:32
+Jason, lo que vamos a meter dentro son.
+
+[Julio García] 20:07:35
+Objeto Json: Y lo que vamos a meter a la respuesta son objetos. Json.
+
+[Julio García] 20:07:39
+Y ambos van a hablar intercambiándose mensajes escritores en Json.
+
+[Julio García] 20:07:43
+Si estamos haciendo una web, la petición va a ser.
+
+[Julio García] 20:07:48
+Texto casi nunca va a tener body, a no ser que envíes un formulario.
+
+[Julio García] 20:07:53
+Y el servidor te va a devolver en el sobre h t m l t s s y javascript.
+
+[Julio García] 20:07:58
+Para que tu navegador lo reciba y lo ejecute el navegador. Lo que hace bien es renderizar Html.
+
+[Julio García] 20:08:03
+Añadirle Ccs y ejecutar javascript.
+
+[Julio García] 20:08:07
+Okay sobre los estatus Codec. Eso sí que nos interesa conocerlo bien.
+
+[Julio García] 20:08:13
+Una de las cabeceras es el status code.
+
+[Julio García] 20:08:16
+En el que el servidor le dice al cliente cómo ha ido la petición.
+
+[Julio García] 20:08:21
+Es un número de la familia, de los doscientos de los trescientos de los cuatrocientos o de los quinientos.
+
+[Julio García] 20:08:28
+Lo tenéis controlado.
+
+[Sergio Otero] 20:08:31
+Alguno.
+
+[Julio García] 20:08:31
+¿vamos a repasarlo?
+
+[Julio García] 20:08:33
+Los mensajes de tipo doscientos.
+
+[Sergio Otero] 20:08:36
+Pregunta antes de empezar.
+
+[Julio García] 20:08:37
+Sí.
+
+[Sergio Otero] 20:08:38
+¿por qué no hay cien.
+
+[Julio García] 20:08:40
+No lo sé. Te digo la verdad.
+
+[Sergio Otero] 20:08:41
+O sea, empieza, empieza a partir de ahí, y ya.
+
+[Julio García] 20:08:46
+Pick. ¿Correcto? No problem. That's right.
+
+[Sergio Otero] 20:08:47
+Vale.
+
+[Julio García] 20:08:50
+¿por qué no hay código de Estado Http.
+
+[Julio García] 20:08:55
+Menor que menor que doscientos.
+
+[Julio García] 20:09:09
+Presume formación provisional.
+
+[Julio García] 20:09:13
+No lo he usado nunca, ¿verdad? No me lo he.
+
+[Julio García] 20:09:18
+Se ve que para menos del cien, te lo reserva para.
+
+[Julio García] 20:09:22
+Información, de.
+
+[Julio García] 20:09:25
+De direccionamiento opuesto no.
+
+[Julio García] 20:09:27
+Mensajes provisionales.
+
+[Julio García] 20:09:29
+You know he estudiado nunca.
+
+[Julio García] 20:09:32
+Mira, aquí viene. Muy bien lo que os quiero contar, aunque lo digo de palabra.
+
+[Julio García] 20:09:35
+Los que son de la familia de los doscientos significan éxito.
+
+[Julio García] 20:09:40
+No sé lo que hay dentro, pero sé que ha ido bien.
+
+[Julio García] 20:09:44
+Y abrir un segundo la puerta.
+
+[Julio García] 20:09:49
+Ahora.
+
+[Julio García] 20:09:52
+Hay subtipos vale el genérico. Serían doscientos que significa doscientos Ok.
+
+[Julio García] 20:09:57
+Pero tienes número más específicos desde el doscientos hasta los doscientos noventa y nueve para decir algo más: no sé lo que ha ido bien.
+
+[Julio García] 20:10:04
+Por ejemplo, el doscientos uno.
+
+[Julio García] 20:10:07
+Significa que ha ido bien y he creado algo.
+
+[Julio García] 20:10:11
+El doscientos dos significa.
+
+[Julio García] 20:10:15
+Aceptado se utiliza. Cuando quiero decirte que la acepto pero que todavía no he hecho. Lo que quiero hacer son mensajes semánticos vale.
+
+[Julio García] 20:10:23
+El significado es el que le quieras, dar. Pero.
+
+[Julio García] 20:10:26
+Suelo utilizar para dejar algo más semántico que represente. ¿Cómo ha ido la petición.
+
+[Julio García] 20:10:31
+Doscientos tres. No me acuerdo. Doscientos cuatro significa no content.
+
+[Julio García] 20:10:35
+Y se utiliza cuando te mando una respuesta que ha ido bien y no te mando contenido.
+
+[Julio García] 20:10:39
+Si bien ha ido bien sin más.
+
+[Julio García] 20:10:43
+Y habrá más. Pero yo con que sepáis el genérico, me sobra.
+
+[Julio García] 20:10:47
+Y a lo mejor el doscientos uno.
+
+[Julio García] 20:10:50
+Pero todo lo de la familia de doscientos significa que ha ido bien.
+
+[Julio García] 20:10:54
+Trescientos son códigos de redirección.
+
+[Julio García] 20:10:57
+Lo que el servidor te quiere decir con el trescientos es.
+
+[Julio García] 20:11:00
+Que no era. Es en otro lado.
+
+[Julio García] 20:11:03
+Está en el trescientos dos y el trescientos tres. Uno es redirección.
+
+[Julio García] 20:11:11
+Momentánea y el otro redirección permanente.
+
+[Julio García] 20:11:14
+Afecta como el navegador se guarda.
+
+[Julio García] 20:11:17
+O se cachea, que hay una redirección. Si se lo guarda para siempre, entonces ya no vuelve a preguntar ahí.
+
+[Julio García] 20:11:22
+O si se lo guarda para un rato, básicamente. Pero.
+
+[Julio García] 20:11:26
+Viene acompañado dime Perdona, adidas.
+
+[Dídac Odena] 20:11:28
+Pero la redirección se ejecuta, o sea, te avisa de que sea ejecutado.
+
+[Julio García] 20:11:34
+Hola!
+
+[Dídac Odena] 20:11:35
+O quiero decir no es un error.
+
+[Sergio Otero] 20:11:39
+So se te debió cortar a ti. Eh?
+
+[Julio García] 20:11:39
+Por ahora pues he perdido.
+
+[Dídac Odena] 20:11:42
+A mí se me corta.
+
+[Julio García] 20:11:43
+No excuse me. Actually, I ha sido cinco segundos perdona, decía la redirección.
+
+[Sergio Otero] 20:11:43
+No, no, no uh te escuchó.
+
+[Dídac Odena] 20:11:47
+No que el, o sea, que la familia de los trescientos es para avisarte.
+
+[Dídac Odena] 20:11:53
+De que ha redireccionado o es un error.
+
+[Julio García] 20:11:55
+No te está. El trescientos dos te está diciendo.
+
+[Dídac Odena] 20:11:58
+Directamente.
+
+[Julio García] 20:12:00
+Que está en otro lado y ya tú vete a ese otro lado.
+
+[Julio García] 20:12:03
+Es una. No te lo hace él.
+
+[Dídac Odena] 20:12:03
+Pero no te lo hace.
+
+[Julio García] 20:12:06
+Viene acompañado siempre con una cabecera.
+
+[Dídac Odena] 20:12:06
+Eso.
+
+[Julio García] 20:12:09
+En la respuesta que se llama location.
+
+[Julio García] 20:12:11
+Que te dice: adónde te tienes que ir.
+
+[Julio García] 20:12:15
+A un paz diferente a una url diferente. Lo que sea vale.
+
+[Julio García] 20:12:18
+Lo que pasa que el navegador automáticamente cuando recibe del servidor un trescientos tres con la cabecera location.
+
+[Julio García] 20:12:26
+Hace inmediatamente un Get allá donde el location le diga que se vaya.
+
+[Julio García] 20:12:30
+That la sensación de que ha sido redireccionado, pero no tu navegador.
+
+[Julio García] 20:12:34
+Ha hecho la petición, ha recibido un trescientos dos y ahora ha vuelto a hacer un get.
+
+[Julio García] 20:12:40
+A donde le ha dicho que se vaya.
+
+[Julio García] 20:12:42
+Okay.
+
+[Julio García] 20:12:45
+Los cuatrocientos ya son errores.
+
+[Julio García] 20:12:49
+Tanto los cuatrocientos como los quinientos.
+
+[Julio García] 20:12:52
+Pero lo interesante es que los cuatrocientos son errores donde la culpa la tiene el cliente.
+
+[Julio García] 20:12:58
+Digo la culpa y también, digo la oportunidad de arreglarlo.
+
+[Julio García] 20:13:03
+Está en tu mano como cliente. No tener ese error.
+
+[Julio García] 20:13:06
+Está el genérico.
+
+[Julio García] 20:13:10
+Que es el cuatrocientos barril pues que significa error genérico, culpa del cliente.
+
+[Julio García] 20:13:14
+Los hay más específicos cuatrocientos uno.
+
+[Julio García] 20:13:18
+Una autora es decir, que es un error de autenticación. Está intentando acceder a un sitio para el que no.
+
+[Julio García] 20:13:24
+Me ha dado información que te identifique y para poder acceder.
+
+[Julio García] 20:13:28
+Cuatrocientos tres es: ¿Estás autenticado? Es decir, sé ¿quién eres.
+
+[Julio García] 20:13:32
+Pero no tienes permiso para llegar ahí.
+
+[Julio García] 20:13:36
+Cuatrocientos cuatro, nos lo sabemos. Todos.
+
+[Julio García] 20:13:39
+No bound cuatrocientos cinco, no me acuerdo, unos cuantos más, pero bueno.
+
+[Sergio Otero] 20:13:43
+But.
+
+[Sergio Otero] 20:13:45
+Badgate Gateway es en el quinientos quinientos tres. Me parece.
+
+[Julio García] 20:13:46
+Buttercur, now.
+
+[Julio García] 20:13:48
+Sí. Okay. Let's see.
+
+[Julio García] 20:13:50
+Exacto y los quinientos.
+
+[Julio García] 20:13:53
+Son bags son errores del servidor.
+
+[Julio García] 20:13:57
+Nunca deberías hacer una aplicación que tú mismo fueras capaz de conseguir un quinientos.
+
+[Julio García] 20:14:01
+Quiere decir que tienes un bag.
+
+[Julio García] 20:14:04
+Eso es bastante importante. Yo le pregunto mucho en entrevistas, porque hay gente que me dice y si no devuelvo un quinientos.
+
+[Julio García] 20:14:09
+Yo, como desarrollador responsable, que tiene un servidor web.
+
+[Julio García] 20:14:13
+Me tienes que sorprender si consigues, un quinientos yo no tengo que saber cómo conseguir un quinientos.
+
+[Julio García] 20:14:17
+Porque eso quiere decir que hay algo que se escapa de mi control, que no tengo controlado y que genero.
+
+[Julio García] 20:14:23
+El error ante cualquier cosa no controlada, que es el quinientos.
+
+[Julio García] 20:14:28
+Internal, server, error.
+
+[Julio García] 20:14:32
+Está reservado para.
+
+[Julio García] 20:14:34
+Errores que sucedan en la comunicación Http, procesando la petición.
+
+[Julio García] 20:14:38
+Donde la culpa la tiene. El servidor.
+
+[Julio García] 20:14:40
+Y tú, por mucho que hagas la petición. No puedes arreglarlo. Tiene que arreglar el servidor.
+
+[Julio García] 20:14:45
+Errores de se pierde la conexión con la base de datos.
+
+[Julio García] 20:14:49
+Hay un bach y se ejecuta algo de código.
+
+[Julio García] 20:14:52
+Que lanza una excepción.
+
+[Julio García] 20:14:54
+Pero lo tienes que arreglar.
+
+[Julio García] 20:14:57
+Okay.
+
+[Julio García] 20:14:59
+Y esos son los códigos. Que sepáis el doscientos el, trescientos dos el cuatrocientos y el quinientos me sobra. Vale. Pues siempre podemos utilizar el genérico.
+
+[Julio García] 20:15:07
+My pacíficos ya son para nota.
+
+[Julio García] 20:15:12
+Y esto sería la buena introducción al Protocolo Http para que ya.
+
+[Julio García] 20:15:16
+Ahora vamos a estar todo el rato haciendo peticiones, viendo la respuesta y con el inspector del navegador hablar abierto o el postman.
+
+[Julio García] 20:15:24
+Postman, no llegamos a instalar todos y lo probamos, al menos.
+
+[Julio García] 20:15:28
+Hacer una petición. Ahora lo hacemos.
+
+[Julio García] 20:15:30
+Para hacer intercambiar mensaje. Http: y ver el body que le mando el body que me devuelve las.
+
+[Julio García] 20:15:38
+Del que le mando el arjedder que me devuelven.
+
+[Julio García] 20:15:40
+Donde nosotros vamos a manejar el cliente y nosotros vamos a manejar el servidor.
+
+[Julio García] 20:15:44
+Pero con dos gorras diferentes. Vale como cuando hacíamos funciones.
+
+[Julio García] 20:15:48
+Imaginándonos que no somos la misma persona.
+
+[Julio García] 20:15:51
+Lo que pasa que cuando decíamos el local, estamos desarrollando.
+
+[Julio García] 20:15:53
+Podemos ser la misma persona. Pero cuando está haciendo servidor.
+
+[Julio García] 20:15:56
+No te fías del cliente.
+
+[Julio García] 20:15:59
+You're talking no te fías del servidor.
+
+[Julio García] 20:16:02
+Esa idea ya la reforzaré más.
+
+[Julio García] 20:16:04
+Pero la que se me hace un poco a la Cámara.
+
+[Sergio Otero] 20:16:04
+El cliente siempre va a encontrar la manera de.
+
+[Sergio Otero] 20:16:07
+I've had habrás pensado en todas las maneras.
+
+[Julio García] 20:16:08
+Tú como servidor.
+
+[Sergio Otero] 20:16:11
+Y él va a ser la ilógica.
+
+[Julio García] 20:16:11
+Mhm.
+
+[Julio García] 20:16:12
+Got it correct.
+
+[Julio García] 20:16:15
+Un meme ahí de cosas de cuadra y de prueba.
+
+[Julio García] 20:16:18
+Que dice el estoy probando mi aplicación el y es como te pito a un bar.
+
+[Julio García] 20:16:24
+Y dice: Entra miguel ingeniero de cua pide una cerveza, pide menos una cerveza.
+
+[Julio García] 20:16:29
+Pide mil cervezas, pide abc cerveza.
+
+[Julio García] 20:16:32
+Todo controlado llega mi cliente de ¿verdad? Mi usuario me dice: ¿Dónde está el baño? Y sale ardiendo todo vale.
+
+[Julio García] 20:16:40
+Que sí, porque es muy difícil.
+
+[Sergio Otero] 20:16:43
+En la en la empresa donde estaba.
+
+[Julio García] 20:16:43
+I was.
+
+[Sergio Otero] 20:16:45
+Pasa una cosa así estaban desarrollando como una especie de app.
+
+[Sergio Otero] 20:16:49
+Móvil para acceder a un estudio. No sé qué historias. Y resulta que bueno, lo crearon. Le hicieron pruebas y demás historias.
+
+[Sergio Otero] 20:16:57
+Y cuando la pusieron en ejecu en producción.
+
+[Sergio Otero] 20:17:00
+Ya lo estaban probando. Los clientes.
+
+[Sergio Otero] 20:17:02
+Hubo uno que sabía que era una aplicación móvil. Consiguió entrar desde el ordenador.
+
+[Sergio Otero] 20:17:07
+In descalabró todo.
+
+[Julio García] 20:17:09
+Ya.
+
+[Julio García] 20:17:12
+Es complicado, la verdad para empezar todos. Por eso hay una industria entera alrededor.
+
+[Julio García] 20:17:18
+Bueno, vamos al lío. Vamos, a.
+
+[Julio García] 20:17:21
+Empezar que está sonando.
+
+[Julio García] 20:17:24
+Vamos a empezar a construir.
+
+[Julio García] 20:17:26
+Nuestras propias aplicaciones de servidor web.
+
+[Julio García] 20:17:30
+Me voy a poner. Obviamente, lo vamos a hacer en Javascript en ser una librería para que no tuviéramos que Hacer Un servidor web desde cero.
+
+[Julio García] 20:17:36
+We Sellita, que se llama Express, que es la que nos va a acompañar durante todo el módulo.
+
+[Julio García] 20:17:41
+Pero vais a ser vosotros los clientes.
+
+[Julio García] 20:17:46
+Vais a utilizar un cliente. Http.
+
+[Julio García] 20:17:49
+Que tenéis instalado a lo mejor. Sí, a lo mejor no que se llama postman.
+
+[Julio García] 20:17:54
+Lo tenéis instalado todos.
+
+[Julio García] 20:17:56
+O instalando. Si no metéis en la página web.
+
+[Julio García] 20:17:59
+Por ejemplo, el postman Download.
+
+[Julio García] 20:18:02
+Y vamos a intentar unos días utilizar en vez del navegador postman.
+
+[Julio García] 20:18:06
+Postman. Es un cliente. Http.
+
+[Julio García] 20:18:08
+Pero optimizado para trabajar con Json y no con Html.
+
+[Julio García] 20:18:14
+El navegador. Lo que hace muy bien es pintarte el Html.
+
+[Julio García] 20:18:17
+Osman: lo que hace muy bien pintarte el Json, dejarte ver las cabeceras.
+
+[Julio García] 20:18:22
+Voy a enseñarte, el código dejarte, mandar parámetros.
+
+[Julio García] 20:18:25
+Pero al final son peticiones.
+
+[Julio García] 20:18:27
+A una Url donde ponen la Ip y donde pones el puerto.
+
+[Julio García] 20:18:31
+You, pone el ajedrez, donde pone el body.
+
+[Julio García] 20:18:35
+Bajadlo todo porfa.
+
+[Julio García] 20:18:38
+Yo mientras voy a ir haciendo aquí un pequeño servidor.
+
+[Julio García] 20:18:48
+Voy a hacer. De cero.
+
+[Julio García] 20:18:58
+No, estoy bajando.
+
+[Sergio Otero] 20:19:01
+Okay.
+
+[Julio García] 20:19:01
+Vale.
+
+[Bruna Martins] 20:19:15
+Me sale que si quiero permitir la sedes públicas y privadas acciones aplicación.
+
+[Julio García] 20:19:19
+Hey? De verdad que sí.
+
+[Bruna Martins] 20:19:20
+But see no.
+
+[Julio García] 20:19:23
+Magic.
+
+[Julio García] 20:19:26
+Voy a volver a poner otra señal.
+
+[Julio García] 20:19:56
+Muy bien, correcto.
+
+[Julio García] 20:20:05
+Um. No me dice que espere doscientos noventa y cinco segundos.
+
+[Julio García] 20:20:12
+It's gonna get that one of our lucky.
+
+[Julio García] 20:20:14
+Refresco, la página.
+
+[Sergio Otero] 20:20:17
+Yo siempre tengo dudas. Cuando me salen las alertas extras de seguridad bueno en mi caso es El Windows.
+
+[Sergio Otero] 20:20:23
+De si permitir el acceso a redes privadas y redes públicas.
+
+[Sergio Otero] 20:20:27
+¿cuál deberíamos normalmente permitir.
+
+[Julio García] 20:20:33
+Nothing, no lo sé, la verdad que no lo he.
+
+[Julio García] 20:20:36
+No tengo problema.
+
+[Dídac Odena] 20:20:42
+Creo que no las he rechazado nunca.
+
+[Julio García] 20:20:43
+I think I've got that area.
+
+[Sergio Otero] 20:20:46
+Es el firewall que suele saltar.
+
+[Sergio Otero] 20:20:50
+Para crear una excepción.
+
+[Julio García] 20:21:00
+El postman pues que bueno voy a ir probándolo yo.
+
+[Julio García] 20:21:04
+Lo tenéis ya todo instalado.
+
+[Julio García] 20:21:07
+Ejecutándose. Sí, pues vamos a aparcarle un momento. Vamos a crear un servidor.
+
+[Julio García] 20:21:12
+Os enseño cómo.
+
+[Julio García] 20:21:15
+Y empezamos a probarlo vosotros más de peticiones. Respondemos desde mi ordenador, etc.
+
+[Julio García] 20:21:20
+Vamos a crear para ello un proyecto de node.
+
+[Julio García] 20:21:23
+Me crea una carpetita. Que se llama intro express. Está vacía.
+
+[Julio García] 20:21:27
+Y vamos a crear aquí un proyecto de node.
+
+[Julio García] 20:21:30
+¿cómo inicio un proyecto de node.
+
+[Julio García] 20:21:33
+Con mi gestor de paquetes. Npm.
+
+[Julio García] 20:21:36
+I. O. Npm. Init.
+
+[Julio García] 20:21:38
+Esto me pregunta un montón de cosas.
+
+[Julio García] 20:21:40
+Que, como se llama la descripción, bla, bla, bla, bla.
+
+[Julio García] 20:21:44
+Y lo que acaba haciendo es crear un ficherito packet. Json.
+
+[Julio García] 20:21:49
+Hasta aquí bien.
+
+[Julio García] 20:21:51
+Cómo me instalo una librería.
+
+[Julio García] 20:21:55
+Decírme.
+
+[Sergio Otero] 20:21:58
+Npm. Install.
+
+[Julio García] 20:21:59
+Mp y el nombre de la librería. La librería con la que vamos a trabajar. Se llama Express.
+
+[Julio García] 20:22:06
+Una vez instalar.
+
+[Julio García] 20:22:08
+Esto me habrá creado mi package. Lock.
+
+[Julio García] 20:22:10
+Con todo el registro.
+
+[Julio García] 20:22:12
+Versiones, dependencia de la dependencia, etcétera.
+
+[Julio García] 20:22:15
+Y mino de modules, donde están todas las librerías.
+
+[Julio García] 20:22:18
+Voy a abrir esta carpetita con el code y esta carpeta ya es un proyecto de node.
+
+[Julio García] 20:22:23
+Me voy a crear un ficherito que voy a llamar.
+
+[Julio García] 20:22:26
+Index. Js: apps vale, mi entry point.
+
+[Julio García] 20:22:29
+El programa que voy a ejecutar.
+
+[Julio García] 20:22:32
+Caso de Riac, cuando yo hacía un Npx convite, ya me daba todos los ficheros creados ahora aquí vamos a crearlo desde cero el proyecto vale.
+
+[Julio García] 20:22:40
+Pero aquí ya voy a programar.
+
+[Julio García] 20:22:43
+No, de.
+
+[Dídac Odena] 20:22:44
+Tenemos que seguirlo. Contigo. Julio: ¿Esto.
+
+[Julio García] 20:22:45
+No hace falta, no hace falta o dejar espacio luego para que lo hagáis.
+
+[Julio García] 20:22:49
+Lo que sí tenéis que entender todo lo que está haciendo vale que hasta ahora era proyecto. No dice: era una librería bien.
+
+[Julio García] 20:22:54
+Ahora vamos a requerir la librería.
+
+[Julio García] 20:22:57
+Trabajamos con import, export.
+
+[Julio García] 20:22:59
+O con required.
+
+[Julio García] 20:23:03
+En Riad trabajamos con import export. No.
+
+[Sergio Otero] 20:23:05
+Hmm, hmm.
+
+[Julio García] 20:23:06
+Eso se hace poniéndole aquí.
+
+[Julio García] 20:23:11
+Tipo copilo de ayuda también que no me acuerdo. ¿Cómo era.
+
+[Julio García] 20:23:15
+Tipo módulo módulo. En el momento que Pones el Type Módulo ya.
+
+[Julio García] 20:23:19
+Node sabe que en este proyecto se trabaja con exports que no se trabaja con required.
+
+[Julio García] 20:23:24
+Aquí. Ahora hacemos.
+
+[Julio García] 20:23:27
+Import.
+
+[Julio García] 20:23:30
+Express.
+
+[Julio García] 20:23:32
+From Express a ver si esto funciona.
+
+[Julio García] 20:23:36
+Y exprés. Lo que me devuelve cuando yo lo importo es una función.
+
+[Julio García] 20:23:40
+Que si la ejecuto creó la App.
+
+[Julio García] 20:23:43
+Aquí tenemos el copiloto.
+
+[Julio García] 20:23:47
+Y ahora sobre esa App.
+
+[Julio García] 20:23:50
+Le lanza un listen y lo que hace él escuchar. Levantar un servidor, Http en el puerto. Que yo le pongo aquí.
+
+[Julio García] 20:23:57
+Vamos a ponerlo en el puerto tres mil.
+
+[Julio García] 20:24:00
+Y le puede pasar un Callback, que es una función que se va a ejecutar cuando ya esté listo.
+
+[Julio García] 20:24:05
+Voy a poner ready.
+
+[Julio García] 20:24:09
+Fijaos? ¿Qué poquitas líneas para crear un servidor web.
+
+[Julio García] 20:24:13
+Vamos a probarlo.
+
+[Julio García] 20:24:15
+Si ahora yo hago.
+
+[Julio García] 20:24:17
+Si quiero hacer Npm: Randef.
+
+[Julio García] 20:24:21
+¿cómo puedo hacer que esto funcione.
+
+[Julio García] 20:24:30
+Tengo que irme al packet. Json.
+
+[Sergio Otero] 20:24:31
+Tendrías que descripts.
+
+[Julio García] 20:24:32
+En script crear un script que se llame dev.
+
+[Julio García] 20:24:35
+Que ejecute el comando.
+
+[Julio García] 20:24:38
+I think caso no de A. P. Js.
+
+[Julio García] 20:24:41
+Si quiero que mi script de dep funcione en modo Livereload, esto es, que cada vez que guardo.
+
+[Julio García] 20:24:46
+Se refresca para que no tenga que estar continuamente haciendo control c.
+
+[Julio García] 20:24:51
+Lo ejecutó con el menos menos Watch.
+
+[Julio García] 20:24:54
+Ya lo trae no de serie. A partir de las últimas versiones.
+
+[Julio García] 20:24:57
+Y directamente mira los cambios en el fichero.
+
+[Julio García] 20:25:00
+O en su dependencia, y si reinicia automáticamente si cambia para def, lo ponemos así.
+
+[Julio García] 20:25:06
+Ahora ya sí. En el primer Rounder.
+
+[Julio García] 20:25:09
+Ready.
+
+[Julio García] 20:25:11
+Puedo poner en vez de red y ready.
+
+[Julio García] 20:25:16
+Listening ready on Http Barbara, localhost.
+
+[Julio García] 20:25:21
+The Mail Vale.
+
+[Julio García] 20:25:25
+Ejecuto de nuevo ready.
+
+[Julio García] 20:25:27
+Si dejo este arrancado y lo intento levantar de nuevo.
+
+[Julio García] 20:25:35
+No puede haber funcionado.
+
+[Julio García] 20:25:40
+No está funcionando. Es que no puedo levantar dos aplicaciones en el mismo puerto.
+
+[Julio García] 20:25:47
+Va a borrar.
+
+[Julio García] 20:25:49
+Me conecto.
+
+[Julio García] 20:25:51
+Pero en vez de hemos dicho que en vez de utilizar el navegador, vamos a utilizar el poshman.
+
+[Julio García] 20:25:55
+Entonces, ahora, todos.
+
+[Julio García] 20:25:58
+Vamos a poner aquí.
+
+[Julio García] 20:26:00
+Claro, si pongo localhost tres mil.
+
+[Julio García] 20:26:05
+Y le hago un get.
+
+[Julio García] 20:26:08
+Fijaos. ¿Cómo funciona? Pongo arriba la url.
+
+[Julio García] 20:26:10
+Voy a quitar esto de aquí.
+
+[Julio García] 20:26:14
+La puedo guardar.
+
+[Julio García] 20:26:15
+Y le doy a enviar. Veo si es un gueto, un post. Le doy a enviar.
+
+[Julio García] 20:26:21
+Que me ha respondido.
+
+[Julio García] 20:26:24
+Un status quo de cuatrocientos, cuatro.
+
+[Julio García] 20:26:27
+En los headers.
+
+[Julio García] 20:26:29
+La cabecera X powered by express.
+
+[Julio García] 20:26:32
+Content, security, protein.
+
+[Julio García] 20:26:34
+Contain length la que ocupa.
+
+[Julio García] 20:26:37
+And bytes la fecha.
+
+[Julio García] 20:26:39
+Las cabeceras que el servidor de Express tiene por defecto.
+
+[Julio García] 20:26:42
+Y en el body. Me ha dado.
+
+[Julio García] 20:26:44
+Le digo que lo vea en.
+
+[Julio García] 20:26:46
+Raw. Esto que es un Html.
+
+[Julio García] 20:26:51
+El Content Type es Html por lo cual por eso, pues Man: sabe que, por defecto lo tiene que visualizar en Html.
+
+[Julio García] 20:26:59
+You know, and cuatrocientos cuatro. Esto es porque el servidor de Express, por defecto si le pides cualquier U. R. L.
+
+[Julio García] 20:27:04
+Que no tenga registrada, que ahora vamos a ver cómo registrar. Te da un cuatro cero, cuatro.
+
+[Julio García] 20:27:08
+Vamos a ver si conseguís vosotros llegar aquí.
+
+[Julio García] 20:27:11
+Vale para eso. Tengo que abrir el puerto en un momento que ponga bien la contraseña.
+
+[Julio García] 20:27:19
+T j m p.
+
+[Julio García] 20:27:22
+Muy bien, eh?
+
+[Julio García] 20:27:25
+Ahora sí voy a abrir otro en el puerto.
+
+[Julio García] 20:27:34
+Perfecto.
+
+[Julio García] 20:27:43
+To annoy.
+
+[Julio García] 20:27:50
+Vaya!
+
+[Julio García] 20:27:53
+Dejo la página.
+
+[Julio García] 20:27:57
+En seguir viendo no me he cargado mi router.
+
+[Julio García] 20:28:03
+Probar si lo he abierto vale.
+
+[Julio García] 20:28:05
+Tenéis que conectaros a la Ip de mi router.
+
+[Julio García] 20:28:08
+Que era ésta: ochenta. Treinta, ciento. Veinticinco ciento cincuenta.
+
+[Julio García] 20:28:13
+What http.
+
+[Julio García] 20:28:15
+Bueno, aquí en el.
+
+[Sergio Otero] 20:28:22
+Tenemos que especificar el puerto. También no.
+
+[Julio García] 20:28:25
+And si no pones nada por defecto, se intenta conectar al.
+
+[Julio García] 20:28:29
+Al ochenta.
+
+[Julio García] 20:28:39
+Se supone que está abierta.
+
+[Julio García] 20:28:45
+Funciona.
+
+[Sergio Otero] 20:28:46
+Not Get, era ochenta treinta ciento. Veinticinco ciento. Cincuenta no.
+
+[Julio García] 20:28:50
+Te tiene que haber devuelto con el postman o con el navegador.
+
+[Bruna Martins] 20:28:53
+Ah! Vale! Vale!
+
+[Sergio Otero] 20:28:54
+Para para para pro.
+
+[rafacruiz] 20:28:55
+Funciona.
+
+[Julio García] 20:28:57
+Okay. Okay.
+
+[Bruna Martins] 20:28:59
+Como el el Get post Knowledge.
+
+[Bruna Martins] 20:29:05
+And not found.
+
+[Julio García] 20:29:06
+I'm good, Martha.
+
+[Dídac Odena] 20:29:06
+Y ya está.
+
+[Julio García] 20:29:08
+Con error, cannot, get.
+
+[Dídac Odena] 20:29:10
+Si copiáis y pegáis vigilad que hay un espacio, entre el, entre las dos barras y el ochenta.
+
+[Bruna Martins] 20:29:14
+Pero tú dijiste post no.
+
+[Dídac Odena] 20:29:18
+And and books, and get.
+
+[Bruna Martins] 20:29:21
+Inget.
+
+[Bruna Martins] 20:29:25
+Sí.
+
+[Bruna Martins] 20:29:27
+Cuatro cero, cuatro, también.
+
+[Dídac Odena] 20:29:31
+Pero te sale bajo el el contenido.
+
+[Bruna Martins] 20:29:33
+Sí, a mí sí.
+
+[Bruna Martins] 20:29:37
+El. Html.
+
+[Julio García] 20:29:38
+A todo funciona.
+
+[Julio García] 20:29:40
+Vale. Vamos a intentar ahora.
+
+[Julio García] 20:29:44
+Registrar una ruta, vale, o sea, ya ya hemos conseguido levantar un servidor web.
+
+[Julio García] 20:29:48
+Con un servidor Http con la Librería Express es tan sencillo como esto vale. Siempre es.
+
+[Julio García] 20:29:54
+Importó la librería, creo, la aplicación y abro el punto. Listen.
+
+[Julio García] 20:29:58
+En un puerto o en otro lo pongo aquí. Lo puedo hacer que el.
+
+[Julio García] 20:30:02
+Puerto venga de una variable de entorno.
+
+[Julio García] 20:30:07
+Pero básicamente es esto.
+
+[Julio García] 20:30:08
+La magia sucede entre que creo la aplicación y la pongo a escuchar. Aquí es donde registro, rutas.
+
+[Julio García] 20:30:14
+Cómo se registran rutas con App.
+
+[Julio García] 20:30:17
+Punto bet. O pp. Post.
+
+[Julio García] 20:30:20
+Appet es una función que recibe dos parámetros.
+
+[Julio García] 20:30:25
+El paz, donde voy a definir la ruta.
+
+[Julio García] 20:30:29
+Y la función que se va a ejecutar.
+
+[Julio García] 20:30:32
+Cuando Express reciba la petición.
+
+[Julio García] 20:30:35
+Un callback.
+
+[Julio García] 20:30:37
+Esta función recibe tres parámetros.
+
+[Julio García] 20:30:41
+Bueno, dos de momento.
+
+[Julio García] 20:30:43
+El primero.
+
+[Julio García] 20:30:45
+Representa a la petición.
+
+[Julio García] 20:30:47
+El segundo a la respuesta lo cual lo solemos llamar riquezas y res.
+
+[Julio García] 20:30:52
+Greg y rest de request y response.
+
+[Julio García] 20:30:54
+Nueva request. Response.
+
+[Julio García] 20:30:56
+Pero es más corto rec y res.
+
+[Julio García] 20:31:00
+Así es como registró una ruta en mi aplicación. Con esto ya hago.
+
+[Julio García] 20:31:04
+Que cuando hagáis una petición, get a Barra.
+
+[Julio García] 20:31:09
+Se ejecute esta función.
+
+[Julio García] 20:31:12
+Probátelo.
+
+[Sergio Otero] 20:31:13
+Es un poco como el Mooc.
+
+[Julio García] 20:31:15
+Es un poco como El Moc o El Mock, que es un poco como esto.
+
+[Julio García] 20:31:21
+Probadlo ahora, si ahora hacéis un get que está pasando.
+
+[Julio García] 20:31:28
+Puede que se quede pillado, y no termine de cargar nunca.
+
+[Julio García] 20:31:33
+Podéis adivinar el por qué?
+
+[Dídac Odena] 20:31:34
+Sí porque no lo has dicho nada o sea se ha quedado abierto sin.
+
+[Miquel Piña] 20:31:36
+No devuelve nada.
+
+[Julio García] 20:31:39
+Porque esta función no hace nada. Entonces.
+
+[Julio García] 20:31:42
+Podría decir, Vale, pero devuelven, the fine no.
+
+[Julio García] 20:31:45
+Es que la respuesta no se genera.
+
+[Julio García] 20:31:47
+Con el return de la función.
+
+[Julio García] 20:31:49
+Se genera con una función del objeto response.
+
+[Julio García] 20:31:55
+Hay varias. Vale, ya tengo todas estas.
+
+[Julio García] 20:31:58
+Zen Json, render redirect en.
+
+[Julio García] 20:32:02
+Si hago un sem.
+
+[Julio García] 20:32:03
+Esta es una función que genera una, respuesta este tttp.
+
+[Julio García] 20:32:06
+Que recibe un texto que puede decir Hola que asse.
+
+[Julio García] 20:32:11
+Probarlo ahora.
+
+[Julio García] 20:32:16
+Os he mandado ahora un código doscientos.
+
+[Julio García] 20:32:18
+Con el texto, o la clase.
+
+[Julio García] 20:32:21
+Si en vez de poner aquí antes de poner el send, podría hacer un punto estatus.
+
+[Julio García] 20:32:26
+Decirle aquí, que en vez de ser un doscientos un doscientos tres.
+
+[Julio García] 20:32:35
+Probadlo.
+
+[Julio García] 20:32:38
+Ahora, es decir, un doscientos tres que significa no autoritativo información.
+
+[Julio García] 20:32:45
+Pero yo voy cambiando aquí la respuesta que os devuelvo y hacer la petición.
+
+[Julio García] 20:32:48
+Y recibís esta respuesta Ok.
+
+[Julio García] 20:32:51
+Si no le ponéis un punto estatus.
+
+[Julio García] 20:32:53
+Por defecto, devuelve un doscientos.
+
+[Julio García] 20:32:57
+Vamos a hacer un redirecto.
+
+[Julio García] 20:33:00
+Bueno, vamos a en vez de enviar un texto. Voy a enviar un Json.
+
+[Julio García] 20:33:07
+Ponerlo así. Voy a poner.
+
+[Julio García] 20:33:10
+Jason que ponga message.
+
+[Julio García] 20:33:12
+Hello!
+
+[Julio García] 20:33:15
+Si ahora hacemos la petición.
+
+[Julio García] 20:33:18
+Recibimos un Json.
+
+[Julio García] 20:33:20
+Sin embargo.
+
+[Julio García] 20:33:22
+Veis que lo recibís, pero no se pinta. Como un Json.
+
+[Julio García] 20:33:25
+Se pinta como texto.
+
+[Julio García] 20:33:28
+¿por qué? Porque la cabecera de la respuesta.
+
+[Julio García] 20:33:31
+Sigue siendo texto html.
+
+[Dídac Odena] 20:33:36
+Pero aunque lo conviertas tú con el visor que te sale aquí, ahí, o sea, justo ahí donde le das al h m.
+
+[Julio García] 20:33:36
+Vamos a cambiar.
+
+[Julio García] 20:33:42
+Si aquí le das a Json.
+
+[Julio García] 20:33:43
+Ya le estás diciendo al Postman.
+
+[Julio García] 20:33:45
+Olvídate del content type que te manda por defecto y trátalo como si fuera un Json.
+
+[Julio García] 20:33:51
+Pero vamos a intentar que lo descubra.
+
+[Julio García] 20:33:53
+Solo vamos a cambiar la cabecera de.
+
+[Julio García] 20:33:56
+Contenta. Y vamos a hacerle un rest.
+
+[Julio García] 20:33:59
+Headers.
+
+[Julio García] 20:34:05
+Creo que era así.
+
+[Julio García] 20:34:19
+Gracias. Reset header content. Type, le voy a poner aplication. Json.
+
+[Julio García] 20:34:24
+Si al hacer la petición de nuevo.
+
+[Julio García] 20:34:27
+Ahora ya la cabecera es Aplication Json.
+
+[Julio García] 20:34:30
+Y por defecto, te lo pintas, te lo reconoce como si fuera un yes.
+
+[Julio García] 20:34:37
+Si utilizamos en vez de resem.
+
+[Julio García] 20:34:41
+Tres punto. Json.
+
+[Julio García] 20:34:46
+Y le mandamos un objeto.
+
+[Julio García] 20:34:48
+Esto sucede automáticamente.
+
+[Julio García] 20:34:53
+Tres. Json: Es lo que hemos hecho antes.
+
+[Julio García] 20:34:57
+Pero con una sola función, te man, te convierte este objeto a Json.
+
+[Julio García] 20:35:02
+Y te pone la cabecera con Ten Jason, lo cual si vamos a devolver. Json, vamos a trabajar siempre con res punto Json.
+
+[Julio García] 20:35:11
+Acuerdo.
+
+[Julio García] 20:35:12
+Llega a estos dos, a mí? No.
+
+[Julio García] 20:35:18
+Vale voy a poner aquí. Ahora. Vamos a ver un poco que podemos hacer con el objeto rec.
+
+[Julio García] 20:35:24
+Voy a poner un console log.
+
+[Julio García] 20:35:26
+De todo el objeto rec.
+
+[Julio García] 20:35:31
+Cuándo va? A salir.
+
+[Julio García] 20:35:33
+Este Consejo reloj.
+
+[Julio García] 20:35:35
+Primero, ¿dónde saldría este consejo reloj?
+
+[Julio García] 20:35:38
+En la consola que está ejecutando.
+
+[Julio García] 20:35:42
+Este programa. Cuando estábamos en Riad.
+
+[Julio García] 20:35:44
+El runtime sucedía en el navegador.
+
+[Julio García] 20:35:48
+Pero ahora el runtime es el servidor, por lo cual cuando estamos haciendo a P. I cuando estamos haciendo el Servidor todos los logs salen.
+
+[Julio García] 20:35:53
+En la consola.
+
+[Julio García] 20:35:57
+He recibido una petición aquí.
+
+[Julio García] 20:35:59
+No venga limpio. Dale f cinco uno de vosotros porfa.
+
+[Julio García] 20:36:03
+Venga Sergio.
+
+[Julio García] 20:36:06
+If it didn't gonna demanda la petición de nuevo.
+
+[Sergio Otero] 20:36:07
+Eh?
+
+[Julio García] 20:36:08
+Para que yo vea el Consejo.
+
+[Sergio Otero] 20:36:09
+Casi mejor que lo mande otro porque a mí me estaba dando problemas en instalar. Así que paré y me puse a ver porque.
+
+[Julio García] 20:36:14
+Vale, vale.
+
+[Julio García] 20:36:15
+By the way, para Limpio Dale, Rafa.
+
+[Sergio Otero] 20:36:15
+Ambas cosas no podían.
+
+[Julio García] 20:36:22
+Vale he recibido y se ha hecho un console log.
+
+[Julio García] 20:36:25
+De un objeto rec que tiene todas estas propiedades incoming message.
+
+[Julio García] 20:36:30
+Y aquí un montón de.
+
+[Julio García] 20:36:32
+Cosas para que ya sabes que son como privadas.
+
+[Julio García] 20:36:37
+Let me see, veo alguna interesante.
+
+[Julio García] 20:36:40
+Tiene aquí.
+
+[Julio García] 20:36:45
+Me estáis haciendo peticiones.
+
+[Julio García] 20:36:49
+A ver.
+
+[Julio García] 20:36:50
+Tiene que haber algo por aquí.
+
+[Julio García] 20:36:52
+Yeah, red punto para que tiene.
+
+[Julio García] 20:36:56
+Rec punto.
+
+[Julio García] 20:37:03
+Intentando a ver si encuentro algo que sea interesante, pero igual. Está en un método.
+
+[Julio García] 20:37:09
+La quiero ver por ejemplo, la Ip.
+
+[Julio García] 20:37:13
+Le voy a decir aquí que me lo ha.
+
+[Julio García] 20:37:15
+I'll pedido al copilot.
+
+[Julio García] 20:37:20
+Yo, sé, que, por ejemplo, Copilot.
+
+[Julio García] 20:37:27
+Const. I, p.
+
+[Julio García] 20:37:29
+Like punto Ip: Estaba fácil.
+
+[Julio García] 20:37:32
+Conspuff.
+
+[Julio García] 20:37:34
+El punto pas con mezod.
+
+[Julio García] 20:37:37
+Dentro del objeto rec lo que tengo es atributos.
+
+[Julio García] 20:37:40
+Y métodos relacionados con la petición.
+
+[Julio García] 20:37:43
+Mientras que dentro de rest tengo atributos y métodos relacionados con la respuesta.
+
+[Julio García] 20:37:47
+Donde con estos atributos me permiten acceder al método de la petición que he recibido.
+
+[Julio García] 20:37:53
+El paz, donde recibe una petición.
+
+[Julio García] 20:37:55
+Y la Ipe, que ha hecho la petición.
+
+[Julio García] 20:37:57
+Lo cual puedo hacer un console log.
+
+[Julio García] 20:38:01
+Gracias. Copilot, tal que así.
+
+[Julio García] 20:38:07
+Levanto de nuevo. A ver refresca.
+
+[Julio García] 20:38:11
+A tener la petición.
+
+[Julio García] 20:38:13
+Uh me coge la Ip: bueno, no está. Ya sale de atrás.
+
+[Julio García] 20:38:19
+Y ahí tengo toda vuestra Ip. No sé si os acordáis de antes identificar.
+
+[Julio García] 20:38:24
+A ver que me está aquí haciendo mucho.
+
+[Julio García] 20:38:27
+I.
+
+[Bruna Martins] 20:38:28
+Yo creo que la mía es la dos, dos, uno. Finalmente.
+
+[Julio García] 20:38:31
+A ver la ensalada de hambruna.
+
+[Julio García] 20:38:35
+El above the one.
+
+[Julio García] 20:38:36
+Entonces no sé, ¿quién es.
+
+[Julio García] 20:38:40
+La ley de.
+
+[Julio García] 20:38:43
+And I did it.
+
+[Dídac Odena] 20:38:44
+La noventa y tres.
+
+[Julio García] 20:38:45
+Miguel.
+
+[Miquel Piña] 20:38:48
+La que empieza por setenta y nueve. Esa es.
+
+[Julio García] 20:38:50
+Eres la cuarenta y cuatro, y Rafa.
+
+[Julio García] 20:38:55
+Perfecto, puedo hacer.
+
+[Julio García] 20:39:00
+Your Ip.
+
+[Julio García] 20:39:03
+¿puedo hacer esto.
+
+[Julio García] 20:39:06
+Conectaros. Ahora darle la petición.
+
+[Julio García] 20:39:08
+Yo doy la Ip que soy? No.
+
+[Julio García] 20:39:11
+Ya le puedo poner los anuncios ya he creado la aplicación de What is my Ip y punto com.
+
+[Julio García] 20:39:15
+Eso es lo que hace básicamente.
+
+[Julio García] 20:39:19
+Bien. Así se crean rutas.
+
+[Julio García] 20:39:23
+En la ruta. Le asocio una función y puedo hacer que mi servidor ejecute algo la función. Lo que me dé la gana.
+
+[Julio García] 20:39:29
+Cada vez que recibo una petición.
+
+[Julio García] 20:39:31
+Puedo crear varias.
+
+[Julio García] 20:39:34
+Puedo hacer un get en barra.
+
+[Julio García] 20:39:37
+Ah!
+
+[Julio García] 20:39:40
+Aquí welcome to a.
+
+[Julio García] 20:39:47
+Puede hacer una ruta en barrabés.
+
+[Julio García] 20:39:53
+Y así puedo crear.
+
+[Julio García] 20:39:55
+Diferentes rutas en el mismo servidor web.
+
+[Julio García] 20:39:59
+Que respondan de diferente forma.
+
+[Julio García] 20:40:03
+A la misma petición, donde lo que cambia el usuario me indica esa barra que quiere acceder.
+
+[Julio García] 20:40:09
+Y así puedes crear un Api con un montón de paths diferente.
+
+[Julio García] 20:40:13
+Se entiende hasta aquí.
+
+[Julio García] 20:40:17
+Lo cual hacer Apis con Express va de.
+
+[Julio García] 20:40:19
+Programar estas funciones registrar la ruta y programar estas funciones, porque.
+
+[Julio García] 20:40:23
+En función de adónde hagan la petición.
+
+[Julio García] 20:40:27
+Harás una cosa u otra y generarás una respuesta u otra.
+
+[Julio García] 20:40:32
+Puedes manejar peticiones? Get.
+
+[Julio García] 20:40:35
+O puedes manejar peticiones post.
+
+[Julio García] 20:40:39
+Para manejar una petición post.
+
+[Julio García] 20:40:41
+En vez de poner a punto get pongo Apb post.
+
+[Julio García] 20:40:45
+Se pueden repetir. ¿Vale? Si son.
+
+[Julio García] 20:40:50
+Puede ser Albarra también.
+
+[Julio García] 20:40:52
+Lo que no es un post.
+
+[Julio García] 20:41:00
+Bien, ¿cuál era la diferencia entre un Getin Post.
+
+[Sergio Otero] 20:41:05
+Tiempos llevo un body.
+
+[Julio García] 20:41:07
+Bien. Entonces lo que vais a querer desde.
+
+[Julio García] 20:41:10
+Cuando estáis procesando un body.
+
+[Julio García] 20:41:13
+Es un post perdón. Es acceder al body.
+
+[Julio García] 20:41:18
+Ponerlo. Aquí y vamos a.
+
+[Julio García] 20:41:21
+Hacer un, rest, send.
+
+[Julio García] 20:41:25
+¿qué hacemos? Esto? Vale.
+
+[Julio García] 20:41:27
+Voy a devolver como un ping pong.
+
+[Julio García] 20:41:30
+He recibido un post con el body y el body que he recibido.
+
+[Julio García] 20:41:34
+Venga hacer un post ahora.
+
+[Julio García] 20:41:46
+Yo sale.
+
+[Julio García] 20:41:50
+Lo mismo que a mí.
+
+[Bruna Martins] 20:41:52
+Sí, no.
+
+[Julio García] 20:41:54
+Enviarme un body.
+
+[Bruna Martins] 20:41:55
+El mío sale un Html Aquí.
+
+[Julio García] 20:41:58
+So el de un cuatro, cero. Cuatro.
+
+[Bruna Martins] 20:42:01
+Espera un momento.
+
+[Dídac Odena] 20:42:03
+Pero el body? ¿Cómo? ¿Cómo hay que ponerlo.
+
+[Bruna Martins] 20:42:04
+Ah, claro.
+
+[Julio García] 20:42:07
+We made out aquí aquí en Postman tenéis una sección que se llama Body.
+
+[Bruna Martins] 20:42:07
+You stay in the Mall.
+
+[Julio García] 20:42:12
+Arriba de marcas. ¿En qué formato quieres que esté el body.
+
+[Julio García] 20:42:17
+No quiere mandarle. Body. Quieres que esté en formato con data.
+
+[Dídac Odena] 20:42:20
+Y si.
+
+[Julio García] 20:42:20
+En nuestro caso cómo queremos codificar el body.
+
+[Julio García] 20:42:26
+Vamos a hacer una, a P. I.
+
+[Julio García] 20:42:29
+Vamos a trabajar con bodies en formato.
+
+[Dídac Odena] 20:42:31
+Json.
+
+[Julio García] 20:42:32
+Entonces vais a ir a raw.
+
+[Julio García] 20:42:35
+Y en el selector de la derecha, selecciona Json.
+
+[Julio García] 20:42:38
+Y aquí escribir Jason.
+
+[Bruna Martins] 20:42:39
+Vale, lista.
+
+[Julio García] 20:42:43
+Escribimos Json: Pongo, Aquí.
+
+[Julio García] 20:42:47
+Na Mejulio.
+
+[Julio García] 20:42:49
+Lo envío. Sin embargo, me sigue diciendo.
+
+[Julio García] 20:42:53
+I'll be fine. Pasa a todos.
+
+[Julio García] 20:42:57
+Bien esto sucede porque la aplicación Express por defecto, no sabe decodificar.
+
+[Julio García] 20:43:02
+Bodies en formato, json.
+
+[Julio García] 20:43:06
+Tiene que haber algo que suceda en la aplicación que coja el body de la petición armado Json y lo guarde dentro de red punto body.
+
+[Julio García] 20:43:14
+Para que eso funcione. Tengo que hacer simplemente esto.
+
+[Julio García] 20:43:18
+Yeah, I'm gonna sugiere.
+
+[Julio García] 20:43:22
+App, i u s expression.
+
+[Julio García] 20:43:24
+Este concepto se llama middleware. Lo veremos en detalle conforme sigamos avanzando con Express.
+
+[Julio García] 20:43:29
+Y es una función que se va a ejecutar para todas las peticiones. Vaya la ruta que vaya.
+
+[Julio García] 20:43:34
+On the Bungalowpp dot Us. Es esto? Se ejecuta para todas las peticiones. Es un vídeo bueno ya lo veremos.
+
+[Julio García] 20:43:41
+Lo que hace Express Json es.
+
+[Julio García] 20:43:43
+Recibe la petición.
+
+[Julio García] 20:43:45
+Decodifica el Json lo guarda en rec body.
+
+[Julio García] 20:43:50
+Y la petición continúa hasta que llegue a tu ruta.
+
+[Julio García] 20:43:53
+Lo cual, gracias a escribir la línea cinco.
+
+[Julio García] 20:43:57
+Ahora ya.
+
+[Julio García] 20:43:59
+Si funciona. Y esto me dice Recibir post with body. Ya puedo empezar a recibir el body.
+
+[Julio García] 20:44:06
+Si tenéis que hacer una aplicación.
+
+[Julio García] 20:44:09
+Y de un perdón, una ruta, un empo. Y en que es al final cómo se llama esto.
+
+[Julio García] 20:44:15
+Una lógica que se ejecuta cuando recibimos una petición Get o post en una ruta.
+
+[Julio García] 20:44:19
+Y que ahí quieres acceder al body para algo.
+
+[Julio García] 20:44:21
+Tienes que cargar el miedo. Webexpress, Json, con app I u. S.
+
+[Julio García] 20:44:25
+Y acceder a él con rec bodi.
+
+[Julio García] 20:44:32
+Qué más me queda hemos visto cómo acceder a las Headers también que es con Red Header Mandarme, el Header.
+
+[Julio García] 20:44:41
+And name, young header.
+
+[Julio García] 20:44:45
+Perfecto el rec get.
+
+[Julio García] 20:44:48
+Me permite acceder.
+
+[Julio García] 20:44:50
+A la cabecera y usureiyen.
+
+[Julio García] 20:44:55
+Perdón a la cabecera que sea. Le pongo aquí el nombre.
+
+[Sergio Otero] 20:44:55
+It.
+
+[Sergio Otero] 20:44:58
+Una pregunta en ningún momento de.
+
+[Julio García] 20:44:59
+Dime.
+
+[Sergio Otero] 20:45:02
+Get, tienes que definir un retorno.
+
+[Julio García] 20:45:06
+No devuelvan, define.
+
+[Julio García] 20:45:08
+Porque la respuesta no se genera con el returno se genera con respecto yes.
+
+[Julio García] 20:45:13
+La función se ejecuta. Acaba.
+
+[Julio García] 20:45:15
+Y puede generar una respuesta o no.
+
+[Julio García] 20:45:19
+Pero el return de la función no hace nada.
+
+[Julio García] 20:45:21
+De hecho. ¿Y si hago esto, esa es muy buena pregunta. Bueno, vamos a terminar con historia, sedellín. Y ahora.
+
+[Sergio Otero] 20:45:21
+But.
+
+[Julio García] 20:45:26
+Regancho contigo volver a hacerme un get.
+
+[Julio García] 20:45:30
+Y mandarme la cabecera user legend.
+
+[Julio García] 20:45:34
+Con un valor.
+
+[Dídac Odena] 20:45:37
+El valor tiene que ser.
+
+[Dídac Odena] 20:45:39
+Lo que sé.
+
+[Julio García] 20:45:41
+Sí con lo que sea con vuestro. Nombre por ejemplo.
+
+[Bruna Martins] 20:45:49
+No sé, si hice bien.
+
+[Julio García] 20:45:51
+A ver puedo hacer el Get.
+
+[Bruna Martins] 20:45:53
+I get.
+
+[Julio García] 20:45:55
+Sí.
+
+[Julio García] 20:46:01
+Bueno, es que, por defecto.
+
+[Julio García] 20:46:04
+Alguien me ha mandado a la cabecera pues y se le oyen equis Equis X, ¿quién ha sido.
+
+[Julio García] 20:46:08
+Rafa, por la risa.
+
+[Julio García] 20:46:11
+The Irak.
+
+[rafacruiz] 20:46:12
+Han sido ochenta. Y cinco. Años yo creo, no.
+
+[Julio García] 20:46:14
+Vale. Venga el doscientos uno que no me acuerdo ¿quién es.
+
+[Julio García] 20:46:17
+Cambiarle la cabecera y user agent y ponme bruna.
+
+[Julio García] 20:46:21
+Aquí hay una sección en la petición que son las headers.
+
+[Bruna Martins] 20:46:25
+Ah! Vale!
+
+[Julio García] 20:46:25
+Aquí cambias a Luis Reygen y Pones. Aquí.
+
+[Julio García] 20:46:28
+Hola, ¿cómo lo habéis hecho para editarla?
+
+[Julio García] 20:46:31
+Añadirla Abajo no.
+
+[Dídac Odena] 20:46:31
+Pero es que a mí en en header me salía todo vacío. ¿Eh? O sea, y me sale simplemente el k value y.
+
+[Bruna Martins] 20:46:32
+User.
+
+[Julio García] 20:46:34
+Porque yo tengo porque tengo ya aquí.
+
+[Bruna Martins] 20:46:38
+En.
+
+[Julio García] 20:46:39
+When I la clave user agent y el value.
+
+[Julio García] 20:46:43
+Julio. Por ejemplo.
+
+[Bruna Martins] 20:46:43
+Vale, vale, use it.
+
+[Julio García] 20:46:47
+Right?
+
+[Bruna Martins] 20:46:48
+Impruna.
+
+[Julio García] 20:46:51
+Vale, pues ya estamos viendo, como desde el servidor, acceder a datos que vienen en el mensaje de la petición.
+
+[Julio García] 20:46:57
+Datos como el Body con Rect Body, Express, Json.
+
+[Julio García] 20:47:00
+Y datos como el Header, Red Get y cualquier cabecera.
+
+[Julio García] 20:47:05
+Así podríamos procesar cualquier cabecera que venga en el body.
+
+[Julio García] 20:47:09
+También hemos visto cómo acceder al path.
+
+[Julio García] 20:47:12
+Donde más en una petición Get, podemos enviar datos.
+
+[Julio García] 20:47:17
+Tenía que volver contigo sergio. Y la pregunta era: Ah.
+
+[Julio García] 20:47:21
+Ya me acuerdo.
+
+[Julio García] 20:47:25
+Sergio le estaba llamando la atención con razón que este a Pepe Goet.
+
+[Julio García] 20:47:29
+Es una función, pero el return de la función te da igual.
+
+[Julio García] 20:47:31
+Y correcto.
+
+[Sergio Otero] 20:47:31
+Claro, yo lo digo porque funciona como el mooc hasta hasta lo que hemos visto entonces en el M o c tú siempre devolvías.
+
+[Sergio Otero] 20:47:38
+O sea, especificabas que el return.
+
+[Sergio Otero] 20:47:41
+Era un http. Response: Json: o Sin punto Json lo que quieras.
+
+[Julio García] 20:47:43
+Pues aquí.
+
+[Julio García] 20:47:45
+Aquí funciona de forma síncrona, es decir, la función se ejecuta.
+
+[Julio García] 20:47:49
+La función puede o no generar una respuesta.
+
+[Julio García] 20:47:52
+La función se ejecuta y acaba.
+
+[Julio García] 20:47:55
+Pero yo puedo hacer algo como esto.
+
+[Sergio Otero] 20:48:13
+Cuando le pones la barra bajas por algo.
+
+[Julio García] 20:48:15
+No para como cuando pones el punto en los mil escribiendo.
+
+[Sergio Otero] 20:48:19
+Y eso se interpreta así simplemente.
+
+[Julio García] 20:48:21
+En la barra baja es simplemente para visualmente.
+
+[Julio García] 20:48:26
+Separar lo la ignora totalmente el intérprete.
+
+[Julio García] 20:48:31
+Aprovisualmente estoy leyendo diez mil más fácil que sea algo así.
+
+[Sergio Otero] 20:48:37
+Pero o sea.
+
+[Julio García] 20:48:37
+There para eso, ya que lo pongo.
+
+[Sergio Otero] 20:48:39
+Estaría convirtiendo.
+
+[Sergio Otero] 20:48:41
+Digamos, que solo trataría como un string y lo pasaría.
+
+[Julio García] 20:48:42
+No es como si fueron.
+
+[Julio García] 20:48:45
+No como si fuera un comentario, no el intérprete. Aquí ve lo mismo que aquí.
+
+[Julio García] 20:48:51
+De hecho, lo puedes poner aquí también porque visualmente.
+
+[Julio García] 20:48:54
+La responsabilidad de ponerlo en los millares. Es tuya.
+
+[Julio García] 20:49:01
+¿qué he hecho aquí.
+
+[Julio García] 20:49:03
+La función se ejecuta cuando recibe un get.
+
+[Julio García] 20:49:07
+Pero no genera las respuestas hasta dentro de diez segundos.
+
+[Julio García] 20:49:12
+La función acaba y este sistema se queda ahí.
+
+[Julio García] 20:49:14
+Fijado. Hacedme la petición.
+
+[Julio García] 20:49:18
+Divide un get en vuestro forma extray todavía pensando, no.
+
+[Julio García] 20:49:22
+Y otro.
+
+[Julio García] 20:49:24
+De otro.
+
+[Julio García] 20:49:26
+Otra de segundo.
+
+[Julio García] 20:49:28
+Ya uno se la ha dado.
+
+[Julio García] 20:49:31
+Saludo también.
+
+[Julio García] 20:49:35
+Para que veáis cómo.
+
+[Julio García] 20:49:37
+No es que la función devuelva es que la función genera una respuesta cuando le dé la gana.
+
+[Julio García] 20:49:45
+Vale.
+
+[Julio García] 20:49:47
+Volvemos a recibo una request.
+
+[Julio García] 20:49:50
+En la recuest. Puedo coger datos del usuario del path de las cabeceras donde hemos visto la Ip.
+
+[Julio García] 20:49:57
+Del body si es un post.
+
+[Julio García] 20:49:58
+Donde más puede haber información.
+
+[Julio García] 20:50:01
+En la petición del usuario.
+
+[rafacruiz] 20:50:03
+Los parámetros.
+
+[Julio García] 20:50:05
+Que son los parámetros.
+
+[rafacruiz] 20:50:07
+Not quite.
+
+[Julio García] 20:50:08
+Los que paran vale.
+
+[Julio García] 20:50:10
+Jurídi, Paramé es un buen sitio donde enviar información.
+
+[Julio García] 20:50:14
+Cómo se accede a los datos del guariparam.
+
+[Julio García] 20:50:19
+And backpuntes queri.
+
+[Julio García] 20:50:22
+Vale. Voy a poner aquí un.
+
+[Julio García] 20:50:28
+Voy a vamos a hacer lo mismo. Te voy a devolver lo mismo que hicimos en el post.
+
+[Julio García] 20:50:31
+Te voy a devolver un texto donde te diga los queryparam que he recibido.
+
+[Julio García] 20:50:35
+Están disponibles en rec dot. Query.
+
+[Julio García] 20:50:40
+Vale.
+
+[Julio García] 20:50:43
+A ver hacerme una petición con queryparams.
+
+[Sergio Otero] 20:50:56
+Siempre es preciso empezarlas con una interrogación.
+
+[Julio García] 20:50:59
+¿correcto?
+
+[Julio García] 20:51:01
+Y si lo quieren poner varios como guía.
+
+[Julio García] 20:51:04
+Color, blue.
+
+[Julio García] 20:51:11
+Y Rec. Query.
+
+[Julio García] 20:51:12
+Te modela los cuello y paran como un objeto.
+
+[Julio García] 20:51:15
+Donde la clave es el nombre y el valor es el valor.
+
+[Julio García] 20:51:22
+They hemos visto que para acceder cuando estoy programando, servidor.
+
+[Julio García] 20:51:26
+Pueda acceder a parámetros.
+
+[Julio García] 20:51:28
+I'll parte del mensaje. Http.
+
+[Julio García] 20:51:31
+Con rect body.
+
+[Julio García] 20:51:34
+Break, query, rec path.
+
+[Julio García] 20:51:38
+Get para Cabecera.
+
+[Julio García] 20:51:42
+Con eso, más o menos.
+
+[Julio García] 20:51:44
+Tendríamos todo.
+
+[Julio García] 20:51:47
+Algo más que os quiero enseñar.
+
+[Julio García] 20:51:52
+Habéis visto las típicas páginas que te mete o bueno, cuando estamos haciendo. Ap: Y no.
+
+[Julio García] 20:51:58
+Pienso en el.
+
+[Julio García] 20:51:59
+En el lápiz de Bruna.
+
+[Julio García] 20:52:02
+En la piel de Bruna era de.
+
+[Julio García] 20:52:06
+Propiedades no properties.
+
+[Julio García] 20:52:09
+Y ella veía el listado, lo cual esta sería la típica ruta en la que devuelve el listado.
+
+[Julio García] 20:52:15
+Pero luego quería acceder.
+
+[Julio García] 20:52:18
+A la que tenía el Ide uno.
+
+[Julio García] 20:52:21
+You tiene cien propiedades.
+
+[Julio García] 20:52:23
+Sería un poco coñazo tener que tener que crear.
+
+[Julio García] 20:52:27
+Cien rutas. No.
+
+[Julio García] 20:52:29
+Y en cada una cargar, la que tiene esa idea y devolverla.
+
+[Julio García] 20:52:35
+Que me pide el cuerpo.
+
+[Julio García] 20:52:37
+Poder crear una ruta que sea.
+
+[Julio García] 20:52:39
+Get en barra property barra cualquier cosa.
+
+[Julio García] 20:52:43
+The Yellow lo estáis sintiendo mejor, porque ya habéis visto lo de las rutas habéis sentido esa misma necesidad en Riad no.
+
+[Julio García] 20:52:49
+¿cómo lo resolvíamos?
+
+[Julio García] 20:52:51
+Una ruta donde esta parte de aquí.
+
+[Julio García] 20:52:54
+En vez de ponerla, fija la pongo variable.
+
+[Julio García] 20:52:57
+Le pongo variable con el dos puntos.
+
+[Julio García] 20:52:59
+Y el nombre que le quiera dar, como por ejemplo, y de.
+
+[Julio García] 20:53:03
+En el momento que creo una ruta así.
+
+[Julio García] 20:53:05
+Realmente estoy creando una ruta.
+
+[Julio García] 20:53:07
+Donde.
+
+[Julio García] 20:53:09
+Barra properties barra cualquier cosa.
+
+[Julio García] 20:53:12
+Va a ser procesada por esta función.
+
+[Julio García] 20:53:14
+Y a ese cualquier cosa.
+
+[Julio García] 20:53:17
+Lo vamos a llamar recparants. Punto id.
+
+[Julio García] 20:53:20
+Si esto no fuera idea y fuera dos puntos patata.
+
+[Julio García] 20:53:25
+Entonces ya rec para punto patatas.
+
+[Julio García] 20:53:28
+Alright.
+
+[Julio García] 20:53:31
+Y ahora.
+
+[Julio García] 20:53:33
+Hacer un Json aquí que te vuelva.
+
+[Julio García] 20:53:38
+Perfecto casa de la patata, un bar de aquí de Huelva.
+
+[rafacruiz] 20:53:42
+Julio, si no envías el.
+
+[rafacruiz] 20:53:44
+El query te daría error.
+
+[Julio García] 20:53:47
+Esto no es un query.
+
+[rafacruiz] 20:53:48
+No. Bueno, el.
+
+[rafacruiz] 20:53:50
+El balón en la u R. L.
+
+[Julio García] 20:53:52
+Es que si no lo envía, ya no es esa ruta. Ya es barra properties a secas.
+
+[rafacruiz] 20:53:55
+No vale, vale.
+
+[Julio García] 20:53:57
+Vale.
+
+[Dídac Odena] 20:53:57
+Y.
+
+[Dídac Odena] 20:53:58
+Y esto, o sea, todo esto lo estamos haciendo a través de enviar headers. No con query Params.
+
+[Julio García] 20:54:07
+No el haber sigue con la pregunta.
+
+[Julio García] 20:54:12
+Lo que trato de explicaros es las diferentes. Formas que tenemos.
+
+[Julio García] 20:54:17
+Un cliente de enviar datos a un servidor.
+
+[Julio García] 20:54:19
+En el mensaje.
+
+[Julio García] 20:54:21
+Y las diferentes formas que entonces tiene el servidor.
+
+[Julio García] 20:54:24
+De recogerla vale.
+
+[Julio García] 20:54:28
+Una es mediante vía de la pizarra.
+
+[Julio García] 20:54:33
+Mediante.
+
+[Julio García] 20:54:35
+Headers a poner aquí.
+
+[Julio García] 20:54:38
+El cliente puede enviar al servidor.
+
+[Julio García] 20:54:40
+Un mensaje en el mensaje puede enviar datos en el Headers.
+
+[Julio García] 20:54:45
+O en el body.
+
+[Julio García] 20:54:48
+Principalmente.
+
+[Dídac Odena] 20:54:49
+Pero en el body. Solo si queremos un post, o sea, si queremos.
+
+[Dídac Odena] 20:54:53
+Que se quede información en el servidor no.
+
+[Julio García] 20:54:53
+Solo si hacemos un post correcto.
+
+[Julio García] 20:54:56
+Eso, si desde.
+
+[Julio García] 20:54:59
+Una aplicación express quiero acceder a los datos del body.
+
+[Julio García] 20:55:03
+Hemos visto qué tengo que hacer. El App I, u S. Express, Json, y luego lo tengo disponible en Rec. Body.
+
+[Julio García] 20:55:12
+Si quiero acceder al valor de una cabecera.
+
+[Julio García] 20:55:15
+Gueto!
+
+[Julio García] 20:55:16
+El nombre de la cabecera.
+
+[Julio García] 20:55:19
+Pero ni siquiera acceder a los Queriparams, que son los parámetros que hay en la Url.
+
+[Julio García] 20:55:24
+Tengo un atajo que sería.
+
+[Julio García] 20:55:27
+Rec query.
+
+[Julio García] 20:55:28
+A poner aquí query Params.
+
+[Julio García] 20:55:34
+Si le mando datos en los queri, paran.
+
+[Julio García] 20:55:37
+El Servidor Express puede utilizar red coerie.
+
+[Julio García] 20:55:42
+Esto es lo que hemos visto hasta ahora.
+
+[Julio García] 20:55:44
+Y la última forma de enviarlo sería.
+
+[Julio García] 20:55:47
+Enviar.
+
+[Julio García] 20:55:50
+Un valor dentro de esta parte del path.
+
+[Julio García] 20:55:53
+Que tiene un significado especial.
+
+[Julio García] 20:55:55
+En este caso es el Ide, por ejemplo, de la propiedad por el Ide.
+
+[Julio García] 20:56:00
+Y ahora, como yo, desde el servidor.
+
+[Julio García] 20:56:03
+Puedo acceder al número que han medido aquí.
+
+[Julio García] 20:56:05
+Que puede ser variable para yo cargar la propiedad que tiene esa idea y no otra.
+
+[Julio García] 20:56:09
+Pues lo hago con rec paransidad.
+
+[Julio García] 20:56:12
+Es el mismo problema que resolvíamos en Riad con.
+
+[Julio García] 20:56:16
+Use Params.
+
+[Sergio Otero] 20:56:18
+Entiendo, reparamos lo que Te Devuelve y lo que te devolvería sería un objeto.
+
+[Julio García] 20:56:21
+Un objeto con todos los parámetros que en este caso solo tiene Id.
+
+[Julio García] 20:56:27
+Vale.
+
+[Sergio Otero] 20:56:29
+Pero si tú pones, por ejemplo, en la línea ocho const abres los bigotes.
+
+[Julio García] 20:56:29
+Entonces se hará.
+
+[Sergio Otero] 20:56:37
+Y pones, haces una desestructuración.
+
+[Julio García] 20:56:37
+Okay. Funciona. Igual.
+
+[Sergio Otero] 20:56:39
+Con Rec Params llegaría.
+
+[Julio García] 20:56:41
+¿correcto?
+
+[Julio García] 20:56:43
+Si yo le pido la properties. Diez rect. Params.
+
+[Julio García] 20:56:48
+Diez. Esto es igual.
+
+[Julio García] 20:56:50
+Si hago la estructuración.
+
+[Julio García] 20:56:52
+They think que propone Sergio.
+
+[Julio García] 20:56:55
+Si le pongo aquí once el valor de Rec para un Sid vale once.
+
+[Julio García] 20:57:00
+No está devolviendo aquí.
+
+[Julio García] 20:57:03
+Por lo cual si pongo aquí.
+
+[Julio García] 20:57:07
+Esto se conocen como paz parans, que son parámetros que van en el paz.
+
+[Julio García] 20:57:12
+Se recogen como rect.
+
+[Julio García] 20:57:15
+Adams.
+
+[Julio García] 20:57:17
+Estas son las cuatro formas.
+
+[Julio García] 20:57:20
+Sobre todo estas tres horas que nos interesan.
+
+[Julio García] 20:57:22
+Que tiene el cliente de enviar datos al servidor.
+
+[Julio García] 20:57:31
+Vale.
+
+[Julio García] 20:57:32
+Y la forma que tiene entonces el servidor de recoger esos datos.
+
+[Julio García] 20:57:39
+Voy a ver si no me he saltado nada.
+
+[Julio García] 20:57:42
+Introducción, Express.
+
+[Julio García] 20:57:44
+Hdd, Pay: Internet, Hemos visto cómo crear una aplicación express.
+
+[Julio García] 20:57:49
+Me he saltado toda la parte de generar. Html: porque no nos interesa. Vamos a centrarnos solo en hacer apis.
+
+[Julio García] 20:57:55
+Request. Login, sí que lo hemos hecho a. No, no lo hemos hecho.
+
+[Julio García] 20:57:59
+Bueno, ya lo haremos es que lo que hemos hecho de hacer un console log que te diga quién ha hecho la petición a qué método, y qué paz.
+
+[Julio García] 20:58:05
+Obviamente, ya hay una librería que lo hace y que se carga como middleware.
+
+[Julio García] 20:58:09
+Que se llama Morgan, pero ya la meteremos.
+
+[Julio García] 20:58:12
+El concepto, de los middleware, lo hemos visto por encima. Profundizaremos.
+
+[Julio García] 20:58:16
+Hemos visto cómo trabajar con Json.
+
+[Julio García] 20:58:20
+Bien, y ya nos hemos metido a ver los parámetros.
+
+[Julio García] 20:58:24
+Cual si le dais una lectura a las learning vais a ver que tenéis esto aquí escrito que os he ido contando.
+
+[Julio García] 20:58:29
+Query strings con rec query.
+
+[Julio García] 20:58:32
+Parámetros de la ruta con Recams.
+
+[Julio García] 20:58:35
+Y el body lo lleváis de regalo porque no viene todavía.
+
+[Julio García] 20:58:38
+Con esto en la media horita que queda, nos vamos a quedar aquí y quiero que practiquéis.
+
+[Julio García] 20:58:45
+Quiero que de momento.
+
+[Julio García] 20:58:47
+Os creéis todos un proyectito con exprés.
+
+[Julio García] 20:58:50
+Con una única ruta.
+
+[Julio García] 20:58:52
+Como esta, que te devuelva un Json.
+
+[Julio García] 20:58:56
+Que te diga.
+
+[Julio García] 20:59:01
+O. Rest Json.
+
+[Julio García] 20:59:04
+Perfect that's like.
+
+[Julio García] 20:59:09
+Crear este programa ejecutadlo.
+
+[Julio García] 20:59:12
+Y quiero que en vuestro postman veáis este Hello, World, que habéis escrito haciendo la petición a Localhost tres Mil.
+
+[Dídac Odena] 20:59:20
+Tenemos que abrir los los puertos, y eso para hacer.
+
+[Julio García] 20:59:22
+No, no porque estáis en localhost, no vais a seguir de vuestro ordenador.
+
+[Dídac Odena] 20:59:23
+O sea.
+
+[Dídac Odena] 20:59:25
+Vale.
+
+[Julio García] 20:59:26
+Tendrías que abrirlo para que yo llegara a vuestro ordenador. Pero.
+
+[Julio García] 20:59:29
+Para que no hace falta.
+
+[Bruna Martins] 20:59:35
+Perdona puedes repetir por favor.
+
+[Julio García] 20:59:38
+Si la pongo aquí.
+
+[Julio García] 20:59:44
+Ejercicio.
+
+[Bruna Martins] 20:59:44
+Porque.
+
+[Julio García] 20:59:48
+Crear.
+
+[Julio García] 20:59:49
+Una app, express.
+
+[Julio García] 20:59:53
+Como esta vale.
+
+[Julio García] 20:59:56
+Como esta, que tenemos aquí los pasos.
+
+[Julio García] 20:59:58
+Crear, carpeta.
+
+[Julio García] 21:00:00
+Intro, express.
+
+[Julio García] 21:00:04
+Crear packet. Json.
+
+[Julio García] 21:00:08
+Perfecto.
+
+[Julio García] 21:00:12
+Esto son los cinco. Pasos que quiero que deis.
+
+[Dídac Odena] 21:00:17
+Bailó. Te conoce mejor que tú mismo.
+
+[Julio García] 21:00:19
+Sí, sí, a veces sí.
+
+[Julio García] 21:00:22
+Why? Why me he empezado porque estoy programando ahora de forma agéntica bastante. Y hoy empecé a utilizar el Opencode.
+
+[Julio García] 21:00:30
+Con un par de modelos con el.
+
+[Julio García] 21:00:33
+Uno para planificar y otro para codificar.
+
+[Julio García] 21:00:37
+Y madre mía.
+
+[Julio García] 21:00:39
+Como está cambiando el mundo.
+
+[Julio García] 21:00:42
+Esto, de programar.
+
+[Julio García] 21:00:47
+Por eso cada vez es más importante que entendáis el cómo funciona.
+
+[Julio García] 21:00:51
+Que el hacerlo en sí, para que entender cómo funciona al principio. Lo tenéis que hacer.
+
+[Julio García] 21:00:57
+Para que mantengáis.
+
+[Julio García] 21:00:59
+Sensación de que al menos pilotáis vosotros.
+
+[Bruna Martins] 21:01:01
+Si una pregunta, nada iba a decir que el comando S Npm Init.
+
+[Julio García] 21:01:03
+Sí.
+
+[Bruna Martins] 21:01:07
+Y griega, pues tardaba un poco, pero sí que.
+
+[Bruna Martins] 21:01:11
+Tardaba un poco en ejecutar.
+
+[Julio García] 21:01:13
+Vale, voy a por agua.
+
+[Bruna Martins] 21:01:14
+Ahora sí.
+
+[Dídac Odena] 21:01:53
+And and.
+
+[Dídac Odena] 21:01:54
+Package metió algo. No.
+
+[Dídac Odena] 21:01:59
+Superarpat, vale.
+
+[rafacruiz] 21:02:02
+Sí para poder ejecutarlo.
+
+[rafacruiz] 21:02:04
+Una.
+
+[Dídac Odena] 21:02:07
+No tenemos que hacer nosotros.
+
+[Dídac Odena] 21:02:10
+O sí.
+
+[rafacruiz] 21:02:15
+No tienes que añadir. Porque si no, si haces Npm y rander, no te va a funcionar porque no tienes El Script Creado en el packaging.
+
+[Bruna Martins] 21:02:26
+Pero una pregunta tonta después de instalar Express para llegar hasta donde llegó.
+
+[Bruna Martins] 21:02:31
+Simplemente abrió la carpeta en el visor studio. No nada más.
+
+[Dídac Odena] 21:02:39
+Con el codo de punto.
+
+[Bruna Martins] 21:02:42
+Sí, pero nada más. No.
+
+[Dídac Odena] 21:02:43
+Sergio, estás bien.
+
+[Sergio Otero] 21:02:46
+Same me duele la cabeza.
+
+[Bruna Martins] 21:02:46
+No.
+
+[Sergio Otero] 21:02:49
+Me duele la cabeza, y el postna me está tocando los cojones. Pero.
+
+[Sergio Otero] 21:02:54
+Eso es todo.
+
+[Sergio Otero] 21:02:56
+Estoy en Plan Bowling for Columbine.
+
+[Sergio Otero] 21:02:59
+Ahora mismo.
+
+[Dídac Odena] 21:03:01
+Pero te pide algo. El el postman.
+
+[Sergio Otero] 21:03:04
+Con la instalación. Me saltó una especie de I a que ahora tienen metida, y le tuve que dar unos parámetros. Y luego de esos parámetros, me mandó a otro sitio Y ahora Acabo de Encontrar Creo Que El Sitio Donde Es.
+
+[Sergio Otero] 21:03:15
+Getty post o sea.
+
+[Sergio Otero] 21:03:17
+Creo yo necesito, indagar.
+
+[Bruna Martins] 21:03:23
+Fuiste.
+
+[Julio García] 21:03:28
+¿qué tal sale ese Hello world?
+
+[Julio García] 21:03:40
+Voy buscando aquí en otra pantalla.
+
+[Julio García] 21:03:49
+El App, que quiero poner.
+
+[Julio García] 21:05:43
+Denise.
+
+[Julio García] 21:05:57
+Maker ejercicio.
+
+[rafacruiz] 21:06:06
+Funciona.
+
+[Julio García] 21:06:08
+Why?
+
+[Julio García] 21:06:33
+Se llamó Dulé.
+
+[Julio García] 21:06:36
+Uno módule tres.
+
+[Dídac Odena] 21:06:38
+Leopol.
+
+[Dídac Odena] 21:06:38
+Por favor.
+
+[Julio García] 21:06:39
+This. I don't know. You're.
+
+[Julio García] 21:06:45
+Que lo tienes.
+
+[Bruna Martins] 21:06:51
+Qué había que cambiar en el Json, que yo creo que todavía has cambiado una cosa ¿verdad?
+
+[Julio García] 21:06:56
+Puse el script de dev.
+
+[Julio García] 21:06:58
+Para poder hacer Mvm Ram Dev.
+
+[Bruna Martins] 21:07:01
+Ah! Vale!
+
+[rafacruiz] 21:07:04
+Y el tipo también de module.
+
+[Julio García] 21:07:06
+I taipa module, cierto, cierto.
+
+[Sergio Otero] 21:07:06
+Sí modules.
+
+[Julio García] 21:07:10
+Mira el packetization.
+
+[Julio García] 21:07:12
+Tipe module.
+
+[Julio García] 21:07:14
+Y El Skip, the Def.
+
+[Bruna Martins] 21:07:32
+Puede haber momento en pack. Jason. Por favor.
+
+[Julio García] 21:07:35
+Yes.
+
+[Bruna Martins] 21:07:36
+Yo no vi.
+
+[Julio García] 21:07:38
+Aquí. Tienes.
+
+[rafacruiz] 21:08:21
+La verdad que la página de prensa está bastante bien.
+
+[Julio García] 21:08:24
+Si la documentación nos la ha enseñado. Pero ahora lo pongo.
+
+[rafacruiz] 21:08:26
+Hmm.
+
+[Julio García] 21:08:35
+Mira!
+
+[Julio García] 21:08:37
+Si nos vamos aquí a Express.
+
+[Sergio Otero] 21:08:38
+Watch. Okay.
+
+[Julio García] 21:08:41
+Express. Js. Vale.
+
+[Julio García] 21:08:43
+Como librería, tiene su web igual que react y tiene su dominación online. Que te explica todo. Vale tened la mano.
+
+[Julio García] 21:08:50
+Que mejor que esta gente. No lo voy a poder explicar yo.
+
+[Julio García] 21:09:00
+Express Js. Punto com.
+
+[Julio García] 21:10:04
+Vale.
+
+[Julio García] 21:10:08
+I voy a subirlo.
+
+[Bruna Martins] 21:10:10
+Creo que está un poco perdido.
+
+[Julio García] 21:10:13
+Okay.
+
+[Bruna Martins] 21:10:14
+Creo que me hace falta. No sé, cómo hago para estar en el post. Me.
+
+[Bruna Martins] 21:10:19
+Okay. Acabo de crear.
+
+[Julio García] 21:10:21
+A ver comparte.
+
+[Bruna Martins] 21:10:23
+Comparto.
+
+[Bruna Martins] 21:10:38
+Diego en.
+
+[Julio García] 21:10:45
+En está compartiendo. Así aquí estás. Vale.
+
+[Bruna Martins] 21:10:47
+Sí, sí, sí, yo vine aquí.
+
+[Julio García] 21:10:48
+Vale. Ha hecho Ip punto get en el.
+
+[Bruna Martins] 21:10:50
+Perdona aquí.
+
+[Julio García] 21:10:52
+Sí, perfecto: ¿y ahora, ¿qué te sucede.
+
+[Bruna Martins] 21:10:54
+No, no es que lo que me sucede es que yo no sé qué tengo que hacer ahora, después de.
+
+[Julio García] 21:11:00
+Ejecutarlo.
+
+[Bruna Martins] 21:11:01
+Any payments.
+
+[Julio García] 21:11:03
+¿correcto?
+
+[Bruna Martins] 21:11:05
+Vale.
+
+[Julio García] 21:11:07
+Quedaba lo más fácil.
+
+[Bruna Martins] 21:11:08
+Yeah. Pero me quedé así un poco.
+
+[Julio García] 21:11:10
+Mhm.
+
+[Bruna Martins] 21:11:11
+Hmm.
+
+[Julio García] 21:11:12
+A ver, enseña la consola.
+
+[Bruna Martins] 21:11:18
+¿por qué?
+
+[Julio García] 21:11:19
+Show. Me the Consola dice: No puede encontrar.
+
+[Julio García] 21:11:23
+A. Pepe, Js.
+
+[Julio García] 21:11:25
+No module another phone.
+
+[Julio García] 21:11:28
+Module a ver control c.
+
+[Bruna Martins] 21:11:30
+Ah, claro.
+
+[Bruna Martins] 21:11:33
+Control.
+
+[Julio García] 21:11:34
+Ah, claro está, mete.
+
+[Julio García] 21:11:39
+Claro.
+
+[Bruna Martins] 21:11:39
+A ese mal perdona no entré en la carpeta que debería entrar, que es la.
+
+[Julio García] 21:11:43
+And yeah, I don't remember.
+
+[Bruna Martins] 21:11:43
+Intro, express, vale.
+
+[Julio García] 21:11:45
+Que lo ha hecho todo dentro de módulo tres.
+
+[Julio García] 21:11:48
+Mete todo dentro de Intro Express.
+
+[Julio García] 21:11:51
+Arrastrarlo a la izquierda.
+
+[Bruna Martins] 21:11:51
+No me lo creo.
+
+[Julio García] 21:11:56
+Elegida en el explorador.
+
+[Julio García] 21:11:58
+Arrastra, no de modules dentro de into express.
+
+[Bruna Martins] 21:11:58
+Aquí.
+
+[Julio García] 21:12:04
+Okay. Lo mismo con paquetes.
+
+[Bruna Martins] 21:12:08
+Vale ahora? Yo creo que sí.
+
+[Julio García] 21:12:10
+No, no, no lo mismo con packet. Jason y con packets, lock.
+
+[Bruna Martins] 21:12:12
+Con Jason? Ah, vale! Perdón.
+
+[Julio García] 21:12:14
+No, no, no, no, no.
+
+[Julio García] 21:12:18
+Está metido dentro. No te module.
+
+[Julio García] 21:12:20
+But.
+
+[Dídac Odena] 21:12:21
+Control z.
+
+[Bruna Martins] 21:12:21
+Ay.
+
+[Julio García] 21:12:23
+Control, z, sí.
+
+[Bruna Martins] 21:12:23
+Con receta. Funciona.
+
+[Sergio Otero] 21:12:24
+No, no, no, no.
+
+[Julio García] 21:12:26
+Bueno, sácalo fuera no pasa nada. Lo tienes ahí abajo del todo.
+
+[Sergio Otero] 21:12:27
+Bueno, lo puedes sacar, lo puedes sacar sí.
+
+[Bruna Martins] 21:12:28
+Auska.
+
+[Bruna Martins] 21:12:30
+Sí o no.
+
+[Julio García] 21:12:31
+See, no hay ahora, trabajo.
+
+[Sergio Otero] 21:12:32
+Sí.
+
+[Julio García] 21:12:34
+Ahí va listo, move.
+
+[Julio García] 21:12:37
+Ahora contrae la carpeta no de módules.
+
+[Bruna Martins] 21:12:37
+Vale.
+
+[Julio García] 21:12:42
+Y venga intenta meter Packet Json dentro de Intro Express.
+
+[Bruna Martins] 21:12:42
+Hmm.
+
+[Julio García] 21:12:47
+Ahí. Va.
+
+[Julio García] 21:12:49
+Era packet, lock.
+
+[Bruna Martins] 21:12:54
+Vale.
+
+[Julio García] 21:12:54
+Vale. Ahora en tu carpetita.
+
+[Julio García] 21:12:56
+En tu consola. Perdona.
+
+[Julio García] 21:12:58
+C d intro express.
+
+[Julio García] 21:13:00
+Para meterte dentro. Ah, ya estás ahí. Venga.
+
+[Bruna Martins] 21:13:02
+Resto. Hmm.
+
+[Julio García] 21:13:02
+En el primer ram.
+
+[Julio García] 21:13:07
+Olé venga prueba con el Postman. Hago una petición a localhost tres mil.
+
+[Bruna Martins] 21:13:07
+Vale.
+
+[Bruna Martins] 21:13:13
+Momentos.
+
+[Julio García] 21:13:24
+Creo que a.
+
+[Julio García] 21:13:27
+A ver dale dale a.
+
+[Bruna Martins] 21:13:30
+Que no, que está mal.
+
+[Julio García] 21:13:30
+No es que se te ha colado un carácter raro.
+
+[Julio García] 21:13:33
+Borráis a la línea de abajo, borra la dale, borrar, borrar.
+
+[Bruna Martins] 21:13:33
+Sí.
+
+[Julio García] 21:13:36
+O un cero bien.
+
+[Bruna Martins] 21:13:37
+Three, Smith.
+
+[Julio García] 21:13:41
+Um.
+
+[Bruna Martins] 21:13:42
+Pero a ver como puse.
+
+[Dídac Odena] 21:13:43
+No tiene que poner la última barra.
+
+[Julio García] 21:13:45
+No, no, hace, falta.
+
+[Julio García] 21:13:47
+Enséñame un momento la terminal otra vez.
+
+[Julio García] 21:13:54
+Ejecútalo otra vez.
+
+[Julio García] 21:14:00
+Alright go to de nuevo.
+
+[Julio García] 21:14:04
+Yeah.
+
+[Bruna Martins] 21:14:05
+Ahora vale.
+
+[Bruna Martins] 21:14:07
+Gracias.
+
+[Julio García] 21:14:10
+Venga. Os voy a y os libero, ya vale, pero voy a enseñar el ejercicio. Que he subido.
+
+[Julio García] 21:14:14
+Que quiero que hagáis.
+
+[Julio García] 21:14:16
+Esto ha sido como lo de que os enseño dos, más, dos, tres más tres. Y ahora es la b con cuánta distancia hay entre la luna y la tierra.
+
+[Julio García] 21:14:25
+Es un poco lo mismo, pero lo que quiero.
+
+[Julio García] 21:14:28
+Lo he subido aquí.
+
+[Julio García] 21:14:30
+Aquí está quiero que hagáis este que lo he diseñado específicamente para vosotros.
+
+[Julio García] 21:14:37
+Va de programar, como ya sabéis, pero mezclándolo aquí. Entonces, en vez de pediros que hagáis funciones.
+
+[Julio García] 21:14:43
+Os voy a pedir que hagáis endpoints.
+
+[Julio García] 21:14:45
+Que no son más que funciones que se ejecutan.
+
+[Julio García] 21:14:48
+Cuando hacéis una petición a un servidor.
+
+[Julio García] 21:14:51
+You, esta función la vaya a ejecutar.
+
+[Julio García] 21:14:54
+Para ejecutarla en vez de invocarla. Hacéis la petición desde Postman.
+
+[Julio García] 21:14:58
+Entonces os doy abajo.
+
+[Julio García] 21:15:00
+Un ficherito. Json.
+
+[Julio García] 21:15:03
+Que tenéis que copiar. Y aquí te explico que crear dentro de vuestro proyecto.
+
+[Julio García] 21:15:08
+En policías de aizoon, lo podéis importar.
+
+[Julio García] 21:15:11
+Con require o con importo en vuestro caso.
+
+[Julio García] 21:15:14
+Y ahora voy pidiendo hacer una serie de endpoints que lo vais registrando con Appet.
+
+[Julio García] 21:15:19
+El primero quiero que cuando hagáis un get Api Barra Ambrose.
+
+[Julio García] 21:15:24
+La respuesta sea el Json que había requerido.
+
+[Julio García] 21:15:28
+Sabríais cómo plantearlo.
+
+[Julio García] 21:15:32
+Haríais algo tal que así vale.
+
+[Julio García] 21:15:35
+Voy a cogerme, Jason.
+
+[Julio García] 21:15:38
+Copy. Me voy a crear el Json aquí.
+
+[Julio García] 21:15:42
+Employees.
+
+[Julio García] 21:15:43
+Json, Lo, Pego.
+
+[Julio García] 21:15:45
+Que tengo que iréis.
+
+[Julio García] 21:15:48
+Me voy a me up, y digo.
+
+[Julio García] 21:15:51
+Import employees.
+
+[Julio García] 21:15:53
+From employees. Jason.
+
+[Julio García] 21:15:59
+Okay. Y ahora dice.
+
+[Julio García] 21:16:01
+La ruta Barra Api Barra employees.
+
+[Julio García] 21:16:04
+Te tiene que devolver.
+
+[Julio García] 21:16:07
+Aletion, employees.
+
+[Julio García] 21:16:09
+Ahora, si hago una petición desde Postman.
+
+[Julio García] 21:16:12
+A local hose, tres mil para employees.
+
+[Julio García] 21:16:16
+Y lo tengo levantado, que no lo sé.
+
+[Julio García] 21:16:21
+Me run. Dev está mi consola.
+
+[Julio García] 21:16:24
+Aprendido aquí detrás puesta.
+
+[Julio García] 21:16:34
+Tres. Nb: Mirandea.
+
+[Julio García] 21:16:39
+Que importa.
+
+[Julio García] 21:16:41
+Time portal. Json, Este me falta algo.
+
+[Julio García] 21:16:45
+Import.
+
+[Julio García] 21:16:48
+De hacerlo con sin importar Json.
+
+[Julio García] 21:16:53
+Voy a quitar el tip.
+
+[Julio García] 21:16:59
+Vamos a arreglar esto.
+
+[Julio García] 21:17:04
+Me faltará poner algo en el Jason Mola, ya que nos lo arreglen.
+
+[Julio García] 21:17:10
+Arrégla melodía.
+
+[Julio García] 21:17:14
+Tiene que haber alguna forma.
+
+[Julio García] 21:17:16
+De registrar.
+
+[Julio García] 21:17:18
+Para que el proyecto pueda hacer un importe, un fichero. Y eso.
+
+[Julio García] 21:17:21
+Con import requirement.
+
+[Julio García] 21:17:24
+With type, Json, Le Ponen.
+
+[Julio García] 21:17:27
+Uno que había alguna forma de cambiar algo en el.
+
+[Julio García] 21:17:30
+Paquete eso. Pero bueno, funciona.
+
+[Julio García] 21:17:34
+Si ahora lo lanzo.
+
+[Julio García] 21:17:38
+Vale hago la petición.
+
+[Julio García] 21:17:42
+Que no es barra.
+
+[Julio García] 21:17:45
+Employees, Barrapi, Barra Emprollies.
+
+[Julio García] 21:17:47
+De la petición. Y ahora sí, aquí tengo el Json completo.
+
+[Julio García] 21:17:51
+Esto es lo que os pida en el punto de partida. Vale.
+
+[Julio García] 21:17:54
+Pero vais a hacerlo vosotros, pero el ejercicio dos.
+
+[Julio García] 21:17:58
+Paginación de empleados.
+
+[Julio García] 21:18:00
+Descripción devuelve los empleados paginados de dos en dos.
+
+[Julio García] 21:18:05
+Si le pide Page, uno devuelve del cero al uno.
+
+[Julio García] 21:18:08
+Page dos del dos al tres. Page N.
+
+[Julio García] 21:18:12
+En cualquier número.
+
+[Julio García] 21:18:14
+De dos por n menos uno hasta dos por n. Uno más. Uno.
+
+[Julio García] 21:18:18
+Como haríais eso.
+
+[Julio García] 21:18:26
+Tendrías que hacer.
+
+[Julio García] 21:18:29
+Tenéis que coger el query Param Page, que sería red. Punto. Query punto Page.
+
+[Julio García] 21:18:34
+No.
+
+[Julio García] 21:18:37
+Y era decir si la página.
+
+[Julio García] 21:18:40
+Es uno.
+
+[Julio García] 21:18:43
+Haría un resto. Json.
+
+[Julio García] 21:18:46
+The employees como cojo. Los primeros dos.
+
+[Julio García] 21:18:50
+Con un.
+
+[rafacruiz] 21:18:53
+It's like.
+
+[Julio García] 21:18:54
+Slice. No.
+
+[Julio García] 21:18:55
+De cero a uno.
+
+[Julio García] 21:18:59
+Creo que sería así.
+
+[Julio García] 21:19:02
+Si no devuelvo.
+
+[Julio García] 21:19:06
+Si no.
+
+[Julio García] 21:19:07
+Le vuelvo todos.
+
+[Julio García] 21:19:11
+Vamos a ver si le funciona.
+
+[Julio García] 21:19:13
+Si le paso la Page, uno.
+
+[Julio García] 21:19:18
+Nada. Solo sube.
+
+[Julio García] 21:19:20
+Y Bob no también me está dando Willy.
+
+[Julio García] 21:19:22
+No funciona.
+
+[Julio García] 21:19:30
+Esto no no funciona.
+
+[Julio García] 21:19:33
+Son muchos dándole el Live bien.
+
+[Julio García] 21:19:38
+Pero uno.
+
+[Bruna Martins] 21:19:39
+Yo creo que no.
+
+[Julio García] 21:19:41
+Vale porque los esto va a pasar también.
+
+[Julio García] 21:19:45
+Pero los query, Param.
+
+[Julio García] 21:19:47
+Son. Siempre strings.
+
+[Julio García] 21:19:51
+Tengo que hacerle esto.
+
+[Julio García] 21:19:55
+Vale o convertirlo a número.
+
+[Bruna Martins] 21:19:56
+Hmm.
+
+[Bruna Martins] 21:19:59
+Vale.
+
+[Julio García] 21:19:59
+Lo pido. Ahora ya tengo.
+
+[Julio García] 21:20:02
+Sube solo sube. No tengo que decirle cero al dos.
+
+[Julio García] 21:20:06
+Siempre se me ha olvidado.
+
+[Julio García] 21:20:09
+Y tengo Sue y Bob.
+
+[Julio García] 21:20:12
+Claro, no puedes hacer un if else de cien casos.
+
+[Julio García] 21:20:16
+Habrá alguna forma matemática.
+
+[Julio García] 21:20:19
+Decirle que te dé desde.
+
+[Julio García] 21:20:22
+Un número a otro pero eso ya te dejo pensarlo a vosotros.
+
+[Julio García] 21:20:26
+Quiero que hagáis la paginación.
+
+[Julio García] 21:20:28
+Luego quiero que hagáis que si le haces la ruta a Barra, Employs, Barra Oldest.
+
+[Julio García] 21:20:33
+De el empleado más viejo.
+
+[Julio García] 21:20:36
+Que si recibe el Query para, y es el true, te dé. Solo los que tienen el campo privilegios igual a user.
+
+[Julio García] 21:20:44
+Un post que te permita crear un nuevo empleado.
+
+[Julio García] 21:20:48
+Entiendo lo dentro de la Rae.
+
+[Julio García] 21:20:50
+Filtrar por el query. Param bathes.
+
+[Julio García] 21:20:55
+Buscar por el nombre.
+
+[Julio García] 21:20:57
+Y aparece un parámetro. Vale.
+
+[Julio García] 21:21:01
+Con este vais a poder practicar todo lo que hemos visto hoy.
+
+[Julio García] 21:21:06
+Hacer haceros eso de aquí al sábado empezar a plantearlo. Y este ya lo moveré al sábado Express basic se Ve Bastante más sencillo.
+
+[Julio García] 21:21:16
+Poco más que contar introducción a Http para que ya pongáis la cabeza en el lado servidor Ip. Es porque cuando pongo localhost.
+
+[Julio García] 21:21:24
+Tres mil que lo que pasa por debajo. ¿Cómo hacemos para llegar de vuestro ordenador al mío? Todo lo que hemos visto.
+
+[Julio García] 21:21:30
+Y luego ya empezar a hacer la aplicación de Express. Ya veis que el esqueleto.
+
+[Julio García] 21:21:34
+Tan sencillo como creo, la aplicación. Voy registrando ruta y escucho.
+
+[Julio García] 21:21:40
+Hemos visto como las formas que hay de enviar parámetros. Query parampáramos body.
+
+[Julio García] 21:21:47
+Y la forma que tengo el exprés de recogerlo.
+
+[Julio García] 21:21:49
+Tech. Query. Punto: Params: body.
+
+[Julio García] 21:21:55
+Con esto. Básicamente tenemos todas las herramientas express que veremos el sábado.
+
+[Julio García] 21:21:59
+Cómo meter ya base de datos.
+
+[Julio García] 21:22:03
+Para que esos datos, en vez de estar en un Json lo tengamos en otro programa.
+
+[Julio García] 21:22:08
+Que vamos a llamar. Vamos a utilizar mongo de B. Lo vamos a instalar, lo vamos a configurar y los Datos Van a estar en una base de datos.
+
+[Julio García] 21:22:15
+Y vamos a cuando recibamos un Get Employers. En vez de volver el Jason employees, haremos una petición a la Base De Datos para obtener todos los empleados.
+
+[Julio García] 21:22:23
+Lo pasaremos a Json y se lo devolveremos al cliente.
+
+[Julio García] 21:22:26
+Eso es lo que empezaremos a hacer eso.
+
+[Julio García] 21:22:29
+Nada más algún comentario.
+
+[Dídac Odena] 21:22:33
+Estuve. Estuvimos comentando esp.
+
+[Dídac Odena] 21:22:36
+O sea, es que yo, porque salió el tema el.
+
+[Dídac Odena] 21:22:38
+O sea, hay diferentes tipos de base de datos.
+
+[Dídac Odena] 21:22:44
+Y Mongo es como se llamaba Sergio.
+
+[Dídac Odena] 21:22:47
+Relativo descriptivo.
+
+[Sergio Otero] 21:22:48
+Documental.
+
+[Dídac Odena] 21:22:49
+Cómo?
+
+[Sergio Otero] 21:22:50
+Documental, una base documental.
+
+[Miquel Piña] 21:22:51
+No, no, no.
+
+[Julio García] 21:22:52
+Es un desato no relacional y es un desato documental correcto.
+
+[Miquel Piña] 21:22:53
+Sí.
+
+[Dídac Odena] 21:22:55
+No nos explicarás un poquito también el.
+
+[Julio García] 21:22:57
+Y lo primero es introducción a la base de datos. Y os voy a contar la base de datos y todo eso.
+
+[Dídac Odena] 21:23:02
+Vale, vale.
+
+[Julio García] 21:23:03
+I Mean alguna vez utilizado una base de datos.
+
+[Dídac Odena] 21:23:05
+Yo, no.
+
+[Julio García] 21:23:06
+My secuele porque se cuele.
+
+[Miquel Piña] 21:23:08
+Yo sé que los he usado.
+
+[Sergio Otero] 21:23:08
+Y ese cuela, y María debe.
+
+[Julio García] 21:23:09
+A secue, empezaremos.
+
+[Miquel Piña] 21:23:10
+Hecho consultas con ellas con hongo con se cuele.
+
+[Julio García] 21:23:13
+Empezaremos con la introducción ahí de hablar del mundo de la fase.
+
+[Julio García] 21:23:18
+Okay.
+
+[Julio García] 21:23:20
+La vuelta a la clase.
+
+[Julio García] 21:23:22
+Estaba mejor con el proyecto.
+
+[Dídac Odena] 21:23:25
+Más relajado al final bueno.
+
+[Julio García] 21:23:28
+I don't. Ahora me toca currar a mí no.
+
+[Dídac Odena] 21:23:29
+Otro ritmo se dato.
+
+[Julio García] 21:23:34
+Muy bien chicos. Pues nos vemos el sábado.
+
+[Julio García] 21:23:36
+También os dejaré practicar para que empecéis quiero que estéis al ritmo de la clase. Vale que ya seáis capaces de hacer.
+
+[Julio García] 21:23:42
+Labs como este que hemos visto por cualquier hombre que empecéis a tocar express.
+
+[Julio García] 21:23:45
+Y con el postman ahí a tope haciendo peticiones, viendo el Json mandando bodies recibiendo body, mandando. Query Paramps.
+
+[Julio García] 21:23:52
+Being Bam Pim Pam.
+
+[Julio García] 21:23:55
+Dejo de compartir.
+
